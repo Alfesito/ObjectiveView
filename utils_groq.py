@@ -13,11 +13,14 @@ load_dotenv()
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 NEWS_JSON_URL = os.getenv("NEWS_JSON_URL")
+TAGS_JSON_URL = os.getenv("TAGS_JSON_URL") or (
+    "https://raw.githubusercontent.com/Alfesito/News_Intelligence/"
+    "refs/heads/main/data/tag_dictionary.json"
+)
 
 if not GROQ_API_KEY:
     raise ValueError("❌ GROQ_API_KEY no encontrada en .env")
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
 ANALISIS_FILE = Path(__file__).resolve().parent / "analisis_historico.json"
 
 ultimo_request_time = 0
@@ -231,31 +234,32 @@ def exportar_analisis_individual(analisis, directorio="exports"):
     return filename
 
 def cargar_noticias():
-    """Carga noticias desde archivo local"""
-    try:
-        # Intentar cargar desde archivo local primero
-        import os
-        
-        # Buscar en directorio actual y padre
-        posibles_rutas = [
-            PROJECT_ROOT / "news_json" / "noticias_24h.json",
-            PROJECT_ROOT / "news_json" / "noticias_completas.json",
-        ]
-        
-        for ruta in posibles_rutas:
-            if os.path.exists(ruta):
-                with open(ruta, 'r', encoding='utf-8') as f:
-                    noticias = json.load(f)
-                    if noticias:
-                        return noticias
-        
-        raise FileNotFoundError("No se encontró archivo de noticias")
-        
-    except Exception as e:
-        raise Exception(
-            f"❌ Error al cargar noticias: {str(e)}. "
-            "Por favor ejecuta: python scraping/scraper_cron_lv1.py"
-        )
+    """Carga noticias desde el feed JSON publicado en GitHub."""
+    response = requests.get(NEWS_JSON_URL, timeout=30)
+    response.raise_for_status()
+    noticias = response.json()
+
+    if not isinstance(noticias, list):
+        raise ValueError("La respuesta del feed de noticias debe ser una lista JSON.")
+    if not noticias:
+        raise ValueError("El feed de noticias está vacío.")
+
+    return noticias
+
+def cargar_tags():
+    """Carga las etiquetas disponibles desde el diccionario publicado en GitHub."""
+    response = requests.get(TAGS_JSON_URL, timeout=30)
+    response.raise_for_status()
+    diccionario_tags = response.json()
+
+    if not isinstance(diccionario_tags, dict):
+        raise ValueError("El diccionario de tags debe ser un objeto JSON.")
+
+    tags = sorted(tag for tag in diccionario_tags if isinstance(tag, str) and tag.strip())
+    if not tags:
+        raise ValueError("El diccionario de tags está vacío.")
+
+    return tags
 
 def extraer_tags_unicos(noticias):
     todos_tags = set()

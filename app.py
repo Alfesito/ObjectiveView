@@ -8,7 +8,7 @@ except ImportError:
     from topic import Topic
 from utils_groq import (
     cargar_noticias,
-    extraer_tags_unicos,
+    cargar_tags,
     filtrar_noticias,
     analizar_con_groq,
     generar_estadisticas,
@@ -122,13 +122,13 @@ if 'topic' not in st.session_state:
 
 # Cargar datos
 if st.session_state.noticias is None:
-    with st.spinner("📡 Cargando noticias desde GitHub..."):
+    with st.spinner("📡 Cargando noticias y etiquetas desde GitHub..."):
         try:
             st.session_state.noticias = cargar_noticias()
-            st.session_state.tags_disponibles = extraer_tags_unicos(st.session_state.noticias)
-            st.success(f"✅ **{len(st.session_state.noticias)}** noticias cargadas con **{len(st.session_state.tags_disponibles)}** tags únicos")
+            st.session_state.tags_disponibles = cargar_tags()
+            st.success(f"✅ **{len(st.session_state.noticias)}** noticias cargadas con **{len(st.session_state.tags_disponibles)}** tags disponibles")
         except Exception as e:
-            st.error(f"❌ Error al cargar noticias: {str(e)}")
+            st.error(f"❌ Error al cargar noticias o etiquetas: {str(e)}")
             st.stop()
 
 
