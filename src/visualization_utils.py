@@ -174,27 +174,33 @@ def generar_resumen_ejecutivo(analisis: Dict) -> str:
     """
     Genera un resumen ejecutivo del análisis.
     """
-    matriz = analisis.get('matriz_comparativa', {})
-    
-    resumen = f"""
+    estadisticas = analisis.get('estadisticas', {})
+    if 'resumen' in analisis:
+        resumen = f"""
     ## 📊 RESUMEN EJECUTIVO
     
     **Tema analizado:** {analisis.get('tema', 'N/A')}
     
+    **Total de artículos:** {estadisticas.get('total_articulos', 0)}
+
+    **Medios analizados:** {estadisticas.get('total_medios', 0)}
+
+    **Resumen:** {analisis.get('resumen', '')}
+    """
+        return resumen
+
+    matriz = analisis.get('matriz_comparativa', {})
+    return f"""
+    ## 📊 RESUMEN EJECUTIVO
+
+    **Tema analizado:** {analisis.get('tema', 'N/A')}
+
     **Total de artículos:** {analisis.get('total_articulos', 0)}
-    
+
     **Hallazgo principal:**
     - Medio más objetivo: {matriz.get('medio_mas_objetivo', 'N/A')} (Score: {matriz.get('score_mas_objetivo', 0):.0f}/100)
     - Medio más sesgado: {matriz.get('medio_mas_sesgado', 'N/A')} (Score: {matriz.get('score_mas_sesgado', 0):.0f}/100)
     - Diferencia máxima: {matriz.get('diferencia_maxima_score', 0):.0f} puntos
-    
+
     **Nivel de consenso:** {matriz.get('consensus_nivel', 'N/A')}
-    
-    **Interpretación de scores:**
-    - 0-30: Muy objetivo ✅
-    - 30-50: Mayormente objetivo 👍
-    - 50-70: Parcialmente sesgado ⚠️
-    - 70-100: Muy sesgado 🚩
     """
-    
-    return resumen

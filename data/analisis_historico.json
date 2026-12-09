@@ -715,5 +715,56 @@
       "guardado_en": "2026-01-31T11:27:09.772022",
       "version": 1
     }
+  },
+  {
+    "tema": "La sobra del Perro",
+    "fecha_analisis": "2026-12-10T00:18:06.047659",
+    "resumen": "La Razón informa sobre supuestas búsquedas de información comprometedora de jueces y fiscales a través de Jesús León López vinculadas a presuntas cloacas partidistas, mientras que El País analiza deficiencias lingüísticas y falta de precisión en un informe de la Unidad Central Operativa (UCO) de la Guardia Civil sobre una trama de investigación.",
+    "hechos_clave": [
+      "La Razón reporta que se buscó información sobre jueces como Juan Carlos Peinado y Manuel Marchena a través de Jesús León López, imputado por fraude de IVA de hidrocarburos.",
+      "El País señala que un informe de la UCO sobre el caso Leire Díez contiene imprecisiones lingüísticas, redundancias como 'nexo de unión' y uso de frases no asertivas."
+    ],
+    "coincidencias": [
+      "Ambos medios abordan controversias e investigaciones policiales o judiciales de actualidad vinculadas al ámbito político nacional."
+    ],
+    "divergencias": [
+      {
+        "aspecto": "Objeto principal de la cobertura periodística",
+        "perspectivas": {
+          "El País": "Se centra en el análisis crítico y lingüístico de la redacción de un informe de la UCO relativo a Santos Cerdán y Pedro Sánchez.",
+          "La Razón": "Se centra en presuntas maniobras de obtención de trapos sucios contra jueces y fiscales mediante un empresario investigado en la Audiencia Nacional."
+        }
+      }
+    ],
+    "omisiones_relevantes": [
+      {
+        "medio": "El País",
+        "informacion": "No aborda las presuntas búsquedas de información judicial atribuidas al entorno del PSOE ni la implicación de Jesús León López."
+      },
+      {
+        "medio": "La Razón",
+        "informacion": "No menciona el análisis ni el contenido del informe de la UCO respecto al caso Leire Díez o Santos Cerdán."
+      }
+    ],
+    "medios": {
+      "El País": {
+        "articulos": 1,
+        "enfoque": "Análisis crítico y lingüístico sobre la precisión y estilo redactado en un informe policial de la UCO.",
+        "urls": [
+          "https://elpais.com/espana/2026-12-09/las-trampas-linguisticas-del-informe-de-la-uco.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "enfoque": "Revelación informativa sobre supuestas investigaciones extrajudiciales a magistrados a través de un empresario imputado.",
+        "urls": [
+          "https://www.larazon.es/espana/cloacas-buscaron-traves-expresidente-cordoba-trapos-sucios-jueces-fiscales_202612096b18346b7de908406e547685.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 2,
+      "total_medios": 2
+    }
   }
 ]

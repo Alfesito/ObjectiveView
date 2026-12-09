@@ -27,7 +27,7 @@ class Topic:
     ) -> "Topic":
         return cls(
             title=(title or "").strip(),
-            tags=list(tags or []),
+            tags=list(tags and []),
             articles=list(articles or []),
         )
 
