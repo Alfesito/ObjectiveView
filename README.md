@@ -1,40 +1,71 @@
-# El Panorama
+# Objective View
 
-**El Panorama** es una plataforma local de inteligencia periodística desarrollada en Python. Su objetivo es reunir noticias de distintos medios sobre un mismo acontecimiento, contrastar la información disponible y generar resúmenes objetivos con referencias a los artículos originales.
+## Descripción
 
-## Qué hará
+Objective View es una aplicación web responsiva desarrollada en Python para analizar noticias procedentes de diferentes medios y generar artículos periodísticos de calidad mediante Ollama.
 
-- Buscar noticias nuevas en las fuentes configuradas cada 60 minutos.
-- Eliminar duplicados y agrupar artículos por acontecimiento.
-- Analizar individualmente los artículos y extraer hechos, fechas, cifras, declaraciones y fuentes.
-- Contrastar coincidencias y discrepancias entre medios.
-- Generar resúmenes objetivos en español, conservando las referencias originales.
-- Preparar borradores adaptados a X e Instagram.
-- Permitir revisar, editar, aprobar o rechazar cada resumen y publicación desde la interfaz.
-- Publicar únicamente después de una aprobación humana explícita.
+El usuario selecciona manualmente varios artículos sobre un mismo tema. El sistema analiza su contenido, permite validar las evidencias y genera una noticia unificada con un estilo periodístico natural, neutral y riguroso.
 
-## Arquitectura prevista
+El resultado del MVP es el análisis consolidado y el artículo revisado. La publicación
+en X y cualquier red social quedan fuera de este alcance.
 
-- **Python + Streamlit:** aplicación web y panel editorial.
-- **LangGraph:** coordinación de agentes y workflows recuperables.
-- **SQLite:** artículos, análisis, resúmenes, aprobaciones y publicaciones.
-- **Pydantic:** contratos y validación de datos.
-- **Skills Markdown:** metodología de extracción, contraste, redacción y control de calidad.
-- **MCP:** integración controlada con herramientas de publicación.
-- **OpenCode:** entorno de desarrollo y experimentación con agentes, prompts y skills.
-- **Modelos intercambiables:** proveedores API y modelos locales, según calidad, coste y disponibilidad.
+## Objetivo del MVP
 
-## Modo de funcionamiento
+Construir un flujo editorial asistido por IA que combine automatización y supervisión humana.
 
-El sistema se ejecuta de forma supervisada. Los agentes pueden recopilar, analizar y preparar contenido automáticamente, pero no pueden publicar por su cuenta. La aprobación del resumen y la aprobación de cada publicación son decisiones independientes.
+### Flujo principal
 
-El ordenador debe permanecer encendido y conectado para ejecutar las búsquedas programadas.
+1. Selección manual de artículos desde la aplicación.
+2. Selección de uno o varios tags con coincidencia AND sobre `body`, noticias de menos de 24 horas y título editorial opcional.
+3. Análisis individual mediante Article Analyst.
+4. Consolidación con análisis individuales.
+5. Redacción mediante News Editor.
+6. Revisión humana del artículo y del análisis consolidado.
+7. Confirmación humana del resultado editorial.
+8. Persistencia del análisis consolidado en JSON.
+
+El LLM recibe de cada noticia únicamente `title`, `subtitle` y `body`. Python
+construye el JSON histórico mínimo: fecha, conteos, cobertura, tags, metadatos y
+referencias. `articulos_analizados` contiene únicamente `id` y `url`.
+
+## Agentes del MVP
+
+| Agente | Responsabilidad |
+|---|---|
+| Article Analyst | Analizar individualmente los artículos. |
+| News Editor | Elaborar la noticia final. |
+| Revisión humana | Revisar el análisis, las evidencias y el artículo antes de confirmar. |
+No hay una fase separada de validación de evidencias. Ollama propone salidas
+estructuradas; el orquestador controla las transiciones y la persona revisa el
+resultado final antes de confirmarlo.
+
+## Tecnologías
+
+- Python.
+- Streamlit.
+- Ollama.
+- Pydantic.
+- Proveedores de modelos de lenguaje intercambiables.
+- pytest.
+
+## Principios del proyecto
+
+- Neutralidad periodística.
+- Trazabilidad de las fuentes.
+- Separación entre hechos y opiniones.
+- No inventar información.
+- Supervisión humana de las decisiones editoriales.
+- Calidad y naturalidad de la redacción.
+- Seguridad en el tratamiento de credenciales.
+
+## Fuera del MVP
+
+No se incluyen la búsqueda automática de noticias, clasificación automática de temas,
+verificación autónoma de evidencias, publicación en X, integración con redes sociales,
+scraping ni envío automático de noticias.
 
 ## Documentación
 
-- [`AGENTS.md`](AGENTS.md): instrucciones y principios para agentes de desarrollo.
-- [`architecture.md`](architecture.md): arquitectura técnica, agentes, workflows, skills, MCP, persistencia y plan de implementación.
-
-## Estado
-
-**Diseño y planificación del MVP.** La arquitectura está definida; las integraciones, workflows y servicios descritos deberán implementarse y probarse antes de considerarse operativos.
+- `AGENTS.md`: instrucciones y principios de desarrollo.
+- `docs/ollama.md`: instalación, configuración y contratos del cliente Ollama.
+- `docs/rendimiento-ollama.md`: plan de medición y optimización para equipos con memoria limitada.

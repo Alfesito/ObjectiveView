@@ -1,0 +1,101 @@
+[
+  {
+    "tema": "Gobierno, Partido Popular, Alberto Núñez Feijóo, Vox, España, Santiago Abascal",
+    "fecha_analisis": "2026-12-09T20:31:24.244108",
+    "total_articulos": 5,
+    "resumen_objetivo": "Resumen de los análisis individuales sobre la política interna de España y la coalición entre el Partido Popular (PP) y Vox para la estabilidad del Gobierno.",
+    "analisis_5w1h": {
+      "Juan Carlos I": "Juan Carlos I, exmonarca de España, ha anunciado su intención de regresar a vivir a España de forma permanente, tras la victoria del Partido Popular en las elecciones generales de 2026. El rey ha sido criticado por la izquierda por no rendir cuentas ante la ciudadanía por sus regularizaciones fiscales, mientras que la derecha apoya su regreso, especialmente el líder del PP, Alberto Núñez Feijóo.",
+      "Pedro Sánchez": "El líder del PP, Alberto Núñez Feijóo, ha defendido una coalición con Vox para la estabilidad del futuro Gobierno de España y ha apoyado un acuerdo programático antes del 23 de diciembre.",
+      "Alberto Núñez Feijóo": "Feijóo ha defendido una coalición bien fundada y bien fundamentada para la estabilidad del Gobierno de España, ha apoyado un acuerdo programático con Vox antes del 23 de diciembre, y ha considerado difícil hacer la investidura antes de Reyes.",
+      "Moncloa": "El líder del PP, Alberto Núñez Feijóo, espera que Vox entienda que no puede exigir condiciones imposibles y que el acuerdo con Vox se cierre pronto para garantizar la estabilidad del Gobierno.",
+      "Santiago Abascal": "El líder del PP, Alberto Núñez Feijóo, ha criticado la presencia de Santiago Abascal en los actos conmemorativos celebrados en el hemiciclo."
+    },
+    "puntos_comunes": [
+      "El PP busca estabilidad en el Gobierno de España",
+      "Vox apoya la coalición con el PP para la estabilidad del Gobierno",
+      "El PP espera que Vox entienda que no puede exigir condiciones imposibles"
+    ],
+    "divergencias": [
+      "La posición de Feijóo sobre la presencia de Abascal en los actos conmemorativos celebrados en el hemiciclo es diferente a la de la mayoría de los analistas."
+    ],
+    "cobertura_por_medio": {
+      "El Español": {
+        "articulos": 1,
+        "porcentaje": 20.0
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "porcentaje": 20.0
+      },
+      "20 Minutos": {
+        "articulos": 1,
+        "porcentaje": 20.0
+      },
+      "Público": {
+        "articulos": 1,
+        "porcentaje": 20.0
+      },
+      "La Razón": {
+        "articulos": 1,
+        "porcentaje": 20.0
+      }
+    },
+    "distribucion_articulos_por_medio": {
+      "El Español": 1,
+      "La Vanguardia": 1,
+      "20 Minutos": 1,
+      "Público": 1,
+      "La Razón": 1
+    },
+    "estadisticas": {
+      "total_articulos_analizados": 5
+    },
+    "lista_medios": [
+      "El Español",
+      "La Vanguardia",
+      "20 Minutos",
+      "Público",
+      "La Razón"
+    ],
+    "medios_unicos": 5,
+    "modelo_usado": "qwen2.5:1.5b",
+    "metodo": "análisis individual, revisión humana y consolidación estructurada",
+    "metadata": {
+      "version": 1,
+      "guardado_en": "2026-12-09T20:38:54.085226"
+    },
+    "noticias_analizadas": 5,
+    "tags_seleccionados": [
+      "Gobierno",
+      "Partido Popular",
+      "Alberto Núñez Feijóo",
+      "Vox",
+      "España",
+      "Santiago Abascal"
+    ],
+    "articulos_analizados": [
+      {
+        "id": "n1XuOY",
+        "url": "https://www.elespanol.com/reportajes/20261209/llegada-feijoo-reabre-regreso-juan-carlos-no-vive-zarzuela-paga-impuestos-espana-sanchez-frenaba/1003744481431_0.html"
+      },
+      {
+        "id": "lSeewN",
+        "url": "https://www.lavanguardia.com/politica/20261208/11703117/doctrina-cumple-ano.html"
+      },
+      {
+        "id": "WdMaFt",
+        "url": "https://www.20minutos.es/nacional/feijoo-busca-perfiles-tecnicos-con-experiencia-gestion-para-su-gobierno-los-que-no-pedira-carnet-afiliado-pp_7070749_0.html"
+      },
+      {
+        "id": "UVhUT1",
+        "url": "https://www.publico.es/politica/pp-espera-cerrar-acuerdo-vox-23-diciembre-pero-feijoo-ve-dificil-investidura-previa-reyes.html"
+      },
+      {
+        "id": "pdhk4O",
+        "url": "https://www.larazon.es/espana/barones-posicionan-favor-que-vox-gobierno_202612026b0f7bc35cb1082f89b9f6bf.html"
+      }
+    ],
+    "titulo_editorial": "El Gobierno de PP y VOX"
+  }
+]

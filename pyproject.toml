@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "objective-view"
+version = "0.1.0"
+description = "Flujo editorial supervisado de Objective View"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0",
+    "ollama>=0.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+ui = ["streamlit>=1.30"]
+llm = ["ollama>=0.4", "pydantic>=2.0"]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
