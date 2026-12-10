@@ -1,4 +1,5 @@
 # Shared application utilities.
+import hashlib
 import json
 import requests
 from collections import Counter
@@ -100,7 +101,12 @@ def guardar_analisis(nuevo_analisis):
     ]
 
     accion = "actualizado" if coincidencias else "añadido"
-    resultado = [nuevo_analisis] + analisis_filtrados
+    fecha_analisis = nuevo_analisis.get("fecha_analisis")
+    if not isinstance(fecha_analisis, str) or not fecha_analisis:
+        raise ValueError("El análisis debe incluir una fecha para generar su id.")
+    identificador = hashlib.md5(fecha_analisis.encode("utf-8")).hexdigest()
+    analisis_guardado = {**nuevo_analisis, "id": identificador}
+    resultado = [analisis_guardado] + analisis_filtrados
     _escribir_json_atomico(ANALISIS_FILE, resultado)
     return accion, len(resultado)
 

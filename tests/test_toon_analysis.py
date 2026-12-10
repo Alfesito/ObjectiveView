@@ -1,3 +1,4 @@
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -144,14 +145,43 @@ class ToonAnalysisTests(unittest.TestCase):
         self.assertNotIn("fecha_analisis", system_prompt)
 
         with tempfile.TemporaryDirectory() as directorio:
-            archivo = Path(directorio) / "data" / "historico.json"
+            archivo = Path(directorio) / "data" / "analisis_noticias.json"
             with patch.object(utils, "ANALISIS_FILE", archivo):
                 accion, total = utils.guardar_analisis(analisis)
                 guardado = json.loads(archivo.read_text(encoding="utf-8"))
 
         self.assertEqual((accion, total), ("añadido", 1))
-        self.assertEqual(guardado, [analisis])
+        self.assertEqual(len(guardado), 1)
+        self.assertEqual(guardado[0]["tema"], analisis["tema"])
+        self.assertEqual(
+            guardado[0]["id"],
+            hashlib.md5(analisis["fecha_analisis"].encode("utf-8")).hexdigest(),
+        )
         self.assertNotIn("metadata", guardado[0])
+
+    def test_saving_analyses_assigns_unique_ids(self):
+        with tempfile.TemporaryDirectory() as directorio:
+            archivo = Path(directorio) / "data" / "analisis_noticias.json"
+            with patch.object(utils, "ANALISIS_FILE", archivo):
+                utils.guardar_analisis(
+                    {
+                        "tema": "Otro tema",
+                        "resumen": "Nuevo",
+                        "fecha_analisis": "2026-12-10T12:00:00",
+                    }
+                )
+                utils.guardar_analisis(
+                    {
+                        "tema": "Segundo tema",
+                        "resumen": "Actualizado",
+                        "fecha_analisis": "2026-12-10T12:00:01",
+                    }
+                )
+                historico = json.loads(archivo.read_text(encoding="utf-8"))
+
+        self.assertEqual(len(historico), 2)
+        self.assertTrue(all(item.get("id") for item in historico))
+        self.assertNotEqual(historico[0]["id"], historico[1]["id"])
 
     def test_analysis_rejects_empty_response_without_a_second_model_call(self):
         article = {

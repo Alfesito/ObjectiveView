@@ -56,7 +56,7 @@ ObjectiveView/
 └── requirements.txt
 ```
 
-`config/.env` contiene la configuración local y no debe subirse al repositorio. `data/analisis_noticias.json` almacena el histórico de análisis.
+`config/.env` contiene la configuración local y no debe subirse al repositorio. `data/analisis_noticias.json` almacena el histórico de análisis; el `id` de cada análisis es el MD5 de `fecha_analisis`.
 
 
 ## Configuración
