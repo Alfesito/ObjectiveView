@@ -11,15 +11,20 @@ MODELOS = {
         "id": "gemini-3.1-flash-lite",
         "puede_generar_analisis": True,
     },
-    "Llama Prompt Guard 2 22M": {
+    "Openai GPT oss 20b": {
         "proveedor": "Groq",
-        "id": "meta-llama/llama-prompt-guard-2-22m",
-        "puede_generar_analisis": False,
+        "id": "openai/gpt-oss-20b",
+        "puede_generar_analisis": True,
     },
-    "Llama Prompt Guard 2 86M": {
+    "Openai GPT oss 120b": {
         "proveedor": "Groq",
-        "id": "meta-llama/llama-prompt-guard-2-86m",
-        "puede_generar_analisis": False,
+        "id": "openai/gpt-oss-120b",
+        "puede_generar_analisis": True,
+    },
+    "Qwen 3.8 27B": {
+        "proveedor": "Groq",
+        "id": "qwen/qwen3.8-27b",
+        "puede_generar_analisis": True,
     },
 }
 

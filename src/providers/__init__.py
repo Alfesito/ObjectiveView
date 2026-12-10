@@ -10,7 +10,14 @@ PROVIDERS = {
 }
 
 
-def analizar(nombre_modelo, noticias, tema, tags, callback_progreso=None):
+def analizar(
+    nombre_modelo,
+    noticias,
+    tema,
+    tags,
+    callback_progreso=None,
+    contexto_adicional="",
+):
     """Run the selected analysis-capable model through its provider adapter."""
     try:
         modelo = MODELOS[nombre_modelo]
@@ -33,4 +40,5 @@ def analizar(nombre_modelo, noticias, tema, tags, callback_progreso=None):
         tags,
         modelo["id"],
         callback_progreso=callback_progreso,
+        contexto_adicional=contexto_adicional,
     )

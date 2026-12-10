@@ -27,6 +27,23 @@ class ToonAnalysisTests(unittest.TestCase):
         )
         self.assertEqual(utils.filtrar_noticias(articles, [], limite=None), [])
 
+    def test_title_search_matches_normalized_title_without_requiring_tags(self):
+        matching = {
+            "title": "Última hora: Economía   española",
+            "body": "Sin relación.",
+        }
+        unrelated = {
+            "title": "Política nacional",
+            "body": "Menciona economía española.",
+        }
+
+        self.assertEqual(
+            utils.buscar_noticias_por_titulo(
+                [unrelated, matching], "ECONOMIA espanola", limite=None
+            ),
+            [matching],
+        )
+
     def test_news_feed_requires_a_configured_url(self):
         for news_url in (None, "", "   "):
             with self.subTest(news_url=news_url), patch.object(
@@ -54,30 +71,17 @@ class ToonAnalysisTests(unittest.TestCase):
                 "body": "Más información confirmada.",
             },
         ]
-        model_output = {
-            "tema": "Tema",
-            "fecha_analisis": "fecha ignorada",
-            "resumen": "Resumen objetivo.",
-            "hechos_clave": ["Hecho confirmado"],
-            "coincidencias": ["Ambos medios informan del suceso."],
-            "divergencias": [
-                {
-                    "aspecto": "Causas",
-                    "perspectivas": {"ABC": "Investigación abierta"},
-                }
-            ],
-            "omisiones_relevantes": [
-                {"medio": "ABC", "informacion": "Falta contexto."}
-            ],
-            "medios": {
-                "ABC": {"enfoque": "Investigación"},
-                "El Mundo": {"enfoque": "Cronología"},
-            },
-            "estadisticas": {"total_articulos": 99, "total_medios": 99},
-        }
+        model_output = (
+            "Contexto\nAntecedente confirmado.\n"
+            "Desarrollo\nOcurrió un hecho relevante.\n"
+            "Cronología\nLa secuencia comenzó el lunes.\n"
+            "Situación actual\nLa investigación sigue abierta.\n"
+            "Perspectivas informativas\nLos artículos difieren en el enfoque.\n"
+            "Cuestiones pendientes\nAún no se conoce el resultado."
+        )
 
         with patch.object(
-            gemini, "llamar_gemini_con_retry", return_value=toon_format.dumps(model_output)
+            gemini, "llamar_gemini_con_retry", return_value=model_output
         ) as llamar:
             analisis = analizar(
                 "Gemini 3.8 Flash", articles, "Tema", ["accidente"]
@@ -90,20 +94,13 @@ class ToonAnalysisTests(unittest.TestCase):
             toon_format.loads(contexto_toon),
             {
                 "tema": "Tema",
-                "tags": ["accidente"],
                 "articulos": [
                     {
-                        "medio": "ABC",
                         "titulo": "Primera noticia",
-                        "fecha": "2026-01-31",
-                        "url": "https://example.com/abc",
                         "texto": "Hechos confirmados.",
                     },
                     {
-                        "medio": "El Mundo",
                         "titulo": "Segunda noticia",
-                        "fecha": "2026-01-31",
-                        "url": "https://example.com/mundo",
                         "texto": "Más información confirmada.",
                     },
                 ],
@@ -114,18 +111,37 @@ class ToonAnalysisTests(unittest.TestCase):
             {
                 "tema",
                 "fecha_analisis",
-                "resumen",
-                "hechos_clave",
-                "coincidencias",
-                "divergencias",
-                "omisiones_relevantes",
+                "secciones",
                 "medios",
                 "estadisticas",
             },
         )
+        self.assertEqual(analisis["tema"], "Tema")
+        self.assertEqual(
+            analisis["secciones"],
+            {
+                "contexto": "Antecedente confirmado.",
+                "desarrollo": "Ocurrió un hecho relevante.",
+                "cronologia": "La secuencia comenzó el lunes.",
+                "situacion_actual": "La investigación sigue abierta.",
+                "perspectivas_informativas": "Los artículos difieren en el enfoque.",
+                "cuestiones_pendientes": "Aún no se conoce el resultado.",
+            },
+        )
+        self.assertTrue(analisis["fecha_analisis"])
         self.assertEqual(analisis["estadisticas"], {"total_articulos": 2, "total_medios": 2})
         self.assertEqual(analisis["medios"]["ABC"]["articulos"], 1)
         self.assertEqual(analisis["medios"]["ABC"]["urls"], ["https://example.com/abc"])
+        system_prompt = llamar.call_args.args[1][0]["content"]
+        self.assertIn("500-800 palabras", system_prompt)
+        self.assertIn("Cuestiones pendientes", system_prompt)
+        self.assertIn("En Desarrollo, relata de forma integrada", system_prompt)
+        self.assertIn("no enumeres periódicos", system_prompt)
+        self.assertIn("exactamente como texto plano", system_prompt)
+        self.assertIn("No uses Markdown", system_prompt)
+        self.assertNotIn("TOON", system_prompt)
+        self.assertNotIn("estadisticas", system_prompt)
+        self.assertNotIn("fecha_analisis", system_prompt)
 
         with tempfile.TemporaryDirectory() as directorio:
             archivo = Path(directorio) / "data" / "historico.json"
@@ -137,7 +153,7 @@ class ToonAnalysisTests(unittest.TestCase):
         self.assertEqual(guardado, [analisis])
         self.assertNotIn("metadata", guardado[0])
 
-    def test_analysis_retries_once_when_model_returns_invalid_toon(self):
+    def test_analysis_rejects_empty_response_without_a_second_model_call(self):
         article = {
             "newspaper": "ABC",
             "title": "Noticia",
@@ -145,43 +161,50 @@ class ToonAnalysisTests(unittest.TestCase):
             "url": "https://example.com/abc",
             "body": "Hechos confirmados.",
         }
-        valid_output = toon_format.dumps(
-            {
-                "tema": "Tema",
-                "fecha_analisis": "fecha",
-                "resumen": "Resumen.",
-                "hechos_clave": {"0": "Hecho confirmado, con contexto."},
-                "coincidencias": {"0": "Punto común entre medios."},
-                "divergencias": {
-                    "0": {
-                        "aspecto": "Causas, en investigación",
-                        "perspectivas": {"ABC": "Sin conclusión definitiva."},
-                    }
-                },
-                "omisiones_relevantes": {
-                    "0": {"medio": "ABC", "informacion": "Análisis pendiente."}
-                },
-                "medios": {"ABC": {"enfoque": "Investigación"}},
-                "estadisticas": {"total_articulos": 1, "total_medios": 1},
-            }
-        )
 
         with patch.object(
             gemini,
             "llamar_gemini_con_retry",
-            side_effect=["respuesta inválida", valid_output],
+            return_value=" \n ",
         ) as llamar:
-            resultado = gemini.analizar(
-                [article], "Tema", [], "gemini-3.8-flash"
+            with self.assertRaisesRegex(ValueError, "respuesta del modelo está vacía"):
+                gemini.analizar([article], "Tema", [], "gemini-3.8-flash")
+
+        self.assertEqual(llamar.call_count, 1)
+
+    def test_additional_context_is_included_in_model_context(self):
+        article = {
+            "newspaper": "ABC",
+            "title": "Noticia",
+            "date": "2026-01-31T10:00:00",
+            "url": "https://example.com/abc",
+            "body": "Hechos confirmados.",
+        }
+        model_output = (
+            "Contexto\nAntecedente.\nDesarrollo\nHechos.\n"
+            "Cronología\nFecha.\nSituación actual\nAbierta.\n"
+            "Perspectivas informativas\nCobertura.\n"
+            "Cuestiones pendientes\nResultado."
+        )
+
+        with patch.object(
+            gemini, "llamar_gemini_con_retry", return_value=model_output
+        ) as llamar:
+            analizar(
+                "Gemini 3.8 Flash",
+                [article],
+                "Tema",
+                [],
+                contexto_adicional="Prioriza la evolución durante 2026.",
             )
 
-        self.assertEqual(resultado["resumen"], "Resumen.")
-        self.assertEqual(resultado["hechos_clave"], ["Hecho confirmado, con contexto."])
+        contexto_toon = llamar.call_args.args[1][1]["content"].split(
+            "Contexto en TOON:\n", 1
+        )[1]
         self.assertEqual(
-            resultado["divergencias"][0]["aspecto"], "Causas, en investigación"
+            toon_format.loads(contexto_toon)["contexto_adicional"],
+            "Prioriza la evolución durante 2026.",
         )
-        self.assertEqual(llamar.call_count, 2)
-        self.assertIn("Respuesta a corregir:", llamar.call_args.args[1][1]["content"])
 
     def test_gemini_uses_interactions_api_and_extracts_model_text(self):
         response = {

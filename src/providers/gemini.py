@@ -57,7 +57,14 @@ def llamar_gemini_con_retry(model_name, messages, max_retries=3):
     return "\n".join(textos).strip()
 
 
-def analizar(noticias, tema, tags, model_name, callback_progreso=None):
+def analizar(
+    noticias,
+    tema,
+    tags,
+    model_name,
+    callback_progreso=None,
+    contexto_adicional="",
+):
     if obtener_modelo_por_id("Gemini", model_name) is None:
         raise ValueError(f"Modelo Gemini no configurado: {model_name}")
 
@@ -68,4 +75,5 @@ def analizar(noticias, tema, tags, model_name, callback_progreso=None):
         model_name,
         lambda model, messages: llamar_gemini_con_retry(model, messages),
         callback_progreso,
+        contexto_adicional,
     )

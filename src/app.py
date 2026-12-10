@@ -2,21 +2,18 @@
 import streamlit as st
 import json
 from datetime import datetime
-from src.topic import Topic
-from src.providers import analizar as analizar_con_proveedor
-from src.providers.modelos import MODELOS
-from src.utils import (
+from topic import Topic
+from providers import analizar as analizar_con_proveedor
+from providers.modelos import MODELOS
+from utils import (
     cargar_noticias,
     cargar_tags,
     filtrar_noticias,
+    buscar_noticias_por_titulo,
     guardar_analisis,
     cargar_analisis_historico,
     buscar_analisis_por_titulo,
-    eliminar_analisis,
-    exportar_analisis_individual
-)
-from src.visualization_utils import (
-    generar_resumen_ejecutivo
+    eliminar_analisis
 )
 
 
@@ -104,9 +101,18 @@ if 'tags_disponibles' not in st.session_state:
 if 'analisis_resultado' not in st.session_state:
     st.session_state.analisis_resultado = None
 if 'analisis_historico' not in st.session_state:
-    st.session_state.analisis_historico = cargar_analisis_historico()
+    try:
+        st.session_state.analisis_historico = cargar_analisis_historico()
+    except Exception as e:
+        # Un histórico corrupto no debe bloquear el análisis ni tratarse como vacío.
+        st.session_state.analisis_historico = []
+        st.error(
+            f"No se pudo cargar el histórico. No se sobrescribirán sus datos: {e}"
+        )
 if 'topic' not in st.session_state:
     st.session_state.topic = None
+if 'analisis_pendiente_guardar' not in st.session_state:
+    st.session_state.analisis_pendiente_guardar = False
 
 
 # Cargar datos
@@ -124,55 +130,124 @@ if st.session_state.noticias is None:
 # Formulario de configuración
 with st.container():
     st.subheader("1️⃣ Configuración del Análisis")
-    
-    col1, col2 = st.columns([2, 1])
-    
-    with col1:
-        # Selector de tags
-        tags_seleccionados = st.multiselect(
-            "🏷️ Selecciona los tags del tema a analizar:",
-            options=st.session_state.tags_disponibles,
-            help="Solo se analizarán noticias que incluyan todos los tags seleccionados.",
-            max_selections=10
-        )
-    
-    with col2:
-        # Contador de noticias
-        if tags_seleccionados:
-            noticias_temp_todas = filtrar_noticias(
-                st.session_state.noticias, tags_seleccionados, limite=None
-            )
-            total_encontradas = len(noticias_temp_todas)
-            noticias_a_analizar = min(total_encontradas, 30)
-            
-            # Obtener medios de las 30 más recientes
-            noticias_temp = filtrar_noticias(st.session_state.noticias, tags_seleccionados, limite=30)
-            medios_diferentes = len(set([n['newspaper'] for n in noticias_temp]))
-            
-            st.metric("📰 Noticias encontradas", total_encontradas)
-            
-            if total_encontradas > 30:
-                st.metric("🔍 Se analizarán", "30 (más recientes)", delta=f"-{total_encontradas - 30}")
-                st.info(f"ℹ️ Se usarán las 30 noticias más recientes")
-            else:
-                st.metric("🔍 Se analizarán", noticias_a_analizar)
-            
-            st.metric("📺 Medios diferentes", medios_diferentes)
-    
-    # Input de título
+    tags_seleccionados = st.multiselect(
+        "🏷️ Selecciona los tags del tema a analizar:",
+        options=st.session_state.tags_disponibles,
+        help="Cada tag seleccionado debe aparecer en los tags o en el texto de la noticia.",
+        max_selections=10,
+    )
+    busqueda_titulo = st.text_input(
+        "🔎 Buscar noticias por título (opcional):",
+        placeholder="Escribe una palabra o frase del título",
+        help="Puedes seleccionar estos resultados aunque no coincidan con los tags.",
+    )
     titulo_tema = st.text_input(
         "📝 Define el título del tema:",
         placeholder="Ej: Caso Ábalos y relación con Pedro Sánchez",
         help="Este será el título del análisis generado",
         max_chars=200
     )
+    contexto_adicional = st.text_area(
+        "🧭 Contexto para orientar el análisis (opcional):",
+        placeholder="Indica qué aspecto, periodo o pregunta quieres que la IA tenga especialmente en cuenta.",
+        help="Se enviará al modelo junto con los artículos seleccionados.",
+        max_chars=2000,
+    )
+
+
+noticias_por_tags = (
+    filtrar_noticias(st.session_state.noticias, tags_seleccionados, limite=30)
+    if tags_seleccionados
+    else []
+)
+noticias_por_titulo = (
+    buscar_noticias_por_titulo(
+        st.session_state.noticias, busqueda_titulo, limite=30
+    )
+    if busqueda_titulo.strip()
+    else []
+)
+indices_por_identidad = {
+    id(noticia): indice
+    for indice, noticia in enumerate(st.session_state.noticias)
+}
+indices_por_tags = {
+    indices_por_identidad[id(noticia)] for noticia in noticias_por_tags
+}
+indices_candidatos_ordenados = list(dict.fromkeys(
+    [
+        *(indices_por_identidad[id(noticia)] for noticia in noticias_por_tags),
+        *(indices_por_identidad[id(noticia)] for noticia in noticias_por_titulo),
+    ]
+))
+
+st.subheader("2️⃣ Selecciona las noticias")
+noticias_seleccionadas = []
+if not indices_candidatos_ordenados:
+    st.info("Selecciona tags o busca una palabra/frase del título para ver noticias.")
+else:
+    st.caption(
+        f"{len(indices_candidatos_ordenados)} noticias disponibles. "
+        "Las que coinciden con los tags aparecen seleccionadas inicialmente."
+    )
+    for indice in indices_candidatos_ordenados:
+        noticia = st.session_state.noticias[indice]
+        clave_checkbox = f"noticia_seleccionada_{indice}"
+        if clave_checkbox not in st.session_state:
+            st.session_state[clave_checkbox] = indice in indices_por_tags
+
+        with st.container(border=True):
+            st.checkbox(
+                f"{noticia.get('title', 'Noticia sin título')} · "
+                f"{noticia.get('newspaper', 'Medio desconocido')}",
+                key=clave_checkbox,
+            )
+            fecha = noticia.get("date")
+            if fecha:
+                try:
+                    fecha_dt = datetime.fromisoformat(
+                        str(fecha).replace("Z", "+00:00")
+                    )
+                    formato_fecha = (
+                        "%d/%m/%Y %H:%M %Z"
+                        if fecha_dt.tzinfo
+                        else "%d/%m/%Y %H:%M"
+                    )
+                    fecha_legible = fecha_dt.strftime(formato_fecha).strip()
+                except (TypeError, ValueError):
+                    fecha_legible = str(fecha)
+                st.caption(f"📅 {fecha_legible}")
+            url = noticia.get("url")
+            if url:
+                st.markdown(f"[Abrir noticia original]({url})")
+            with st.expander("Leer cuerpo de la noticia"):
+                st.write(
+                    noticia.get("body")
+                    or noticia.get("content")
+                    or "Sin cuerpo disponible."
+                )
+
+        if st.session_state[clave_checkbox]:
+            noticias_seleccionadas.append(noticia)
+
+    if len(noticias_seleccionadas) > 30:
+        st.warning("Puedes seleccionar como máximo 30 noticias para el análisis.")
+    if noticias_por_tags and noticias_por_titulo:
+        coincidencias_adicionales = sum(
+            indices_por_identidad[id(noticia)] not in indices_por_tags
+            for noticia in noticias_por_titulo
+        )
+        st.caption(
+            f"{len(noticias_por_tags)} coincidencias por tags; "
+            f"{coincidencias_adicionales} resultados adicionales por título."
+        )
 
 
 # Verificar si existe análisis previo
 if titulo_tema:
     analisis_existente = buscar_analisis_por_titulo(titulo_tema)
     if analisis_existente:
-        st.info("ℹ️ Ya existe un análisis con este título. Si generas uno nuevo, se sobrescribirá.")
+        st.info("ℹ️ Ya existe un análisis con este título. Si guardas el nuevo resultado, actualizará el registro existente.")
 
 
 # Botón de análisis
@@ -187,7 +262,8 @@ with col_btn2:
         "🚀 Generar Análisis con IA",
         type="primary",
         disabled=(
-            not (tags_seleccionados and titulo_tema)
+            not (noticias_seleccionadas and titulo_tema)
+            or len(noticias_seleccionadas) > 30
             or not configuracion_modelo["puede_generar_analisis"]
         ),
         use_container_width=True
@@ -195,24 +271,12 @@ with col_btn2:
 
 
 if analizar_btn:
-    # Filtrar noticias (automáticamente limita a 30 más recientes)
-    noticias_filtradas = filtrar_noticias(st.session_state.noticias, tags_seleccionados, limite=30)
-    
-    if len(noticias_filtradas) == 0:
-        st.error("❌ No se encontraron noticias con los tags seleccionados")
-        st.stop()
-    
-    # Contar total antes del límite
-    total_sin_limite = len(
-        filtrar_noticias(st.session_state.noticias, tags_seleccionados, limite=None)
-    )
-    
+    noticias_filtradas = noticias_seleccionadas
     medios_unicos = len(set([n['newspaper'] for n in noticias_filtradas]))
-    
-    if total_sin_limite > 30:
-        st.info(f"📊 Analizando las **30 noticias más recientes** de {total_sin_limite} encontradas, de **{medios_unicos}** medios diferentes...")
-    else:
-        st.info(f"📊 Analizando **{len(noticias_filtradas)}** noticias de **{medios_unicos}** medios diferentes...")
+    st.info(
+        f"📊 Analizando **{len(noticias_filtradas)}** noticias de "
+        f"**{medios_unicos}** medios diferentes..."
+    )
     
     topic = Topic.from_selection(
         titulo_tema,
@@ -232,30 +296,17 @@ if analizar_btn:
             analisis = analizar_con_proveedor(
                 modelo_seleccionado,
                 *topic.to_provider_inputs(),
-                callback_progreso=actualizar_progreso
+                callback_progreso=actualizar_progreso,
+                contexto_adicional=contexto_adicional,
             )
             
             # Guardar en sesión
             st.session_state.analisis_resultado = analisis
             st.session_state.topic = topic.with_result(analisis)
-            
-            # Limpiar placeholder de progreso
+            st.session_state.analisis_pendiente_guardar = True
+
+            # La generación no persiste el resultado: el usuario decide si lo guarda.
             progress_placeholder.empty()
-            
-            # Guardar en archivo con persistencia
-            try:
-                accion, total = guardar_analisis(analisis)
-                
-                if accion == "actualizado":
-                    st.success(f"✅ Análisis completado y **actualizado** en el histórico (Total: {total} análisis guardados)")
-                else:
-                    st.success(f"✅ Análisis completado y **añadido** al histórico (Total: {total} análisis guardados)")
-                
-                # Actualizar histórico en sesión
-                st.session_state.analisis_historico = cargar_analisis_historico()
-                
-            except Exception as e:
-                st.warning(f"⚠️ Análisis completado pero no se pudo guardar en archivo: {str(e)}")
             
         except Exception as e:
             progress_placeholder.empty()
@@ -273,30 +324,67 @@ if st.session_state.analisis_resultado:
     fecha_analisis = analisis.get('fecha_analisis')
     if fecha_analisis:
         st.caption(f"Fecha de análisis: {fecha_analisis}")
-    
+
+    if st.session_state.analisis_pendiente_guardar:
+        st.info("Este análisis todavía no se ha guardado en el histórico.")
+        if st.button("💾 Guardar análisis", type="primary", key="guardar_analisis_btn"):
+            try:
+                accion, total = guardar_analisis(analisis)
+                st.session_state.analisis_historico = cargar_analisis_historico()
+                st.session_state.analisis_pendiente_guardar = False
+                if accion == "actualizado":
+                    st.success(
+                        f"Análisis actualizado en el histórico. Total: {total} análisis guardados."
+                    )
+                else:
+                    st.success(
+                        f"Análisis añadido al principio del histórico. Total: {total} análisis guardados."
+                    )
+            except Exception as e:
+                st.error(f"No se pudo guardar el análisis. El resultado sigue disponible en pantalla: {e}")
+
     # Tabs para organizar resultados
-    tab1, tab2, tab3, tab4, tab5 = st.tabs([
+    tab1, tab2, tab3 = st.tabs([
         "📝 Resumen",
         "📊 Estadísticas",
-        "🚫 Omisiones",
-        "🔄 Divergencias",
         "💾 JSON Completo"
     ])
     
     with tab1:
-        st.markdown(generar_resumen_ejecutivo(analisis))
-        st.markdown("---")
         st.subheader(f"📰 {analisis['tema']}")
-        st.write(analisis.get('resumen', analisis.get('resumen_objetivo', 'Sin resumen disponible.')))
+        secciones = analisis.get('secciones')
+        if isinstance(secciones, dict) and secciones:
+            titulos_secciones = {
+                "contexto": "Contexto",
+                "desarrollo": "Desarrollo",
+                "cronologia": "Cronología",
+                "situacion_actual": "Situación actual",
+                "perspectivas_informativas": "Perspectivas informativas",
+                "cuestiones_pendientes": "Cuestiones pendientes",
+            }
+            for clave, titulo in titulos_secciones.items():
+                contenido = secciones.get(clave)
+                if isinstance(contenido, str) and contenido.strip():
+                    st.markdown(f"### {titulo}")
+                    st.markdown(contenido)
+        else:
+            st.write(
+                analisis.get(
+                    'resumen',
+                    analisis.get('resumen_objetivo', 'Sin resumen disponible.')
+                )
+            )
 
-        st.markdown("### 🔎 Hechos clave")
-        for hecho in analisis.get('hechos_clave', []):
-            st.markdown(f"- {hecho}")
+        if 'hechos_clave' in analisis:
+            st.markdown("### 🔎 Hechos clave")
+            for hecho in analisis.get('hechos_clave', []):
+                st.markdown(f"- {hecho}")
 
-        st.markdown("### ✅ Coincidencias entre medios")
-        coincidencias = analisis.get('coincidencias', analisis.get('puntos_comunes', []))
-        for coincidencia in coincidencias:
-            st.markdown(f"- {coincidencia}")
+        if 'coincidencias' in analisis or 'puntos_comunes' in analisis:
+            st.markdown("### ✅ Coincidencias entre medios")
+            coincidencias = analisis.get('coincidencias', analisis.get('puntos_comunes', []))
+            for coincidencia in coincidencias:
+                st.markdown(f"- {coincidencia}")
 
     with tab2:
         st.subheader("📊 Estadísticas y medios")
@@ -311,7 +399,9 @@ if st.session_state.analisis_resultado:
         if medios:
             for medio, datos in medios.items():
                 with st.expander(f"📰 {medio}"):
-                    st.write(datos.get('enfoque', datos.get('enfoque_principal', '')))
+                    enfoque = datos.get('enfoque', datos.get('enfoque_principal'))
+                    if enfoque:
+                        st.write(enfoque)
                     st.metric("Artículos", datos.get('articulos', datos.get('num_articulos', 0)))
                     for url in datos.get('urls', []):
                         st.markdown(f"- [{url}]({url})")
@@ -323,33 +413,6 @@ if st.session_state.analisis_resultado:
                         st.markdown(f"- [{url}]({url})")
 
     with tab3:
-        st.subheader("🚫 Omisiones relevantes")
-        omisiones = analisis.get('omisiones_relevantes', analisis.get('omisiones_importantes', []))
-        if omisiones:
-            for omision in omisiones:
-                informacion = omision.get('informacion', omision.get('informacion_omitida', ''))
-                st.warning(f"**{omision.get('medio', 'Medio')}**: {informacion}")
-        else:
-            st.info("No se han identificado omisiones relevantes.")
-
-    with tab4:
-        st.subheader("🔄 Divergencias entre medios")
-        divergencias = analisis.get('divergencias', analisis.get('divergencias_principales', []))
-        if divergencias:
-            for indice, divergencia in enumerate(divergencias, 1):
-                with st.expander(f"{indice}. {divergencia.get('aspecto', 'Aspecto')}"):
-                    perspectivas = divergencia.get(
-                        'perspectivas', divergencia.get('perspectivas_medios', {})
-                    )
-                    if isinstance(perspectivas, dict):
-                        for medio, perspectiva in perspectivas.items():
-                            st.markdown(f"**{medio}:** {perspectiva}")
-                    else:
-                        st.write(perspectivas)
-        else:
-            st.info("No se han identificado divergencias relevantes.")
-
-    with tab5:
         st.subheader("💾 JSON Completo del Análisis")
         
         # Botón de descarga
@@ -433,24 +496,8 @@ else:
             # Botón para ver completo
             if st.button("👁️ Ver Análisis Completo", key="view_full_btn"):
                 st.session_state.analisis_resultado = analisis_mostrar
+                st.session_state.analisis_pendiente_guardar = False
                 st.rerun()
-            
-            # Manejo de exportación
-            if exportar_btn:
-                try:
-                    filename = exportar_analisis_individual(analisis_mostrar)
-                    with open(filename, 'r', encoding='utf-8') as f:
-                        contenido = f.read()
-                    st.download_button(
-                        label="⬇️ Descargar archivo exportado",
-                        data=contenido,
-                        file_name=filename.split('/')[-1],
-                        mime="application/json",
-                        key="download_export_btn"
-                    )
-                    st.success(f"✅ Análisis exportado correctamente")
-                except Exception as e:
-                    st.error(f"Error al exportar: {str(e)}")
             
             # Manejo de eliminación
             if eliminar_btn:

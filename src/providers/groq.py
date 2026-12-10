@@ -31,7 +31,14 @@ def llamar_groq_con_retry(model_name, messages, max_retries=5):
         raise RuntimeError("La respuesta de Groq no contiene texto generado.") from error
 
 
-def analizar(noticias, tema, tags, model_name, callback_progreso=None):
+def analizar(
+    noticias,
+    tema,
+    tags,
+    model_name,
+    callback_progreso=None,
+    contexto_adicional="",
+):
     modelo = obtener_modelo_por_id("Groq", model_name)
     if modelo is None:
         raise ValueError(f"Modelo Groq no configurado: {model_name}")
@@ -47,4 +54,5 @@ def analizar(noticias, tema, tags, model_name, callback_progreso=None):
         model_name,
         lambda model, messages: llamar_groq_con_retry(model, messages),
         callback_progreso,
+        contexto_adicional,
     )

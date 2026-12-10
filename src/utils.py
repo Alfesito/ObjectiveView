@@ -4,6 +4,9 @@ import requests
 from collections import Counter
 from datetime import datetime
 import os
+import re
+import tempfile
+import unicodedata
 from dotenv import load_dotenv
 from pathlib import Path
 
@@ -16,79 +19,112 @@ TAGS_JSON_URL = os.getenv("TAGS_JSON_URL") or (
     "refs/heads/main/data/tag_dictionary.json"
 )
 
-ANALISIS_FILE = Path(__file__).resolve().parent.parent / "data" / "analisis_historico.json"
+ANALISIS_FILE = Path(__file__).resolve().parent.parent / "data" / "analisis_noticias.json"
+
+
+def _normalizar_tema(tema):
+    """Normaliza el nombre de un tema para comparar registros sin duplicarlos."""
+    return tema.strip().casefold() if isinstance(tema, str) else ""
+
+
+def _leer_archivo_analisis(ruta):
+    """Lee y valida un histórico. Un archivo corrupto nunca se interpreta como vacío."""
+    try:
+        with open(ruta, "r", encoding="utf-8") as archivo:
+            datos = json.load(archivo)
+    except json.JSONDecodeError as error:
+        raise ValueError(f"El archivo de análisis contiene JSON inválido: {ruta}") from error
+
+    if not isinstance(datos, list):
+        raise ValueError(f"El histórico debe contener una lista JSON: {ruta}")
+    if not all(isinstance(item, dict) for item in datos):
+        raise ValueError(f"Todos los elementos del histórico deben ser objetos JSON: {ruta}")
+    return datos
+
+
+def _escribir_json_atomico(ruta, datos):
+    """Escribe en un temporal y sustituye el destino solo cuando termina correctamente."""
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    temporal = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            dir=ruta.parent,
+            prefix=f".{ruta.name}.",
+            suffix=".tmp",
+            delete=False,
+        ) as archivo:
+            temporal = Path(archivo.name)
+            json.dump(datos, archivo, ensure_ascii=False, indent=2)
+            archivo.write("\n")
+            archivo.flush()
+            os.fsync(archivo.fileno())
+        os.replace(temporal, ruta)
+    except Exception:
+        if temporal is not None:
+            temporal.unlink(missing_ok=True)
+        raise
+
 
 def inicializar_almacenamiento():
+    """Inicializa el histórico activo si todavía no existe."""
     ANALISIS_FILE.parent.mkdir(parents=True, exist_ok=True)
     if not ANALISIS_FILE.exists():
-        with open(ANALISIS_FILE, 'w', encoding='utf-8') as f:
-            json.dump([], f, ensure_ascii=False, indent=2)
+        _escribir_json_atomico(ANALISIS_FILE, [])
+
 
 def cargar_analisis_historico():
     inicializar_almacenamiento()
-    try:
-        with open(ANALISIS_FILE, 'r', encoding='utf-8') as f:
-            return json.load(f)
-    except (json.JSONDecodeError, FileNotFoundError):
-        return []
+    return _leer_archivo_analisis(ANALISIS_FILE)
+
 
 def guardar_analisis(nuevo_analisis):
+    """Añade el análisis al principio o actualiza el tema existente y lo mueve arriba."""
+    if not isinstance(nuevo_analisis, dict):
+        raise ValueError("El análisis que se va a guardar debe ser un objeto JSON.")
+
+    titulo_nuevo = _normalizar_tema(nuevo_analisis.get("tema"))
+    if not titulo_nuevo:
+        raise ValueError("El análisis debe incluir un tema no vacío.")
+
     inicializar_almacenamiento()
     analisis_existentes = cargar_analisis_historico()
-    titulo_nuevo = nuevo_analisis.get('tema', '').strip().lower()
-    indice_existente = None
+    coincidencias = [
+        item for item in analisis_existentes
+        if _normalizar_tema(item.get("tema")) == titulo_nuevo
+    ]
+    analisis_filtrados = [
+        item for item in analisis_existentes
+        if _normalizar_tema(item.get("tema")) != titulo_nuevo
+    ]
 
-    for i, analisis in enumerate(analisis_existentes):
-        titulo_existente = analisis.get('tema', '').strip().lower()
-        if titulo_existente == titulo_nuevo:
-            indice_existente = i
-            break
+    accion = "actualizado" if coincidencias else "añadido"
+    resultado = [nuevo_analisis] + analisis_filtrados
+    _escribir_json_atomico(ANALISIS_FILE, resultado)
+    return accion, len(resultado)
 
-    if indice_existente is not None:
-        analisis_existentes[indice_existente] = nuevo_analisis
-        accion = "actualizado"
-    else:
-        analisis_existentes.append(nuevo_analisis)
-        accion = "añadido"
-
-    with open(ANALISIS_FILE, 'w', encoding='utf-8') as f:
-        json.dump(analisis_existentes, f, ensure_ascii=False, indent=2)
-
-    return accion, len(analisis_existentes)
 
 def buscar_analisis_por_titulo(titulo):
-    analisis_existentes = cargar_analisis_historico()
-    titulo_buscar = titulo.strip().lower()
-    for analisis in analisis_existentes:
-        if analisis.get('tema', '').strip().lower() == titulo_buscar:
+    titulo_buscar = _normalizar_tema(titulo)
+    if not titulo_buscar:
+        return None
+    for analisis in cargar_analisis_historico():
+        if _normalizar_tema(analisis.get("tema")) == titulo_buscar:
             return analisis
     return None
 
 def eliminar_analisis(titulo):
     analisis_existentes = cargar_analisis_historico()
-    titulo_eliminar = titulo.strip().lower()
+    titulo_eliminar = _normalizar_tema(titulo)
     analisis_filtrados = [
-        a for a in analisis_existentes 
-        if a.get('tema', '').strip().lower() != titulo_eliminar
+        item for item in analisis_existentes
+        if _normalizar_tema(item.get("tema")) != titulo_eliminar
     ]
     eliminados = len(analisis_existentes) - len(analisis_filtrados)
     if eliminados > 0:
-        with open(ANALISIS_FILE, 'w', encoding='utf-8') as f:
-            json.dump(analisis_filtrados, f, ensure_ascii=False, indent=2)
+        _escribir_json_atomico(ANALISIS_FILE, analisis_filtrados)
     return eliminados
-
-def exportar_analisis_individual(analisis, directorio="exports"):
-    Path(directorio).mkdir(exist_ok=True)
-    titulo_safe = "".join(
-        c if c.isalnum() or c in (' ', '_', '-') else '_' 
-        for c in analisis['tema']
-    )
-    titulo_safe = titulo_safe[:50]
-    timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
-    filename = f"{directorio}/{titulo_safe}_{timestamp}.json"
-    with open(filename, 'w', encoding='utf-8') as f:
-        json.dump(analisis, f, ensure_ascii=False, indent=2)
-    return filename
 
 def cargar_noticias():
     """Carga noticias desde el feed JSON publicado en GitHub."""
@@ -130,13 +166,68 @@ def extraer_tags_unicos(noticias):
         todos_tags.update(noticia.get('tags', []))
     return sorted(list(todos_tags))
 
+def _normalizar_texto_busqueda(valor):
+    """Normaliza texto para búsquedas sin distinguir mayúsculas, tildes o puntuación."""
+    if not isinstance(valor, str):
+        return ""
+
+    texto = unicodedata.normalize("NFKD", valor).casefold()
+    texto = "".join(caracter for caracter in texto if not unicodedata.combining(caracter))
+    texto = "".join(caracter if caracter.isalnum() else " " for caracter in texto)
+    return " ".join(texto.split())
+
+
+def _noticia_contiene_tag(noticia, tag_normalizado):
+    """Comprueba un tag en metadatos o como término/frase en el texto de la noticia."""
+    tags_noticia = noticia.get("tags", [])
+    if isinstance(tags_noticia, str):
+        tags_noticia = [tags_noticia]
+    elif not isinstance(tags_noticia, (list, tuple, set)):
+        tags_noticia = []
+
+    if any(_normalizar_texto_busqueda(tag) == tag_normalizado for tag in tags_noticia):
+        return True
+
+    campos_texto = (
+        noticia.get("title"),
+        noticia.get("subtitle"),
+        noticia.get("body"),
+        noticia.get("content"),
+    )
+
+    # Buscar cada campo por separado evita crear coincidencias entre el final de un
+    # campo y el principio de otro. Los espacios evitan coincidencias parciales.
+    return any(
+        f" {tag_normalizado} " in f" {_normalizar_texto_busqueda(campo)} "
+        for campo in campos_texto
+        if isinstance(campo, str) and campo.strip()
+    )
+
+
 def filtrar_noticias(noticias, tags_seleccionados, limite=30):
-    noticias_filtradas = []
-    for noticia in noticias:
-        if tags_seleccionados and all(
-            tag in noticia.get('tags', []) for tag in tags_seleccionados
-        ):
-            noticias_filtradas.append(noticia)
+    """Filtra por todos los tags seleccionados, buscando en tags y texto normalizado.
+
+    Cada tag puede coincidir con una etiqueta estructurada de la noticia o aparecer
+    como palabra/frase en su título, subtítulo, body o content. Se eliminan diferencias
+    de mayúsculas, tildes, puntuación y espacios antes de comparar.
+    """
+    tags_normalizados = [
+        tag_normalizado
+        for tag_normalizado in (
+            _normalizar_texto_busqueda(tag) for tag in (tags_seleccionados or [])
+        )
+        if tag_normalizado
+    ]
+
+    if not tags_normalizados:
+        return []
+
+    noticias_filtradas = [
+        noticia
+        for noticia in noticias
+        if isinstance(noticia, dict)
+        and all(_noticia_contiene_tag(noticia, tag) for tag in tags_normalizados)
+    ]
 
     try:
         noticias_filtradas_ordenadas = sorted(
@@ -144,13 +235,40 @@ def filtrar_noticias(noticias, tags_seleccionados, limite=30):
             key=lambda x: datetime.fromisoformat(x.get('date', '').replace('Z', '+00:00')),
             reverse=True
         )
-    except:
+    except (TypeError, ValueError):
         noticias_filtradas_ordenadas = noticias_filtradas
 
     if limite is not None and len(noticias_filtradas_ordenadas) > limite:
         return noticias_filtradas_ordenadas[:limite]
 
     return noticias_filtradas_ordenadas
+
+
+def buscar_noticias_por_titulo(noticias, consulta, limite=30):
+    """Busca una palabra o frase normalizada únicamente en el título."""
+    consulta_normalizada = _normalizar_texto_busqueda(consulta)
+    if not consulta_normalizada:
+        return []
+
+    resultados = [
+        noticia
+        for noticia in noticias
+        if isinstance(noticia, dict)
+        and consulta_normalizada
+        in f" {_normalizar_texto_busqueda(noticia.get('title'))} "
+    ]
+    try:
+        resultados.sort(
+            key=lambda noticia: datetime.fromisoformat(
+                noticia.get("date", "").replace("Z", "+00:00")
+            ),
+            reverse=True,
+        )
+    except (TypeError, ValueError):
+        pass
+
+    return resultados if limite is None else resultados[:limite]
+
 
 def generar_estadisticas(noticias_filtradas):
     """Genera estadísticas de cobertura"""
