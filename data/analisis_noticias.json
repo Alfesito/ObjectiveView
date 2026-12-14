@@ -1,5 +1,327 @@
 [
   {
+    "tema": "Newsletter Internacional 2026-12-14 13:28",
+    "fecha_analisis": "2026-12-14T13:31:31.334961",
+    "secciones": {
+      "contexto": "El panorama internacional se encuentra marcado por tensiones geopolíticas y militares en Oriente Próximo, citas multilaterales de alto nivel, fricciones de seguridad cibernética y cambios de calado en la política europea e interna de Estados Unidos. Estos acontecimientos coinciden en un escenario global caracterizado por disputas energéticas, crisis presupuestarias y la reorganización de alianzas.",
+      "desarrollo": "En Estados Unidos, la cumbre del G20 reúne a los mandatarios internacionales en Florida, teniendo como sede principal el club de golf privado de Donald Trump en Miami y una cena en Mar-a-Lago. El encuentro multilateral se desarrolla en un contexto de discusiones marcadas por el espionaje chino y el acercamiento a Rusia, al tiempo que coincide con el fallecimiento a los 88 años del ex primer ministro de Canadá, Paul Martin, reconocido por haber sido uno de los impulsores de la creación del foro del G20. En el plano legislativo estadounidense, el Senado aprobó con 82 votos a favor y 14 en contra un plan de financiación provisional para evitar la paralización del Gobierno federal. El texto legislativo no contempló restricciones a la financiación bélica respecto a Irán ni la partida de 50.000 millones de dólares solicitada por la presidencia para modernizar el sistema de control de tráfico aéreo.\n\nEn Oriente Próximo, el conflicto regional se intensificó con un ataque de la Guardia Revolucionaria de Irán contra la base aérea de Ali al Salem en Kuwait. Las autoridades iraníes justificaron la acción militar como una represalia ante una ofensiva estadounidense previa contra torres de telecomunicaciones en la isla de Hengam, señalando que las instalaciones atacadas en Kuwait operaban un centro radioguiado de respaldo a drones de Estados Unidos en el golfo Pérsico. Simultáneamente, la navegación comercial continúa bajo riesgo tras el impacto de un proyectil de procedencia desconocida contra un buque cisterna a 20 kilómetros de la costa de Omán, en el estrecho de Ormuz, provocando fuego en la embarcación pero sin registrar víctimas fatales.\n\nEn Europa, el Gobierno británico anunció sanciones contra el Centro 16 del Servicio Federal de Seguridad de Rusia (FSB), acusando a esta división de inteligencia de haber ejecutado un ciberataque contra la infraestructura energética de Reino Unido en junio, acción que causó un perjuicio acotado. En el ámbito político interno de Alemania, el land de Sajonia-Anhalt invistió a Ulrich Siegmund, constituyendo el primer ejecutivo regional encabezado por el partido Alternativa para Alemania (AfD) desde 1945, lo que provocó manifestaciones multitudinarias de protesta en varias localidades. Por otra parte, en Serbia, una cadena de explosiones en una factoría de explosivos cercana a Belgrado dejó al menos 13 fallecidos y cerca de 1.800 heridos; el Ministerio de Defensa local mantiene abierta la hipótesis de un posible sabotaje mientras continúa el registro del recinto.",
+      "cronologia": "Sábado: Varias explosiones sacuden la planta de explosivos Prva Iskra Namenska en Baric, Serbia, dejando un saldo de víctimas y la posterior evacuación de la zona.\n\nViernes: El Senado de Estados Unidos aprueba la extensión de los fondos para evitar el cierre parcial de la administración pública.\n\nDomingo: La familia del exmandatario canadiense Paul Martin comunica su deceso a los 88 años. En Alemania, manifestantes marchan en diversas ciudades ante el nuevo gobierno regional en Sajonia-Anhalt. Los servicios de rescate en Serbia elevan a 13 las víctimas mortales del siniestro industrial.\n\nLunes: Se desarrolla la cumbre del G20 en Florida. Irán bombardea la base aérea de Ali al Salem en Kuwait. Un proyectil golpea un buque petrolero cerca de Omán. El Gobierno británico sanciona al FSB ruso por un ciberataque cometido el pasado junio.",
+      "situacion_actual": "Los líderes de las principales economías continúan las deliberaciones del G20 en Miami bajo la representación diplomática de mandatarios como el canadiense Mark Carney y el británico Andy Burnham. En Kuwait y el estrecho de Ormuz, el nivel de alerta permanece alto debido a los cruces de proyectiles y los riesgos en el transporte petrolero. En Serbia siguen los trabajos de búsqueda y peritaje en las instalaciones industriales dañadas. En Washington, la operatividad del Gobierno depende de la rúbrica presidencial del proyecto presupuestario provisional.",
+      "perspectivas_informativas": "La evolución política en Alemania mantendrá la atención sobre la estabilidad institucional y el impacto del ascenso de la AfD en futuros comicios. Las deliberaciones del G20 abordarán los equilibrios entre potencias respecto a Rusia y China, mientras que el transporte de crudo por Ormuz estará supeditado a nuevas medidas de protección militar marítima.",
+      "cuestiones_pendientes": "Resta por esclarecer la autoría del proyectil que impactó contra el petrolero en aguas de Omán y los resultados de la investigación sobre el presunto sabotaje en Baric. En Estados Unidos, queda por delante la reapertura de las negociaciones presupuestarias definitivas antes de la fecha límite establecida para marzo."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 2,
+        "urls": [
+          "https://www.20minutos.es/internacional/burnham-culpa-rusia-un-ciberataque-sector-energetico-britanico-estamos-casi-seguros-que-fue-perpetrado-por-fsb_7072975_0.html",
+          "https://www.20minutos.es/internacional/un-proyectil-impacta-contra-un-buque-estrecho-ormuz-causa-un-incendio-bordo_7072933_0.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/mundo/america/eeuu/20261212/senado-eeuu-aprueba-fondos-provisionales-evitar-cierre-gobierno-deja-negociaciones-marzo/1003744492113_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/14/6b1fbc87e4d4d8636c8b457d.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 3,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261214/11706698/trump-acoge-club-golf-cumbre-g20-marcada-espionaje-chino-acercamiento-rusia.html",
+          "https://www.lavanguardia.com/internacional/20261214/11707455/alemania-afd-sajonia-anhalt-merz-hitler-bismarck-siegmund-ultraderecha.html",
+          "https://www.lavanguardia.com/internacional/20261214/11707773/muere-paul-martin-ex-primer-ministro-canada-impulsores-g-20.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 8,
+      "total_medios": 5
+    },
+    "ids_noticias": [
+      "cuujQO",
+      "f7hkFY",
+      "s0U19X",
+      "suiZKV",
+      "yRWcBR",
+      "cXzpK8",
+      "nfAuEA",
+      "TSMX4k"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "cuujQO",
+        "title": "Trump acoge en su club de golf una cumbre del G20 marcada por el espionaje chino y el acercamiento a Rusia",
+        "url": "https://www.lavanguardia.com/internacional/20261214/11706698/trump-acoge-club-golf-cumbre-g20-marcada-espionaje-chino-acercamiento-rusia.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T10:59:43.874Z"
+      },
+      {
+        "id": "f7hkFY",
+        "title": "Burnham culpa a Rusia de un ciberataque al sector energético británico: \"Estamos casi seguros de que fue perpetrado por el FSB\"",
+        "url": "https://www.20minutos.es/internacional/burnham-culpa-rusia-un-ciberataque-sector-energetico-britanico-estamos-casi-seguros-que-fue-perpetrado-por-fsb_7072975_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:36.562Z"
+      },
+      {
+        "id": "s0U19X",
+        "title": "Un proyectil impacta contra un buque en el estrecho de Ormuz y causa un incendio a bordo",
+        "url": "https://www.20minutos.es/internacional/un-proyectil-impacta-contra-un-buque-estrecho-ormuz-causa-un-incendio-bordo_7072933_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:37.354Z"
+      },
+      {
+        "id": "suiZKV",
+        "title": "Irán ataca una base estadounidense en Kuwait en un nuevo cruce de golpes que presiona la diplomacia del Golfo",
+        "url": "https://www.elmundo.es/internacional/2026/12/14/6b1fbc87e4d4d8636c8b457d.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:59:02.955Z"
+      },
+      {
+        "id": "yRWcBR",
+        "title": "Alemania entra en la era de la inestabilidad con la AfD al mando en Sajonia-Anhalt",
+        "url": "https://www.lavanguardia.com/internacional/20261214/11707455/alemania-afd-sajonia-anhalt-merz-hitler-bismarck-siegmund-ultraderecha.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T10:59:49.424Z"
+      },
+      {
+        "id": "cXzpK8",
+        "title": "Casi 1.800 heridos y al menos 13 muertos por varias explosiones en una fábrica de munición en Serbia",
+        "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
+        "newspaper": "El País",
+        "date": "2026-12-13T12:02:48.000Z"
+      },
+      {
+        "id": "nfAuEA",
+        "title": "Muere Paul Martin, ex primer ministro de Canadá y uno de los impulsores del G-20",
+        "url": "https://www.lavanguardia.com/internacional/20261214/11707773/muere-paul-martin-ex-primer-ministro-canada-impulsores-g-20.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T10:59:48.379Z"
+      },
+      {
+        "id": "TSMX4k",
+        "title": "El Senado de EEUU aprueba fondos provisionales para evitar el cierre del Gobierno y deja las negociaciones para marzo",
+        "url": "https://www.elespanol.com/mundo/america/eeuu/20261212/senado-eeuu-aprueba-fondos-provisionales-evitar-cierre-gobierno-deja-negociaciones-marzo/1003744492113_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:42.261Z"
+      }
+    ],
+    "id": "018771fb9ed405fb6392113ebf2bd399"
+  },
+  {
+    "tema": "Newsletter Espana 2026-12-14 13:28",
+    "fecha_analisis": "2026-12-14T13:30:25.181665",
+    "secciones": {
+      "contexto": "El panorama sociopolítico español se encuentra marcado por un periodo de transición institucional tras las elecciones, con un Ejecutivo en funciones que tramita medidas pendientes mientras se negocia un nuevo gobierno. Paralelamente, se desarrollan diversas investigaciones judiciales y policiales que afectan a formaciones políticas, acompañadas de tensiones laborales en el sector educativo, dificultades de acceso a la vivienda para la población joven y revisiones técnicas en la red ferroviaria tras recientes siniestros.",
+      "desarrollo": "En el ámbito político, el Partido Popular y Vox negocian un programa conjunto para conformar un gobierno de cuatro años con una reducción drástica de ministerios. Ambas formaciones buscan fijar un marco legislativo que incluya reformas y derogaciones normativas calendarizadas y respaldadas presupuestariamente, con la previsión de sellar las bases antes del 23 de diciembre, fecha en que se constituyen las Cortes Generales. Mientras tanto, el Gobierno en funciones tiene previsto aprobar en el Consejo de Ministros una subida de las pensiones de cara a 2027, calculada a partir del dato definitivo del IPC, lo que representará un incremento de unos 775 euros anuales para más de nueve millones y medio de perceptores.\n\nEn el plano judicial, el Tribunal de Cuentas remitió a la Unidad Central Operativa de la Guardia Civil un informe explicativo sobre la fiscalización de las donaciones del PSOE, detallando los criterios técnicos aplicados y las razones para aceptar o desestimar determinados datos contables de la formación. Por otra parte, informes policiales y agendas cruzadas señalan presuntas coordinaciones en 2023 entre el expresidente José Luis Rodríguez Zapatero y mediadores con el entorno del abogado Gonzalo Boye en el marco de la causa judicial sobre narcotráfico que le afecta, con el fin de favorecer su situación a cambio de respaldo a la investidura de Pedro Sánchez. \n\nEn el ámbito interno del Partido Popular, la senadora Carmen Pérez ha denunciado públicamente haber sufrido una agresión sexual en diciembre de 2025 en un taxi en Madrid por parte del exalcalde de Algeciras José Ignacio Landaluce. El testimonio se produce tras la querella presentada por Landaluce contra dirigentes del partido a los que acusa de coacciones para forzar su dimisión tras difundirse grabaciones de aquel episodio.\n\nEn el ámbito social, la educación pública de Madrid protagonizó una marcha masiva tras casi dos meses de huelga indefinida docente. La asistencia a la convocatoria reflejó una amplia disparidad en las cifras de participación: mientras las organizaciones convocantes reportaron más de 200.000 asistentes, la Delegación del Gobierno cifró el seguimiento en 30.000 personas. El colectivo reclama la apertura formal de negociaciones con la Consejería de Educación. \n\nEn materia económica, los jóvenes de entre 25 y 34 años afrontan crecientes barreras para comprar inmuebles: su salario medio creció un 18,2% en tres años frente a un aumento del 27% en el precio de la vivienda, requiriendo al menos tres años de sueldo íntegro para afrontar la entrada del 58% o 60% de los pisos ofertados. Finalmente, Renfe ha dado el visto bueno a la reapertura de la línea ferroviaria de alta velocidad Madrid-Sevilla tras pruebas en vacío, aunque ha trasladado a Adif la existencia de fallos como pantallas LZB degradadas, señalización quemada y un frenado de emergencia por una baliza del sistema ERTMS en Calatrava fuera del punto del accidente de Urda, recordando que la certificación definitiva de seguridad corresponde a Adif.",
+      "cronologia": "Noviembre de 2023: Gestiones y contactos políticos vinculados a la investidura de Pedro Sánchez y la situación judicial de Gonzalo Boye.\nDiciembre de 2025: Presunto episodio de agresión sexual denunciado por la senadora Carmen Pérez contra José Ignacio Landaluce en Madrid.\n12 de noviembre de 2026: Requerimiento de información de la UCO en la sede del Tribunal de Cuentas sobre la contabilidad del PSOE.\nDiciembre de 2026: Negociaciones entre PP y Vox para la legislatura; movilización de la educación pública madrileña tras dos meses de huelga; emisión del informe técnico de Renfe sobre la línea Madrid-Sevilla.\n23 de diciembre de 2026: Fecha prevista para la constitución de las Cortes Generales y plazo límite fijado inicialmente para el pacto programático entre PP y Vox.\n1 de enero de 2027: Entrada en vigor proyectada de la revalorización de las pensiones.",
+      "situacion_actual": "El actual Ejecutivo tramita el decreto para la revalorización de las nóminas de jubilación, mientras la dirección del PP y de Vox perfilan el futuro organigrama del Consejo de Ministros que liderará Alberto Núñez Feijóo. En la vertiente judicial, las pesquisas de la Guardia Civil analizan la documentación fiscalizadora del Tribunal de Cuentas y las conexiones de causas pasadas. En el sector transportes, Renfe acepta las medidas de mitigación y mantiene la viabilidad del corredor Madrid-Sevilla a la espera de las subsanaciones correspondientes de Adif.",
+      "cuestiones_pendientes": "Resta conocer la concreción de los ministerios afectados por la reestructuración del próximo gabinete y la ratificación final del pacto de investidura. Queda pendiente también la resolución procesal sobre la querella de Landaluce y la indagación de los hechos relatados por la senadora Pérez, los avances de las pesquisas de la UCO sobre las finanzas del PSOE, una eventual convocatoria de negociación entre la Consejería de Educación madrileña y el comité de huelga, y la fecha definitiva de restablecimiento con pasajeros del servicio Madrid-Sevilla tras la revisión de las anomalías detectadas."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 2,
+        "urls": [
+          "https://www.abc.es/espana/pp-vox-negocian-acuerdo-cuatro-anos-reduccion-20261214021246-nt.html",
+          "https://www.abc.es/espana/zapatero-trama-leire-ayudaron-absolver-boye-salvar-20261214020604-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/invertia/observatorios/movilidad/20261214/renfe-avala-reabrir-linea-madrid-sevilla-alerta-anomalias-tramo-accidente-urda/1003744493302_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 2,
+        "urls": [
+          "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
+          "https://www.elmundo.es/espana/2026/12/14/6b1ea093e9cf4a00698b457a.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261213/11707465/senadora-pp-carmen-perez-acusa-landaluce-agresion-sexual.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 8,
+      "total_medios": 6
+    },
+    "ids_noticias": [
+      "brA7wD",
+      "py0I5J",
+      "kxqXZR",
+      "A0VkaG",
+      "LsZmdC",
+      "Y1Xm0q",
+      "Zi8N3V",
+      "QpqrP9"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "brA7wD",
+        "title": "PP y Vox negocian un acuerdo de cuatro años y una reducción drástica de ministerios",
+        "url": "https://www.abc.es/espana/pp-vox-negocian-acuerdo-cuatro-anos-reduccion-20261214021246-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T10:58:11.155Z"
+      },
+      {
+        "id": "py0I5J",
+        "title": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027: 775 euros más al año para los jubilados",
+        "url": "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:58:49.637Z"
+      },
+      {
+        "id": "kxqXZR",
+        "title": "Financiación irregular del PSOE: el Tribunal de Cuentas entrega a la UCO el informe sobre las donaciones injustificadas de Ferraz",
+        "url": "https://www.elmundo.es/espana/2026/12/14/6b1ea093e9cf4a00698b457a.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:58:49.637Z"
+      },
+      {
+        "id": "A0VkaG",
+        "title": "Los jóvenes necesitan al menos tres años de sueldo íntegro para pagar la entrada del 60% de las viviendas a la venta",
+        "url": "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:18.094Z"
+      },
+      {
+        "id": "LsZmdC",
+        "title": "Una marea verde llena Madrid en defensa de la educación pública tras dos meses de huelga indefinida",
+        "url": "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-13T22:57:32.069Z"
+      },
+      {
+        "id": "Y1Xm0q",
+        "title": "La senadora del PP Carmen Pérez acusa a José Ignacio Landaluce de agresión sexual",
+        "url": "https://www.lavanguardia.com/politica/20261213/11707465/senadora-pp-carmen-perez-acusa-landaluce-agresion-sexual.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-13T23:03:58.473Z"
+      },
+      {
+        "id": "Zi8N3V",
+        "title": "Zapatero y la trama Leire ayudaron a absolver al abogado de Puigdemont para salvar la legislatura",
+        "url": "https://www.abc.es/espana/zapatero-trama-leire-ayudaron-absolver-boye-salvar-20261214020604-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T10:58:10.103Z"
+      },
+      {
+        "id": "QpqrP9",
+        "title": "Renfe avala reabrir la línea Madrid-Sevilla pero alerta de “anomalías” fuera del tramo del accidente de Urda",
+        "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261214/renfe-avala-reabrir-linea-madrid-sevilla-alerta-anomalias-tramo-accidente-urda/1003744493302_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:06.816Z"
+      }
+    ],
+    "id": "92790821824893122edf047ad5ead8cf"
+  },
+  {
+    "tema": "Newsletter Importantes 2026-12-14 13:28",
+    "fecha_analisis": "2026-12-14T13:29:42.077747",
+    "secciones": {
+      "contexto": "El panorama informativo recoge diversos acontecimientos en los ámbitos político nacional, europeo e internacional, así como sucesos de emergencia. En España, el marco político está condicionado por el inicio del traspaso de poderes entre el Gobierno saliente y el ganador de las elecciones generales, en paralelo al fallecimiento de una figura clave de la política catalana y estatal. En el ámbito exterior, la Unión Europea gestiona decisiones sobre su política de sanciones hacia dirigentes de Venezuela, mientras que en Oriente Próximo la formación de un nuevo Ejecutivo en Israel modifica la postura oficial respecto a las investigaciones sobre fallos de seguridad. Por su parte, el noroeste de China afronta las consecuencias de un fuerte seísmo.",
+      "desarrollo": "En el terreno político español, el presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo, han comenzado una reunión en el Palacio de la Moncloa en un ambiente marcado por la desconfianza mutua y la tensión respecto a las decisiones que pueda adoptar el Ejecutivo saliente. El encuentro tiene como eje el proceso de traspaso de poderes y las conversaciones de cara a la formación de gobierno con PP y Vox. En este marco, Feijóo prevé solicitar a Sánchez la designación de un equipo negociador que coordine la transición institucional.\n\nEsta coyuntura política ha tenido repercusión directa en las instituciones de la Unión Europea. La alta representante de la UE para Asuntos Exteriores, Kaja Kallas, anunció el aplazamiento de la votación sobre el levantamiento de las sanciones a Delcy Rodríguez. El punto relativo a Venezuela fue retirado de la agenda del Consejo de ministros de Exteriores tras una petición formal del Gobierno saliente de Sánchez, adoptada el viernes a instancias de Núñez Feijóo dentro del contexto de transición de poderes.\n\nEn el ámbito internacional, el nuevo primer ministro de Israel, Gadi Eisenkot, lideró la aprobación gubernamental para crear una comisión estatal de investigación sobre los ataques perpetrados por Hamás el 7 de octubre de 2023. Esta medida, rechazada con anterioridad por el ex primer ministro Benjamin Netanyahu, persigue esclarecer los fallos de seguridad de la última década bajo el principio de asumir responsabilidades pasadas para impedir hechos similares.\n\nPor otro lado, un terremoto de magnitud 5,8 sacudió el noroeste de China, localizado en el condado de Huining, en la provincia de Gansu, a una profundidad de diez kilómetros. El seísmo causó el derrumbe de viviendas y atrapó a personas bajo los escombros. Las autoridades han reportado al menos 61 víctimas mortales y 121 heridos. El mandatario chino, Xi Jinping, instruyó a los equipos de emergencia a intensificar la localización de sobrevivientes y asegurar alojamiento y protección contra el frío a la población damnificada.\n\nAsimismo, se confirmó el fallecimiento a los 85 años de Pasqual Maragall, quien fuera presidente de la Generalitat de Cataluña y alcalde de Barcelona. El deceso fue comunicado por el presidente de la Generalitat, Salvador Illa, y la Fundación Pasqual Maragall. El dirigente socialista convivía con la enfermedad de Alzheimer diagnosticada en 2007.",
+      "cronologia": "2007: Diagnóstico de alzhéimer a Pasqual Maragall.\n7 de octubre de 2023: Ataques del Movimiento de Resistencia Islámica (Hamás) en territorio de Israel.\nViernes previo al traspaso: El Gobierno saliente español solicita posponer en la UE el debate sobre las sanciones a Delcy Rodríguez a petición de Alberto Núñez Feijóo.\nDomingo: Fallecimiento de Pasqual Maragall a los 85 años de edad.\nLunes, 05:13 horas: Se registra un terremoto de magnitud 5,8 en el condado de Huining, provincia de Gansu, China.\nLunes: Inicio de la reunión en la Moncloa entre Pedro Sánchez y Alberto Núñez Feijóo; Kaja Kallas retira del orden del día comunitario la votación sobre sanciones a Delcy Rodríguez; el Ejecutivo de Israel aprueba la comisión estatal de investigación.\nMiércoles 16, 09:00 a 21:00 horas: Apertura del velatorio de Pasqual Maragall a la ciudadanía en el Palau de la Generalitat.",
+      "situacion_actual": "En España se desarrolla la interlocución para fijar los equipos del traspaso de poderes en la Moncloa, mientras Cataluña prepara los actos de despedida pública de Pasqual Maragall. En Gansu, los equipos de rescate operan en la búsqueda de supervivientes del terremoto y en la atención de las personas heridas y desplazadas. En el plano comunitario, el expediente relativo a las sanciones a dirigentes venezolanos permanece en suspenso dentro de la agenda de Asuntos Exteriores de la Unión Europea.",
+      "perspectivas_informativas": "La cobertura se centra en la concreción del nuevo organigrama gubernamental en España y los acuerdos de investidura. En el terreno comunitario, la atención recae sobre los próximos pasos que determinará la alta representante Kaja Kallas respecto al régimen sancionador hacia Venezuela, mientras en Israel se aguarda el establecimiento formal y el inicio de los trabajos de la comisión de investigación sobre los eventos del 7 de octubre. En China, las informaciones seguirán sujetas a las labores de auxilio y la actualización de los balances de víctimas en Huining.",
+      "cuestiones_pendientes": "Resta determinar la respuesta del presidente en funciones a la propuesta de crear un equipo negociador para la transición gubernamental. En el marco de la Unión Europea, queda pendiente resolver el estatus de las medidas restrictivas contra mandatarios venezolanos antes de su vencimiento previsto para el 10 de enero, cuya renovación se encuentra en riesgo por el actual bloqueo. En el suceso de China, sigue pendiente la verificación final de víctimas atrapadas y el alcance definitivo de los daños materiales."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 4,
+        "urls": [
+          "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
+          "https://www.20minutos.es/nacional/reunion-feijoo-sanchez-directo-moncloa-ultimas-noticias-gobierno-pp-vox_7072976_6.html",
+          "https://www.20minutos.es/internacional/un-terremoto-magnitud-5-8-deja-menos-39-muertos-noroeste-china_7072928_0.html",
+          "https://www.20minutos.es/internacional/nuevo-gobierno-israel-aprueba-creacion-una-comision-investigacion-sobre-los-ataques-7_7073045_0.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261214/11707789/kallas-pospone-votacion-sobre-sanciones-delcy-rodriguez-peticion-espana.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 5,
+      "total_medios": 2
+    },
+    "ids_noticias": [
+      "IG0jxb",
+      "tX1eOS",
+      "rwM4lm",
+      "2AaR4d",
+      "3Hoz06"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "IG0jxb",
+        "title": "Muere a los 85 años Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona",
+        "url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:18.574Z"
+      },
+      {
+        "id": "tX1eOS",
+        "title": "Reunión de Feijóo y Pedro Sánchez, en directo | Arranca la reunión entre Sánchez y Feijóo en la Moncloa marcada por un clima de desconfianza mutua",
+        "url": "https://www.20minutos.es/nacional/reunion-feijoo-sanchez-directo-moncloa-ultimas-noticias-gobierno-pp-vox_7072976_6.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:22.128Z"
+      },
+      {
+        "id": "rwM4lm",
+        "title": "Un terremoto de magnitud 5,8 deja al menos 61 muertos y más de un centenar de heridos en el noroeste de China",
+        "url": "https://www.20minutos.es/internacional/un-terremoto-magnitud-5-8-deja-menos-39-muertos-noroeste-china_7072928_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:37.550Z"
+      },
+      {
+        "id": "2AaR4d",
+        "title": "Kallas pospone la votación sobre las sanciones a Delcy Rodríguez a petición de España",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707789/kallas-pospone-votacion-sobre-sanciones-delcy-rodriguez-peticion-espana.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T10:59:40.625Z"
+      },
+      {
+        "id": "3Hoz06",
+        "title": "El nuevo Gobierno de Israel aprueba la comisión de investigación sobre los ataques del 7-O, a la que se oponía Netanyahu",
+        "url": "https://www.20minutos.es/internacional/nuevo-gobierno-israel-aprueba-creacion-una-comision-investigacion-sobre-los-ataques-7_7073045_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:34.582Z"
+      }
+    ],
+    "id": "008661493aa1e0ada7d9257e94ac5b88"
+  },
+  {
     "tema": "La extrema derecha gana en la región de Sajonia-Anhalt",
     "fecha_analisis": "2026-12-10T15:10:39.058242",
     "secciones": {
