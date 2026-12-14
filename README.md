@@ -111,6 +111,27 @@ Streamlit mostrará en la terminal la dirección local desde la que puedes abrir
 
 El filtrado por tags exige que una noticia coincida con todos los tags seleccionados. La búsqueda por título se combina con esos resultados y permite incluir noticias sin coincidencia de tags.
 
+### Análisis por IDs (sin interfaz gráfica)
+
+También puedes generar el mismo análisis pasando los IDs de las noticias por parámetro. Solo se admite el campo `id` de cada noticia (no se usa `url` como identificador).
+
+```bash
+python -m src.analisis_por_ids \
+  --ids 123 456 789 \
+  --tema "Tema a analizar" \
+  --modelo "Gemini 3.8 Flash" \
+  --tags economia politica \
+  --contexto-adicional "Prioriza la evolución durante 2026."
+```
+
+El comando imprime por salida estándar un JSON con el análisis (misma estructura que la GUI). Por defecto **no guarda** en el histórico; para guardarlo hay que indicarlo explícitamente:
+
+```bash
+python -m src.analisis_por_ids --ids 123 456 --tema "Tema" --modelo "Gemini 3.8 Flash" --guardar
+```
+
+La selección por IDs respeta el límite máximo de 30 noticias y falla con error si algún ID no existe en el feed.
+
 ### Guardado en el histórico
 
 La generación del análisis y su persistencia son acciones separadas. Después de generar el análisis, revisa el resultado y pulsa **Guardar análisis** para incorporarlo al histórico.

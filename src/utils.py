@@ -276,6 +276,72 @@ def buscar_noticias_por_titulo(noticias, consulta, limite=30):
     return resultados if limite is None else resultados[:limite]
 
 
+def _normalizar_id_noticia(valor):
+    """Normaliza un ID de noticia para comparaciones exactas de identidad."""
+    if valor is None:
+        return ""
+    if isinstance(valor, bool):
+        return ""
+    if isinstance(valor, int):
+        return str(valor)
+    if isinstance(valor, str):
+        return valor.strip()
+    return ""
+
+
+def obtener_id_noticia(noticia):
+    """Devuelve el identificador canónico de una noticia.
+
+    Solo se admite el campo `id` de la noticia.
+    """
+    if not isinstance(noticia, dict):
+        return ""
+    return _normalizar_id_noticia(noticia.get("id"))
+
+
+def seleccionar_noticias_por_ids(noticias, ids, limite=30):
+    """Selecciona noticias por su campo `id`.
+
+    Solo se considera el campo `id`. Los IDs desconocidos o vacíos producen
+    error para evitar análisis con una selección distinta a la solicitada.
+    """
+    if ids is None:
+        raise ValueError("Debes indicar al menos un ID de noticia.")
+
+    ids_solicitados = []
+    vistos = set()
+    for valor in ids:
+        identificador = _normalizar_id_noticia(valor)
+        if not identificador:
+            raise ValueError("Todos los IDs de noticias deben ser valores no vacíos.")
+        if identificador not in vistos:
+            vistos.add(identificador)
+            ids_solicitados.append(identificador)
+
+    if not ids_solicitados:
+        raise ValueError("Debes indicar al menos un ID de noticia.")
+
+    if limite is not None and len(ids_solicitados) > limite:
+        raise ValueError(
+            f"Puedes seleccionar como máximo {limite} noticias para el análisis."
+        )
+
+    indice_por_id = {}
+    for noticia in noticias or []:
+        if not isinstance(noticia, dict):
+            continue
+        identificador = obtener_id_noticia(noticia)
+        if identificador and identificador not in indice_por_id:
+            indice_por_id[identificador] = noticia
+
+    faltantes = [identificador for identificador in ids_solicitados if identificador not in indice_por_id]
+    if faltantes:
+        faltantes_texto = ", ".join(faltantes)
+        raise ValueError(f"No se encontraron noticias para los IDs: {faltantes_texto}.")
+
+    return [indice_por_id[identificador] for identificador in ids_solicitados]
+
+
 def generar_estadisticas(noticias_filtradas):
     """Genera estadísticas de cobertura"""
     if not noticias_filtradas:

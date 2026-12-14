@@ -1,0 +1,107 @@
+"""Genera un análisis de noticias a partir de IDs seleccionados.
+
+Permite usar el mismo flujo de análisis que la interfaz gráfica, pero pasando
+los IDs de las noticias como parámetro.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+
+from src.providers import analizar
+from src.topic import Topic
+from src.utils import cargar_noticias, guardar_analisis, seleccionar_noticias_por_ids
+
+
+def generar_analisis_por_ids(
+    ids,
+    tema,
+    modelo,
+    tags=None,
+    contexto_adicional="",
+    noticias=None,
+    callback_progreso=None,
+):
+    """Genera un análisis usando solo noticias cuyos IDs se indican.
+
+    El resultado es el mismo diccionario normalizado que produce la interfaz
+    gráfica, porque reutiliza `Topic` y la fachada de proveedores.
+    """
+    if not isinstance(tema, str) or not tema.strip():
+        raise ValueError("Debes indicar un tema no vacío.")
+
+    noticias_disponibles = cargar_noticias() if noticias is None else noticias
+    noticias_seleccionadas = seleccionar_noticias_por_ids(noticias_disponibles, ids)
+    topic = Topic.from_selection(tema, tags or [], noticias_seleccionadas)
+    return analizar(
+        modelo,
+        *topic.to_provider_inputs(),
+        callback_progreso=callback_progreso,
+        contexto_adicional=contexto_adicional,
+    )
+
+
+def _construir_parser():
+    parser = argparse.ArgumentParser(
+        description=(
+            "Genera el análisis de noticias por IDs (mismo resultado que la GUI). "
+            "Solo se admite el campo 'id' de cada noticia."
+        )
+    )
+    parser.add_argument(
+        "--ids",
+        nargs="+",
+        required=True,
+        help="IDs de noticias a analizar (solo campo id).",
+    )
+    parser.add_argument("--tema", required=True, help="Título/tema del análisis.")
+    parser.add_argument(
+        "--modelo",
+        required=True,
+        help="Nombre del modelo configurado (ej.: 'Gemini 3.8 Flash').",
+    )
+    parser.add_argument(
+        "--tags",
+        nargs="*",
+        default=[],
+        help="Tags asociados al tema (opcional).",
+    )
+    parser.add_argument(
+        "--contexto-adicional",
+        default="",
+        help="Contexto adicional para orientar el análisis (opcional).",
+    )
+    parser.add_argument(
+        "--guardar",
+        action="store_true",
+        help="Guarda el análisis en el histórico tras generarlo (acción explícita).",
+    )
+    return parser
+
+
+def main(argv=None):
+    parser = _construir_parser()
+    args = parser.parse_args(argv)
+
+    analisis = generar_analisis_por_ids(
+        ids=args.ids,
+        tema=args.tema,
+        modelo=args.modelo,
+        tags=args.tags,
+        contexto_adicional=args.contexto_adicional,
+    )
+
+    salida = {"analisis": analisis, "guardado": None}
+    if args.guardar:
+        accion, total = guardar_analisis(analisis)
+        salida["guardado"] = {"accion": accion, "total": total}
+
+    json.dump(salida, sys.stdout, ensure_ascii=False, indent=2)
+    sys.stdout.write("\n")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
