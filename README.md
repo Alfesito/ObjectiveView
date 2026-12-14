@@ -77,7 +77,8 @@ Variables:
 
 | Variable | Obligatoria | Descripción |
 |---|---:|---|
-| `NEWS_JSON_URL` | Sí | URL del feed JSON de noticias. |
+| `NEWS_JSON_URL` | Para la app/CLI JSON | URL del feed JSON de noticias. |
+| `NEWS_TOON_URL` | Para newsletter/orquestador TOON | URL del corpus TOON de noticias (recomendado para el flujo automático de newsletter). |
 | `TAGS_JSON_URL` | No | URL del diccionario JSON de tags. Si no se define, la aplicación utiliza la URL predeterminada configurada en `src/utils.py`. |
 | `GEMINI_API_KEY` | Según proveedor | Clave de acceso a Gemini. |
 | `GROQ_API_KEY` | Según proveedor | Clave de acceso a Groq. |
@@ -131,6 +132,64 @@ python -m src.analisis_por_ids --ids 123 456 --tema "Tema" --modelo "Gemini 3.8 
 ```
 
 La selección por IDs respeta el límite máximo de 30 noticias y falla con error si algún ID no existe en el feed.
+
+### Newsletter diario (flujo por noticia)
+
+Este flujo genera el HTML del newsletter con OpenCode (agente coordinador `daily-news-editor`) y después crea **un análisis JSON por noticia** (destacada + España + Internacional).
+
+#### Prerrequisitos
+
+- `config/.env` con:
+  - `NEWS_TOON_URL=...` (corpus TOON)
+  - `GROQ_API_KEY=...` (para el análisis con Groq)
+- OpenCode instalado (`opencode` en PATH).
+- Dependencias Python instaladas (`pip install -r requirements.txt`).
+
+#### Ejecutar todo (recomendado)
+
+Desde la raíz del repo:
+
+```bash
+./scripts/run_newsletter_pipeline.sh
+```
+
+Esto hace:
+- genera el HTML con OpenCode usando el agente coordinador `daily-news-editor` (desde `Newsletters/`),
+- guarda el HTML en `Newsletters/data/YYYY-MM-DD-HH-MM.html` (hora Europe/Madrid),
+- postprocesa el HTML: 1 análisis por noticia, validando IDs contra el TOON,
+- espera 60s entre llamadas al modelo por defecto (evita rate limits),
+- omite noticias ya analizadas (reanudable),
+- limpia análisis con más de 7 días.
+
+#### Variantes útiles
+
+```bash
+# Flujo completo y además commit + push
+./scripts/run_newsletter_pipeline.sh --push
+
+# Solo postprocesar un HTML ya generado (no llama a OpenCode)
+./scripts/run_newsletter_pipeline.sh --skip-generation --html Newsletters/data/2026-12-14-13-28.html
+
+# Cambiar modelo / delay
+./scripts/run_newsletter_pipeline.sh --model "Openai GPT oss 120b" --delay-seconds 60
+
+# Ver qué ejecutaría sin hacerlo
+./scripts/run_newsletter_pipeline.sh --dry-run
+```
+
+#### Ejecución manual (paso a paso)
+
+1. Genera el HTML con Claude Code/OpenCode (agente `daily-news-editor`) en `Newsletters/data/YYYY-MM-DD-HH-MM.html`. Cada noticia (incluida la destacada) debe llevar atributos `data-section`, `data-news-id`, `data-news-title`, `data-news-url` y `data-source-ids`.
+2. Postprocesa para crear **un análisis por noticia** en el histórico:
+
+```bash
+python -m src.procesar_newsletter \
+  --html Newsletters/data/2026-12-14-13-28.html \
+  --modelo "Openai GPT oss 120b" \
+  --delay-seconds 60
+```
+
+Requiere `NEWS_TOON_URL` configurada. Con `--push` intenta hacer commit y push de ese HTML y `data/analisis_noticias.json`. El proceso es reanudable: omite noticias ya analizadas y espera 60s entre llamadas al modelo por defecto.
 
 ### Guardado en el histórico
 

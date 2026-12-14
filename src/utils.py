@@ -11,10 +11,13 @@ import unicodedata
 from dotenv import load_dotenv
 from pathlib import Path
 
+import toon_format
+
 load_dotenv()
 load_dotenv(Path(__file__).resolve().parent.parent / "config" / ".env")
 
 NEWS_JSON_URL = os.getenv("NEWS_JSON_URL")
+NEWS_TOON_URL = os.getenv("NEWS_TOON_URL")
 TAGS_JSON_URL = os.getenv("TAGS_JSON_URL") or (
     "https://raw.githubusercontent.com/Alfesito/News_Intelligence/"
     "refs/heads/main/data/tag_dictionary.json"
@@ -132,6 +135,34 @@ def eliminar_analisis(titulo):
         _escribir_json_atomico(ANALISIS_FILE, analisis_filtrados)
     return eliminados
 
+
+def eliminar_analisis_antiguos(dias=7):
+    """Elimina análisis cuyo fecha_analisis tenga más de `dias` de antigüedad."""
+    from datetime import timedelta, timezone
+
+    analisis_existentes = cargar_analisis_historico()
+    ahora = datetime.now(timezone.utc)
+    analisis_filtrados = []
+    for item in analisis_existentes:
+        fecha_str = item.get("fecha_analisis")
+        if not isinstance(fecha_str, str) or not fecha_str.strip():
+            raise ValueError("Existe un análisis sin 'fecha_analisis' válida; no se puede aplicar la limpieza automática.")
+        try:
+            # Handle both naive and aware ISO strings
+            fecha = datetime.fromisoformat(fecha_str.replace("Z", "+00:00"))
+        except Exception as error:
+            raise ValueError(f"Fecha de análisis inválida: {fecha_str!r}") from error
+        if fecha.tzinfo is None:
+            fecha = fecha.replace(tzinfo=timezone.utc)
+        edad = ahora - fecha.astimezone(timezone.utc)
+        if edad <= timedelta(days=dias):
+            analisis_filtrados.append(item)
+        # else: drop (older than dias)
+    eliminados = len(analisis_existentes) - len(analisis_filtrados)
+    if eliminados > 0:
+        _escribir_json_atomico(ANALISIS_FILE, analisis_filtrados)
+    return eliminados
+
 def cargar_noticias():
     """Carga noticias desde el feed JSON publicado en GitHub."""
     if not NEWS_JSON_URL or not NEWS_JSON_URL.strip():
@@ -140,7 +171,7 @@ def cargar_noticias():
             "pública del feed JSON de noticias."
         )
 
-    response = requests.get(NEWS_JSON_URL, timeout=30)
+    response = requests.get(NEWS_JSON_URL, timeout=60)
     response.raise_for_status()
     noticias = response.json()
 
@@ -148,6 +179,38 @@ def cargar_noticias():
         raise ValueError("La respuesta del feed de noticias debe ser una lista JSON.")
     if not noticias:
         raise ValueError("El feed de noticias está vacío.")
+
+    return noticias
+
+
+def cargar_noticias_toon():
+    """Carga noticias desde un corpus TOON (recomendado para reducir tokens)."""
+    if not NEWS_TOON_URL or not NEWS_TOON_URL.strip():
+        raise ValueError(
+            "Falta configurar NEWS_TOON_URL. Añade a config/.env la URL "
+            "pública del corpus TOON de noticias."
+        )
+
+    response = requests.get(NEWS_TOON_URL, timeout=60)
+    response.raise_for_status()
+    texto = response.text
+
+    try:
+        noticias = toon_format.loads(texto)
+    except Exception as error:
+        raise ValueError(f"No se pudo decodificar el corpus TOON: {error}") from error
+
+    if not isinstance(noticias, list):
+        raise ValueError("El corpus TOON debe decodificarse a una lista JSON de noticias.")
+    if not noticias:
+        raise ValueError("El corpus TOON está vacío.")
+
+    # Validate required fields for downstream usage
+    for i, noticia in enumerate(noticias):
+        if not isinstance(noticia, dict):
+            raise ValueError(f"La noticia en la posición {i} no es un objeto válido.")
+        if not obtener_id_noticia(noticia):
+            raise ValueError(f"La noticia en la posición {i} no tiene un 'id' válido.")
 
     return noticias
 

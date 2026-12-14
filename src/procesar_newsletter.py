@@ -1,0 +1,373 @@
+#!/usr/bin/env python3
+"""Postprocesa un HTML de newsletter generado externamente (Claude Code/OpenCode).
+
+Extrae las noticias desde atributos `data-*` por ítem (incluida la destacada),
+valida sus IDs contra el corpus TOON y genera un análisis por noticia.
+"""
+from __future__ import annotations
+
+import argparse
+import html as html_lib
+import re
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+
+from src.analisis_por_ids import generar_analisis_por_ids
+from src.utils import (
+    buscar_analisis_por_titulo,
+    cargar_noticias_toon,
+    eliminar_analisis_antiguos,
+    guardar_analisis,
+    obtener_id_noticia,
+)
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+
+_TAG_RE = re.compile(r"<(article|section)\b([^>]*)>", re.IGNORECASE)
+_ATTR_RE = re.compile(r"""([a-zA-Z0-9_:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')""")
+_HIDDEN_REFS_RE = re.compile(
+    r"""<div[^>]+class=["'][^"']*analysis-news-refs[^"']*["'][^>]*>(.*?)</div>""",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
+def _leer_html(ruta: Path) -> str:
+    if not ruta.exists():
+        raise FileNotFoundError(f"No existe el archivo HTML: {ruta}")
+    return ruta.read_text(encoding="utf-8")
+
+
+def _extraer_titulo(html: str, ruta: Path) -> str:
+    m = re.search(r"<title[^>]*>(.*?)</title>", html, flags=re.IGNORECASE | re.DOTALL)
+    if m:
+        titulo = re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]+>", "", m.group(1)))).strip()
+        if titulo:
+            return titulo
+    m = re.search(r"<h1[^>]*>(.*?)</h1>", html, flags=re.IGNORECASE | re.DOTALL)
+    if m:
+        texto = re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]+>", "", m.group(1)))).strip()
+        if texto:
+            return texto
+    return f"Newsletter {ruta.stem}"
+
+
+def _extraer_fecha_newsletter(ruta: Path) -> str:
+    m = re.search(r"(\d{4}-\d{2}-\d{2}-\d{2}-\d{2})", ruta.stem)
+    if m:
+        return m.group(1)
+    m = re.search(r"(\d{4}-\d{2}-\d{2})", ruta.stem)
+    if m:
+        return m.group(1)
+    return ruta.stem
+
+
+def _parse_attrs(attr_text: str) -> Dict[str, str]:
+    attrs: Dict[str, str] = {}
+    for match in _ATTR_RE.finditer(attr_text):
+        name = match.group(1).lower()
+        value = match.group(2) if match.group(2) is not None else match.group(3)
+        attrs[name] = html_lib.unescape(value or "")
+    return attrs
+
+
+def _extraer_ids_csv(valor: str) -> List[str]:
+    ids = [x.strip() for x in (valor or "").split(",")]
+    ids = [x for x in ids if x]
+    vistos: set[str] = set()
+    resultado: List[str] = []
+    for item in ids:
+        if item not in vistos:
+            vistos.add(item)
+            resultado.append(item)
+    return resultado
+
+
+def _extraer_items_noticias(html: str) -> List[Dict[str, Any]]:
+    """Extrae ítems de noticia en orden de aparición.
+
+    Soporta elementos `<article>` y `<section>` con atributos `data-source-ids`.
+    La destacada debe incluir también sus atributos (se recomienda `data-section="destacada"`).
+    """
+    items: List[Dict[str, Any]] = []
+    vistos: set[Tuple[str, str]] = set()
+
+    for match in _TAG_RE.finditer(html):
+        attrs = _parse_attrs(match.group(2))
+        source_ids_raw = attrs.get("data-source-ids", "")
+        source_ids = _extraer_ids_csv(source_ids_raw)
+        if not source_ids:
+            continue
+
+        news_id = (attrs.get("data-news-id") or "").strip()
+        news_title = (attrs.get("data-news-title") or "").strip()
+        news_url = (attrs.get("data-news-url") or "").strip()
+        section = (attrs.get("data-section") or "").strip().lower()
+
+        if not news_id:
+            # Compatibilidad: si no hay data-news-id, usa el primer ID de referencia.
+            news_id = source_ids[0]
+        if not news_title:
+            raise ValueError(
+                f"El ítem con data-news-id='{news_id}' no tiene 'data-news-title'."
+            )
+        if not section:
+            raise ValueError(
+                f"El ítem '{news_title}' ({news_id}) no tiene 'data-section'."
+            )
+
+        clave = (section, news_id)
+        if clave in vistos:
+            raise ValueError(
+                f"Noticia duplicada en el HTML: section='{section}', data-news-id='{news_id}'."
+            )
+        vistos.add(clave)
+
+        items.append(
+            {
+                "section": section,
+                "news_id": news_id,
+                "news_title": news_title,
+                "news_url": news_url,
+                "source_ids": source_ids,
+            }
+        )
+
+    # Fallback: si no hay atributos nuevos, intenta el formato antiguo de 3 bloques globales
+    # para dar un error explícito y accionable.
+    if not items:
+        legacy_blocks = [
+            "analysis-news-ids-important",
+            "analysis-news-ids-espana",
+            "analysis-news-ids-international",
+        ]
+        if any(re.search(rf'id=["\']{re.escape(b)}["\']', html, re.IGNORECASE) for b in legacy_blocks):
+            raise ValueError(
+                "El HTML usa el formato antiguo de bloques globales analysis-news-ids-*. "
+                "Actualiza el newsletter para incluir trazabilidad por noticia: "
+                "data-section, data-news-id, data-news-title, data-news-url, data-source-ids."
+            )
+        raise ValueError(
+            "No se encontraron noticias con 'data-source-ids'. Cada noticia (incluida la destacada) "
+            "debe incluir data-section, data-news-id, data-news-title, data-news-url y data-source-ids."
+        )
+
+    return items
+
+
+def _build_referencias(
+    ids: List[str], noticias: List[Dict[str, Any]]
+) -> Tuple[List[str], List[Dict[str, Any]]]:
+    indice: Dict[str, Dict[str, Any]] = {}
+    for n in noticias:
+        if not isinstance(n, dict):
+            continue
+        nid = obtener_id_noticia(n)
+        if nid and nid not in indice:
+            indice[nid] = n
+    faltantes = [i for i in ids if i not in indice]
+    if faltantes:
+        muestra = ", ".join(faltantes[:20])
+        sufijo = "..." if len(faltantes) > 20 else ""
+        raise ValueError(f"IDs no encontrados en el TOON: {muestra}{sufijo}")
+    refs = []
+    for i in ids:
+        n = indice[i]
+        refs.append(
+            {
+                "id": i,
+                "title": n.get("title") or "",
+                "url": n.get("url") or "",
+                "newspaper": n.get("newspaper") or "",
+                "date": n.get("date") or "",
+            }
+        )
+    return ids, refs
+
+
+def _git(*args: str) -> None:
+    subprocess.run(["git", *args], cwd=REPO_ROOT, check=True)
+
+
+def _tema_item(newsletter_label: str, item: Dict[str, Any]) -> str:
+    # Usar únicamente el titular de la noticia (sin prefijos ni IDs añadidos).
+    news_title = re.sub(r"\s+", " ", str(item["news_title"])).strip()
+    return news_title
+
+
+def _esperar_entre_llamadas(segundos: int) -> None:
+    if segundos > 0:
+        print(f"   Esperando {segundos}s antes de la siguiente llamada...")
+        time.sleep(segundos)
+
+
+def ejecutar(
+    html_path: str,
+    modelo: str,
+    hacer_push: bool = False,
+    delay_seconds: int = 60,
+    force: bool = False,
+) -> int:
+    ruta_html = Path(html_path)
+    if not ruta_html.is_absolute():
+        ruta_html = (REPO_ROOT / ruta_html).resolve()
+
+    print(f"1) Leyendo HTML: {ruta_html}")
+    html = _leer_html(ruta_html)
+    titulo = _extraer_titulo(html, ruta_html)
+    newsletter_fecha = _extraer_fecha_newsletter(ruta_html)
+    newsletter_label = f"{newsletter_fecha} - {titulo}"
+    print(f"   Título detectado: {titulo}")
+    print(f"   Fecha newsletter: {newsletter_fecha}")
+
+    items = _extraer_items_noticias(html)
+    print(f"2) Noticias detectadas: {len(items)}")
+    for idx, item in enumerate(items, start=1):
+        print(
+            f"   {idx}. [{item['section']}] {item['news_title']} "
+            f"(id={item['news_id']}, refs={len(item['source_ids'])})"
+        )
+
+    print("3) Cargando noticias desde TOON...")
+    noticias = cargar_noticias_toon()
+    print(f"   Cargadas {len(noticias)} noticias.")
+
+    total = len(items)
+    generados = 0
+    omitidos = 0
+    llamadas_realizadas = 0
+
+    for idx, item in enumerate(items, start=1):
+        tema = _tema_item(newsletter_label, item)
+        ids = item["source_ids"]
+        if len(ids) > 30:
+            raise ValueError(
+                f"La noticia '{item['news_title']}' ({item['news_id']}) tiene {len(ids)} IDs; el límite es 30."
+            )
+
+        existente = None if force else buscar_analisis_por_titulo(tema)
+        if existente is not None:
+            omitidos += 1
+            print(f"4.{idx}/{total}) Omitida (ya existe): {tema}")
+            continue
+
+        if llamadas_realizadas > 0:
+            _esperar_entre_llamadas(delay_seconds)
+
+        ids_validos, refs = _build_referencias(ids, noticias)
+        print(f"4.{idx}/{total}) Generando análisis por noticia ({len(ids_validos)} refs): {tema}")
+        analisis = generar_analisis_por_ids(
+            ids=ids_validos,
+            tema=tema,
+            modelo=modelo,
+            noticias=noticias,
+        )
+        llamadas_realizadas += 1
+
+        analisis["ids_noticias"] = ids_validos
+        analisis["articulos_referenciados"] = refs
+        analisis["newsletter"] = {
+            "archivo_html": str(ruta_html.relative_to(REPO_ROOT)) if ruta_html.is_relative_to(REPO_ROOT) else str(ruta_html),
+            "fecha_newsletter": newsletter_fecha,
+            "titulo_newsletter": titulo,
+            "section": item["section"],
+            "news_id": item["news_id"],
+            "news_title": item["news_title"],
+            "news_url": item["news_url"],
+        }
+
+        accion, total_historico = guardar_analisis(analisis)
+        generados += 1
+        print(f"   Análisis {accion}. Total en histórico: {total_historico}")
+
+    print(
+        f"5) Resumen: detectadas={total}, generadas={generados}, omitidas={omitidos}, "
+        f"llamadas_modelo={llamadas_realizadas}"
+    )
+
+    print("6) Eliminando análisis con más de 7 días...")
+    eliminados = eliminar_analisis_antiguos(dias=7)
+    print(f"   Eliminados: {eliminados}")
+
+    print("7) Preparando commit/push de artefactos...")
+    try:
+        rel_html = ruta_html.relative_to(REPO_ROOT)
+    except ValueError:
+        rel_html = ruta_html
+    _git("add", str(rel_html))
+    _git("add", "data/analisis_noticias.json")
+
+    status = subprocess.run(
+        ["git", "status", "--porcelain"],
+        cwd=REPO_ROOT,
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    if not status.stdout.strip():
+        print("   No hay cambios para commit.")
+        return 0
+
+    msg = f"chore(newsletter): procesar newsletter {datetime.now().strftime('%Y-%m-%d %H:%M')}"
+    _git("commit", "-m", msg)
+    print("   Commit realizado.")
+
+    if hacer_push:
+        _git("push")
+        print("   Push realizado.")
+    else:
+        print("   Push omitido (usa --push para hacerlo).")
+
+    return 0
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="Postprocesa HTML de newsletter: extrae noticias por ítem y genera un análisis por noticia."
+    )
+    parser.add_argument(
+        "--html",
+        required=True,
+        help="Ruta al archivo HTML generado (ej.: Newsletters/data/2026-12-14-13-28.html).",
+    )
+    parser.add_argument(
+        "--modelo",
+        required=True,
+        help="Nombre del modelo para analisis_por_ids (ej.: 'Openai GPT oss 120b').",
+    )
+    parser.add_argument(
+        "--delay-seconds",
+        type=int,
+        default=60,
+        help="Segundos de espera entre llamadas al modelo (por defecto: 60).",
+    )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Regenera aunque ya exista un análisis con el mismo tema.",
+    )
+    parser.add_argument(
+        "--push",
+        action="store_true",
+        help="Hace git push tras el commit (opcional).",
+    )
+    args = parser.parse_args(argv)
+
+    try:
+        return ejecutar(
+            html_path=args.html,
+            modelo=args.modelo,
+            hacer_push=args.push,
+            delay_seconds=args.delay_seconds,
+            force=args.force,
+        )
+    except Exception as e:
+        print(f"ERROR: {e}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -26,6 +26,11 @@ MODELOS = {
         "id": "qwen/qwen3.8-27b",
         "puede_generar_analisis": True,
     },
+    "Llama Prompt Guard 2 22M": {
+        "proveedor": "Groq",
+        "id": "meta-llama/llama-prompt-guard-2-22m",
+        "puede_generar_analisis": False,
+    },
 }
 
 

@@ -12,7 +12,7 @@ import sys
 
 from src.providers import analizar
 from src.topic import Topic
-from src.utils import cargar_noticias, guardar_analisis, seleccionar_noticias_por_ids
+from src.utils import cargar_noticias, cargar_noticias_toon, guardar_analisis, seleccionar_noticias_por_ids
 
 
 def generar_analisis_por_ids(
@@ -23,6 +23,7 @@ def generar_analisis_por_ids(
     contexto_adicional="",
     noticias=None,
     callback_progreso=None,
+    fuente="json",
 ):
     """Genera un análisis usando solo noticias cuyos IDs se indican.
 
@@ -32,7 +33,14 @@ def generar_analisis_por_ids(
     if not isinstance(tema, str) or not tema.strip():
         raise ValueError("Debes indicar un tema no vacío.")
 
-    noticias_disponibles = cargar_noticias() if noticias is None else noticias
+    if noticias is None:
+        if fuente == "toon":
+            noticias_disponibles = cargar_noticias_toon()
+        else:
+            noticias_disponibles = cargar_noticias()
+    else:
+        noticias_disponibles = noticias
+
     noticias_seleccionadas = seleccionar_noticias_por_ids(noticias_disponibles, ids)
     topic = Topic.from_selection(tema, tags or [], noticias_seleccionadas)
     return analizar(
@@ -74,6 +82,12 @@ def _construir_parser():
         help="Contexto adicional para orientar el análisis (opcional).",
     )
     parser.add_argument(
+        "--fuente",
+        choices=["json", "toon"],
+        default="json",
+        help="Fuente de datos: json (NEWS_JSON_URL) o toon (NEWS_TOON_URL).",
+    )
+    parser.add_argument(
         "--guardar",
         action="store_true",
         help="Guarda el análisis en el histórico tras generarlo (acción explícita).",
@@ -91,6 +105,7 @@ def main(argv=None):
         modelo=args.modelo,
         tags=args.tags,
         contexto_adicional=args.contexto_adicional,
+        fuente=args.fuente,
     )
 
     salida = {"analisis": analisis, "guardado": None}

@@ -1,5 +1,2006 @@
 [
   {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [internacional] La AfD convierte Sajonia-Anhalt en laboratorio de poder y enciende alertas sobre la sociedad civil alemana (yRWcBR)",
+    "fecha_analisis": "2026-12-14T15:47:03.748421",
+    "secciones": {
+      "contexto": "Sajonia-Anhalt, un estado poco poblado del este de Alemania, se convirtió en el primer territorio regional del país en contar con un gobierno encabezado por la Alternativa para Alemania (AfD), partido de extrema derecha que no había accedido al poder ejecutivo desde el final de la Segunda Guerra Mundial. La llegada de la AfD al mando rompe el llamado «cordón sanitario», consenso informal entre los partidos tradicionales para excluir a la ultraderecha de cualquier coalición gubernamental. La situación se enmarca en un contexto de creciente polarización política y de sondeos que sitúan a la AfD por delante de otros partidos a nivel nacional, aunque una mayoría de la población la percibe como una amenaza para la democracia.",
+      "desarrollo": "El martes de la semana pasada, Ulrich Siegmund fue investido presidente del gobierno de Sajonia-Anhalt, marcando la primera vez desde 1949 que la AfD lidera una administración regional. Inmediatamente, el nuevo Ejecutivo tomó medidas que alteran la operatividad de la administración pública: el ministro de Finanzas y Economía, Peter Kurth, ex dirigente de la CDU, ordenó la suspensión de todos los gastos que no respondan a una obligación legal, y paralizó la contratación de personal, lo que impidió la firma de un contrato por parte de un profesor que debía incorporarse a un centro educativo en Gardelegen. Los sindicatos de enseñanza alertaron que la medida agravará la escasez de docentes. Además, la AfD ha asumido el control de la policía, la escuela y la Oficina de Protección de la Constitución del estado, organismos clave para la seguridad y la vigilancia democrática. En declaraciones públicas, el analista Mario Kölling señaló que el problema ha pasado de ser meramente electoral a institucional, al disponer la ultraderecha de instrumentos de gobierno y de supervisión. La AfD anunció un plan de diez puntos que pretende “laminar” la sociedad civil, la vida de los extranjeros y el sistema educativo en los primeros 100 días, aunque reconoce que varios de sus puntos podrían ser objeto de decisiones judiciales. Organizaciones sociales y culturales expresaron su preocupación por la pérdida de subvenciones estatales y la dependencia de donaciones privadas, como manifestó Jacqueline Brösicke, directora del Centro de Mujeres Courage.",
+      "cronologia": "- Martes: Ulrich Siegmund investido presidente de Sajonia-Anhalt, consolidando el primer gobierno regional de la AfD.  \n- Miércoles: El ministro Peter Kurth anuncia la suspensión de gastos no obligatorios y la paralización de nuevas contrataciones en la administración.  \n- Jueves: Se reporta la imposibilidad de firmar el contrato de un profesor en Gardelegen; sindicatos advierten sobre la escasez de docentes.  \n- Viernes: La AfD presenta su plan de diez puntos para reformar la sociedad civil, la educación y la política migratoria, anticipando posibles litigios.  \n- Domingo: Decenas de miles de personas se manifiestan en varias ciudades alemanas contra la toma de poder de la AfD.",
+      "situacion_actual": "El gobierno de Sajonia-Anhalt bajo la AfD mantiene el control de la policía, la escuela y la Oficina de Protección de la Constitución, mientras aplica una política de austeridad en gastos administrativos y de contratación. Las protestas ciudadanas continúan, y los sindicatos y organizaciones de la sociedad civil denuncian la vulneración de servicios públicos esenciales, especialmente en el ámbito educativo. La oposición nacional no ha pactado con la AfD, pero la erosión del cordón sanitario se percibe en algunos Länder del este donde ya existen cooperaciones locales.",
+      "perspectivas_informativas": "Los analistas anticipan que la experiencia de Sajonia-Anhalt servirá de referencia para la AfD en otras regiones, especialmente si logra consolidar su agenda sin que los tribunales la bloqueen. La respuesta judicial a los puntos más controvertidos del plan de diez medidas será determinante para definir los límites de la acción gubernamental. Asimismo, la evolución de las encuestas nacionales y la capacidad de los partidos tradicionales para articular una estrategia de contención influirán en la posible expansión o retroceso del proyecto ultraderechista.",
+      "cuestiones_pendientes": "- ¿Hasta qué punto los tribunales federales intervendrán para frenar la implementación de los puntos del plan de la AfD?  \n- ¿Cómo afectará la suspensión de gastos y la paralización de contrataciones a la calidad y disponibilidad de los servicios públicos en Sajonia-Anhalt a medio plazo?  \n- ¿Qué impacto tendrá la toma de control de la Oficina de Protección de la Constitución en la vigilancia de actividades extremistas dentro del estado?  \n- ¿Se producirá una ruptura definitiva del cordón sanitario en otros Länder, y bajo qué condiciones?  \n- ¿Cuál será la respuesta de la sociedad civil y de los sindicatos frente a la posible reducción de subvenciones estatales?"
+    },
+    "medios": {
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/internacional/2026-12-13/el-subversivo-plan-de-la-extrema-derecha-alemana-para-su-primer-gobierno-en-80-anos.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 2,
+        "urls": [
+          "https://www.larazon.es/internacional/sajoniaanhalt-laboratorio-gobierno-ultraderecha-alemana_202612146b1f77fd9b69b52b4e3fec8e.html",
+          "https://www.larazon.es/internacional/mario-kolling-problema-electoral-sino-institucional-afd-controla-ahora-policia-escuela_202612146b1f77ff9b69b52b4e3fec97.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261214/11707455/alemania-afd-sajonia-anhalt-merz-hitler-bismarck-siegmund-ultraderecha.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 4,
+      "total_medios": 3
+    },
+    "ids_noticias": [
+      "yRWcBR",
+      "uYxHjs",
+      "8DxLxo",
+      "zGFK6I"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "yRWcBR",
+        "title": "Alemania entra en la era de la inestabilidad con la AfD al mando en Sajonia-Anhalt",
+        "url": "https://www.lavanguardia.com/internacional/20261214/11707455/alemania-afd-sajonia-anhalt-merz-hitler-bismarck-siegmund-ultraderecha.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T10:59:49.424Z"
+      },
+      {
+        "id": "uYxHjs",
+        "title": "Sajonia-Anhalt, el laboratorio de Gobierno de la ultraderecha alemana",
+        "url": "https://www.larazon.es/internacional/sajoniaanhalt-laboratorio-gobierno-ultraderecha-alemana_202612146b1f77fd9b69b52b4e3fec8e.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-14T10:55:56.906Z"
+      },
+      {
+        "id": "8DxLxo",
+        "title": "Mario Kölling: «El problema ya no es electoral, sino institucional: AfD controla ahora la policía y la escuela»",
+        "url": "https://www.larazon.es/internacional/mario-kolling-problema-electoral-sino-institucional-afd-controla-ahora-policia-escuela_202612146b1f77ff9b69b52b4e3fec97.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-14T10:55:56.736Z"
+      },
+      {
+        "id": "zGFK6I",
+        "title": "El plan de la extrema derecha alemana para laminar la sociedad civil en su primer Gobierno en 80 años",
+        "url": "https://elpais.com/internacional/2026-12-13/el-subversivo-plan-de-la-extrema-derecha-alemana-para-su-primer-gobierno-en-80-anos.html",
+        "newspaper": "El País",
+        "date": "2026-12-13T22:59:00.732Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "internacional",
+      "news_id": "yRWcBR",
+      "news_title": "La AfD convierte Sajonia-Anhalt en laboratorio de poder y enciende alertas sobre la sociedad civil alemana",
+      "news_url": "https://www.lavanguardia.com/internacional/20261214/11707732/alemania-entra-era-inestabilidad-afd-mando-sajonia-anhalt.html"
+    },
+    "id": "fc5fb4a921c4b1ed2f597cfe406640cd"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [internacional] Una caída global de Meta deja sin servicio a WhatsApp, Instagram y Facebook (7mSk97)",
+    "fecha_analisis": "2026-12-14T15:46:00.654237",
+    "secciones": {
+      "contexto": "Meta Platforms, Inc. lanzó recientemente en España el agente de inteligencia artificial llamado Muse, promocionado como asistente personal capaz de recopilar información sobre contactos del usuario y ofrecer recomendaciones. La herramienta generó gran expectación y una alta tasa de descargas tras su anuncio a mediados de diciembre de 2026. En la madrugada del 13 de diciembre, los principales servicios de Meta —WhatsApp, Instagram, Facebook y el recién introducido Muse— dejaron de funcionar a nivel mundial, provocando una interrupción significativa para millones de usuarios.",
+      "desarrollo": "Según los reportes de la plataforma de monitoreo Downdetector, la caída se manifestó entre las 5:00 y las 8:00 hora de la península ibérica, extendiéndose rápidamente a otras regiones. Los usuarios describieron la imposibilidad de acceder al feed de Instagram, buscar contenidos o usuarios, y de consultar o enviar mensajes en WhatsApp, tanto en la versión estándar como en WhatsApp Business. En Facebook se reportaron fallos similares que impedían la interacción habitual. Muse, que había sido lanzado la semana anterior en España, también experimentó interrupciones, impidiendo su uso como asistente. Los informes indicaron que los problemas se incrementaron progresivamente desde la madrugada, alcanzando su pico entre las 6:00 y las 8:00. Posteriormente, los servicios fueron restablecidos y volvieron a la normalidad antes del amanecer, según la misma fuente de monitoreo.",
+      "cronologia": "- 13/12/2026, 05:00 (hora peninsular): Primeros reportes de incidencias en Downdetector.  \n- 13/12/2026, 06:00‑08:00: Amplia interrupción de Instagram, WhatsApp, Facebook y Muse a nivel global.  \n- 13/12/2026, última hora de la madrugada: Incremento de los reportes, incluyendo WhatsApp Business.  \n- 13/12/2026, antes del amanecer: Restablecimiento de los servicios y retorno a la operatividad normal.",
+      "situacion_actual": "Al momento de la última actualización, los servicios de Meta se encuentran operativos y los usuarios pueden volver a utilizarlos sin mayores inconvenientes. No se ha publicado un comunicado oficial de Meta que detalle la causa del fallo, y la información disponible se limita a los datos de Downdetector y a los testimonios de los usuarios.",
+      "perspectivas_informativas": "La interrupción subraya la dependencia global de las plataformas de Meta y la vulnerabilidad ante fallos técnicos que pueden afectar simultáneamente a varios productos. La reciente introducción de Muse, que ya había generado un alto número de descargas, sugiere que cualquier futura incidencia podría impactar tanto en servicios de mensajería como en nuevas funcionalidades de IA. Los analistas seguirán observando la respuesta de Meta en términos de comunicación y medidas preventivas para evitar recurrencias.",
+      "cuestiones_pendientes": "- No se ha identificado públicamente la causa raíz del fallo técnico que provocó la caída simultánea de los servicios.  \n- Meta no ha emitido un comunicado oficial que explique el incidente ni detalle acciones correctivas.  \n- No se conoce si la interrupción afectó la integridad de los datos de los usuarios o si hubo pérdidas de información.  \n- La posible relación entre la reciente puesta en marcha de Muse y la magnitud del fallo no ha sido aclarada."
+    },
+    "medios": {
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/omicrono/software/20261214/instagram-whatsapp-facebook-muse-no-funcionan-todas-aplicaciones-meta-sufren-caida-mundial/1003744493237_0.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/sociedad/muse-nueva-ia-meta-espia-pareja-amigos-familiares-sepan.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 3,
+      "total_medios": 3
+    },
+    "ids_noticias": [
+      "7mSk97",
+      "KvcYHE",
+      "I7ZOiX"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "7mSk97",
+        "title": "Instagram, WhatsApp, Facebook y Muse no funcionan: todas las aplicaciones de Meta sufren una caída mundial",
+        "url": "https://www.elespanol.com/omicrono/software/20261214/instagram-whatsapp-facebook-muse-no-funcionan-todas-aplicaciones-meta-sufren-caida-mundial/1003744493237_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:09.531Z"
+      },
+      {
+        "id": "KvcYHE",
+        "title": "Caídas en WhatsApp, Instagram y Facebook por un fallo técnico en Meta",
+        "url": "https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-14T10:53:49.666Z"
+      },
+      {
+        "id": "I7ZOiX",
+        "title": "Muse, la nueva IA de Meta que 'espía' a tu pareja, amigos y familiares sin que lo sepan",
+        "url": "https://www.publico.es/sociedad/muse-nueva-ia-meta-espia-pareja-amigos-familiares-sepan.html",
+        "newspaper": "Público",
+        "date": "2026-12-14T10:56:16.038Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "internacional",
+      "news_id": "7mSk97",
+      "news_title": "Una caída global de Meta deja sin servicio a WhatsApp, Instagram y Facebook",
+      "news_url": "https://www.elespanol.com/omicrono/software/20261214/instagram-whatsapp-facebook-funcionan-todas-aplicaciones-meta-sufren-caida-mundial/1003744493311_0.html"
+    },
+    "id": "87c8444178e4efa3757c9bedb8eb9ca4"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [espana] El Gobierno en funciones prevé aprobar el martes la subida de pensiones del 3,5% para 2027 (Aj2RUw)",
+    "fecha_analisis": "2026-12-14T15:44:58.510218",
+    "secciones": {
+      "contexto": "El Gobierno en funciones de España se prepara para aprobar, mediante Real Decreto, la revalorización de las pensiones correspondiente al año 2027. La medida, prevista para el martes, consiste en un aumento del 3,5 % basado en el Índice de Precios al Consumidor (IPC) medio interanual registrado entre diciembre de 2025 y noviembre de 2026. La decisión se produce en la fase final del mandato del Ejecutivo saliente, antes de la toma de posesión del nuevo Gobierno liderado por Alberto Núñez Feijóo, y forma parte de un conjunto de iniciativas que la administración pretende concluir antes de la transición.",
+      "desarrollo": "El Consejo de Ministros, en sesión programada para el martes, aprobará la subida de las pensiones del 3,5 % para 2027, una cifra que se sustenta en el dato definitivo del IPC, que se publicará el día anterior a la reunión. La medida beneficiará a aproximadamente 9,6 millones de pensionistas contributivos, elevando la prestación media a más de 1 427 euros mensuales. Además, el Real Decreto contempla incrementos “históricos” para los colectivos más vulnerables: al menos un 8,8 % para las pensiones mínimas y un 14,1 % para las pensiones no contributivas y el Ingreso Mínimo Vital (IMV). En términos financieros, el conjunto de las subidas representará un gasto público adicional superior a 10 500 millones de euros en 2027.\n\nEl anuncio se produce en un contexto de urgencia operativa por parte del Gobierno en funciones, que busca aprobar todas las medidas pendientes antes de la conformación del nuevo Ejecutivo. Desde el Ministerio de Seguridad Social se ha confirmado que, una vez publicado el dato definitivo del IPC, la revalorización podrá ser aprobada legalmente, tal como establece la normativa vigente para preservar el poder adquisitivo de los pensionistas. En una nota anterior, el Gobierno había adelantado que la subida equivaldría a 775 euros más al año para los jubilados, cifra que se traduce en el aumento porcentual mencionado.",
+      "cronologia": "- Década de 2025‑2026: Se registra un IPC medio interanual de 4,1 % entre diciembre de 2025 y noviembre de 2026.  \n- Hace dos semanas: El Gobierno comunica la cuantía aproximada del aumento, indicando que los pensionistas recibirán 775 euros adicionales al año.  \n- Día anterior al martes (fecha de publicación del IPC definitivo): El Ministerio de Seguridad Social informa que, con la publicación del dato, será posible aprobar la revalorización legalmente.  \n- Martes (fecha de la sesión del Consejo de Ministros): El Gobierno en funciones aprueba el Real Decreto que establece el aumento del 3,5 % para 2027, junto con los incrementos específicos para pensiones mínimas, no contributivas e IMV.",
+      "situacion_actual": "Al momento de la redacción, la publicación del IPC definitivo está pendiente, pero se anticipa que la aprobación del aumento de pensiones se producirá en la sesión del Consejo de Ministros del martes. La medida ya está contemplada en los planes del Gobierno en funciones y se espera que, una vez aprobada, entre en vigor el 1 de enero de 2027, garantizando la previsibilidad de ingresos para los más de nueve millones de pensionistas.",
+      "perspectivas_informativas": "La aprobación de la revalorización de pensiones constituye una de las últimas decisiones de política social del Ejecutivo saliente, lo que sugiere que el nuevo Gobierno heredará un marco de pensiones actualizado y un compromiso fiscal adicional de más de 10 500 millones de euros para 2027. La magnitud de los incrementos para los grupos más vulnerables (mínimas y no contributivas) indica una intención de reforzar la protección social antes de la transición. Asimismo, la referencia al IPC como base legal subraya la continuidad del método de cálculo establecido por la normativa vigente, lo que podría limitar la flexibilidad del futuro Ejecutivo para modificar la revalorización sin una nueva legislación.",
+      "cuestiones_pendientes": "- La publicación definitiva del IPC y su confirmación exacta siguen siendo un paso necesario para la formalización del Real Decreto.  \n- La capacidad del nuevo Gobierno de Alberto Núñez Feijóo para mantener o ajustar la política de revalorización de pensiones, considerando el impacto presupuestario de más de 10 500 millones de euros, permanece sin resolverse.  \n- No se ha especificado si existirán otras medidas complementarias en materia de pensiones o seguridad social que el nuevo Ejecutivo pueda introducir en el corto plazo.  \n- La reacción de los partidos de oposición y de los sindicatos ante la magnitud de los incrementos, particularmente en los segmentos de pensiones mínimas y no contributivas, no se ha detallado en los informes disponibles."
+    },
+    "medios": {
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/invertia/economia/empleo/20261214/gobierno-funciones-aprueba-martes-subir-pensiones/1003744493376_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 2,
+      "total_medios": 2
+    },
+    "ids_noticias": [
+      "Aj2RUw",
+      "py0I5J"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "Aj2RUw",
+        "title": "El Gobierno en funciones aprueba este martes subir las pensiones un 3,5% en 2027",
+        "url": "https://www.elespanol.com/invertia/economia/empleo/20261214/gobierno-funciones-aprueba-martes-subir-pensiones/1003744493376_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:05.299Z"
+      },
+      {
+        "id": "py0I5J",
+        "title": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027: 775 euros más al año para los jubilados",
+        "url": "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:58:49.637Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "espana",
+      "news_id": "Aj2RUw",
+      "news_title": "El Gobierno en funciones prevé aprobar el martes la subida de pensiones del 3,5% para 2027",
+      "news_url": "https://www.elespanol.com/invertia/economia/20261214/gobierno-funciones-aprobara-martes-subir-pensiones/1003744493210_0.html"
+    },
+    "id": "637368d9a803b1f188a2794a807ced6d"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [internacional] Reino Unido atribuye a Rusia un ciberataque contra su sector energético (f7hkFY)",
+    "fecha_analisis": "2026-12-14T15:43:54.968155",
+    "secciones": {
+      "contexto": "El Gobierno del Reino Unido informó que en junio de 2026 se produjo un ciberataque contra infraestructuras del sector energético británico. En declaraciones públicas, el primer ministro Andy Burnham atribuyó la responsabilidad al Servicio Federal de Seguridad (FSB) de Rusia, concretamente a su unidad conocida como Centro 16. El ataque, según la información oficial, tuvo un impacto limitado y no comprometió el suministro energético del país. En respuesta, el gobierno anunció sanciones que incluyen la congelación de activos y la prohibición de entrada al territorio británico para los miembros de dicha unidad del FSB.",
+      "desarrollo": "En un comunicado oficial, la residencia de Downing Street señaló que el ataque cibernético se realizó en junio y que, tras la evaluación de la evidencia disponible, “es muy probable” que el Centro 16 del FSB estuviera detrás del incidente. Las autoridades británicas describieron el suceso como el primer ciberataque de este tipo atribuido a un Estado ruso contra el Reino Unido. El comunicado también indicó que, aunque el ataque no puso en riesgo el suministro energético, el sector recibió información sobre nuevas medidas de protección y aseguramiento de sus sistemas. En consecuencia, el gobierno británico impuso sanciones a la división del FSB responsable, congelando sus activos y prohibiendo la entrada a sus miembros. El primer ministro Burnham reiteró su acusación durante un viaje a Miami para la cumbre del G20, subrayando la certeza de la participación del FSB.",
+      "cronologia": "- Junio 2026: Se lleva a cabo el ciberataque contra el sector energético del Reino Unido.  \n- 1 de julio 2026 (fecha aproximada del anuncio): El gobierno británico publica un comunicado confirmando la sospecha de participación del FSB y describiendo el impacto como limitado.  \n- 2 de julio 2026: Se anuncian sanciones contra el Centro 16 del FSB, incluyendo congelación de activos y prohibición de entrada al país.  \n- 3 de julio 2026: El primer ministro Andy Burnham repite la acusación en declaraciones a la prensa durante su visita a la cumbre del G20 en Miami.",
+      "situacion_actual": "Hasta la fecha de la publicación de los artículos, el sector energético británico continúa operando sin interrupciones significativas. Las autoridades han implementado medidas de seguridad adicionales, aunque no se han divulgado detalles técnicos sobre la naturaleza del ataque ni sobre los sistemas específicos afectados. Las sanciones contra el Centro 16 del FSB están en vigor y se espera que tengan efectos restrictivos sobre los individuos sancionados.",
+      "perspectivas_informativas": "El gobierno británico ha señalado que el ataque constituye el primer caso conocido de una acción cibernética estatal rusa dirigida al Reino Unido, lo que podría influir en la política de defensa cibernética y en la cooperación internacional en materia de seguridad. La acusación se enmarca dentro de un contexto más amplio de denuncias de Rusia sobre una supuesta “guerra híbrida” contra países europeos desde el inicio de la invasión de Ucrania. Se anticipa que el Reino Unido reforzará sus capacidades de detección y respuesta ante amenazas cibernéticas, y que buscará coordinación con aliados para contrarrestar posibles futuras agresiones.",
+      "cuestiones_pendientes": "- No se ha publicado información detallada sobre la evidencia técnica que vincula al Centro 16 del FSB con el ataque.  \n- No se ha especificado el número exacto de individuos sancionados ni la magnitud de los activos congelados.  \n- No se ha aclarado si existen planes de presentar cargos penales o de iniciar procedimientos judiciales internacionales contra los responsables.  \n- Persiste la necesidad de confirmar la identidad del funcionario británico que actúa como primer ministro, dado que la referencia a Andy Burnham difiere de la designación oficial del cargo en el momento.  \n- Se desconoce si habrá una respuesta diplomática formal por parte de Rusia ante las sanciones impuestas."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/internacional/burnham-culpa-rusia-un-ciberataque-sector-energetico-britanico-estamos-casi-seguros-que-fue-perpetrado-por-fsb_7072975_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 1,
+        "urls": [
+          "https://www.abc.es/internacional/reino-unido-acusa-rusia-provocar-ciberataque-sector-20261214095643-nt.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261214/11707858/reino-unido-acusa-rusia-ciberataque-sector-energetico.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 3,
+      "total_medios": 3
+    },
+    "ids_noticias": [
+      "f7hkFY",
+      "nrI6dC",
+      "6xlB8L"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "f7hkFY",
+        "title": "Burnham culpa a Rusia de un ciberataque al sector energético británico: \"Estamos casi seguros de que fue perpetrado por el FSB\"",
+        "url": "https://www.20minutos.es/internacional/burnham-culpa-rusia-un-ciberataque-sector-energetico-britanico-estamos-casi-seguros-que-fue-perpetrado-por-fsb_7072975_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:36.562Z"
+      },
+      {
+        "id": "nrI6dC",
+        "title": "El Reino Unido acusa a Rusia de un ciberataque contra su sector energético",
+        "url": "https://www.lavanguardia.com/internacional/20261214/11707858/reino-unido-acusa-rusia-ciberataque-sector-energetico.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T10:59:47.839Z"
+      },
+      {
+        "id": "6xlB8L",
+        "title": "Reino Unido acusa a Rusia provocar de un ciberataque contra su sector energético el pasado mes de junio",
+        "url": "https://www.abc.es/internacional/reino-unido-acusa-rusia-provocar-ciberataque-sector-20261214095643-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T08:56:43.000Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "internacional",
+      "news_id": "f7hkFY",
+      "news_title": "Reino Unido atribuye a Rusia un ciberataque contra su sector energético",
+      "news_url": "https://www.20minutos.es/internacional/burnham-culpa-rusia-un-ciberataque-sector-energetico-britanico-estamos-casi-seguros-que-fue-perpetrado-por-fsb_7072975_0.html"
+    },
+    "id": "d7a197ebb820b43719cbb7569af70d8a"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [internacional] Un proyectil y minas golpean buques en el estrecho de Ormuz en plena tensión regional (s0U19X)",
+    "fecha_analisis": "2026-12-14T15:42:52.452550",
+    "secciones": {
+      "contexto": "El estrecho de Ormuz, vía marítima estratégica para el transporte de petróleo, ha sido escenario de varios incidentes en los últimos días, en medio de una escalada de tensiones regionales entre Irán y Estados Unidos. Las autoridades británicas de Operaciones de Comercio Marítimo (UKMTO) y la Guardia Revolucionaria Iraní (GRI) han reportado ataques contra buques que transitan por la zona, aunque los relatos difieren en cuanto al número de incidentes y a la naturaleza de los mismos.",
+      "desarrollo": "Según la UKMTO, un buque cisterna fue alcanzado por un proyectil de origen desconocido mientras salía del estrecho, a unos 20 kilómetros de la costa de Omán, provocando un incendio a bordo pero sin víctimas confirmadas. El mismo organismo informó que, en lo que va de diciembre, ha contabilizado once ataques contra embarcaciones en rutas estratégicas del Oriente Medio.  \n\nParalelamente, la Guardia Revolucionaria Iraní, a través de la agencia estatal Fars, comunicó que varios petroleros chocarían con minas navales en el estrecho. En un primer comunicado, la GRI afirmó que tres buques habían sido impactados durante la noche del sábado, describiendo sus rutas como “no autorizadas” y señalando que contaban con escolta estadounidense y cobertura aérea. En un segundo comunicado, elevado el mismo día, la GRI incrementó el número a cinco buques, precisando que tres de los incidentes ocurrieron al este del estrecho y dos al norte de la península de Musandam, en territorio omaní. En ambos casos, la GRI sostuvo que los buques se incendiaron tras el contacto con minas y que, pese a la presencia de fuerzas estadounidenses, los ataques se llevaron a cabo. Además, la GRI acusó a EE. UU. de haber perdido otro dron durante la noche, sin ofrecer pruebas independientes.  \n\nLos reportes iraníes no han sido corroborados por fuentes externas; la UKMTO no ha emitido confirmación de los incidentes con minas, limitándose a registrar el ataque con proyectil. No se ha publicado información oficial de Estados Unidos respecto a la supuesta pérdida del dron ni a la efectividad de la escolta naval.",
+      "cronologia": "- Lunes (fecha no especificada, pero anterior al 13 de diciembre): un proyectil impacta una cisterna en el estrecho, a 11 millas náuticas al noreste de Limah, Omán, provocando incendio sin víctimas.  \n- Sábado 12 de dicembre, noche: según la GRI, tres petroleros chocan con minas y se incendian mientras navegaban por “rutas no autorizadas”.  \n- Domingo 13 de dicembre: la GRI eleva el número de buques afectados a cinco, añadiendo dos incidentes al norte de la península de Musandam y reiterando la pérdida de un dron estadounidense.  \n- Hasta la fecha de los informes, la UKMTO registra once ataques en rutas estratégicas de Oriente Medio durante diciembre.",
+      "situacion_actual": "Los incidentes han generado una alerta en la comunidad marítima internacional, que sigue monitorizando la zona mediante los reportes de la UKMTO. No se han confirmado víctimas ni daños mayores más allá de los incendios descritos. La presencia de escolta estadounidense sigue activa, aunque Irán sostiene que sus acciones han sido efectivas contra buques que, según su versión, ignoran rutas autorizadas. La pérdida de un dron estadounidense, anunciada por la GRI, permanece sin verificación independiente.",
+      "perspectivas_informativas": "Los próximos días requerirán confirmación independiente de los incidentes con minas, tanto por parte de autoridades marítimas internacionales como de fuentes navales estadounidenses. La UKMTO continuará publicando actualizaciones sobre cualquier ataque registrado, mientras que la comunidad de seguros marítimos y las compañías navieras evaluarán riesgos y posibles desvíos de rutas. La falta de pruebas sobre el origen del proyectil y la ausencia de datos sobre la supuesta pérdida del dron estadounidense limitan la capacidad de análisis objetivo y podrían influir en la percepción de la escalada de tensiones.",
+      "cuestiones_pendientes": "- Identificación del origen y tipo del proyectil que impactó la cisterna.  \n- Verificación independiente de los choques con minas y del número exacto de buques afectados.  \n- Confirmación de la existencia y circunstancias de la pérdida del dron estadounidense.  \n- Información sobre posibles víctimas, daños estructurales y estado de los buques incendiados.  \n- Evaluación de la efectividad de la escolta estadounidense y de la respuesta de las autoridades iraníes.  \n- Impacto de estos incidentes en el tráfico de petróleo y en la seguridad de la navegación comercial en el estrecho de Ormuz."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 2,
+        "urls": [
+          "https://www.20minutos.es/internacional/un-proyectil-impacta-contra-un-buque-estrecho-ormuz-causa-un-incendio-bordo_7072933_0.html",
+          "https://www.20minutos.es/internacional/cinco-petroleros-chocan-con-minas-estrecho-ormuz-pese-contar-con-escolta-estadounidense_7072850_0.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/internacional/tres-petroleros-incendian-chocar-minas-ormuz_202612136b1e774aa2718e0ca320e49e.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261213/11707399/tres-petroleros-han-chocado-minas-navales-estrecho-ormuz-iran.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 4,
+      "total_medios": 3
+    },
+    "ids_noticias": [
+      "s0U19X",
+      "lDfC5j",
+      "vKc9Wg",
+      "YNzgoO"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "s0U19X",
+        "title": "Un proyectil impacta contra un buque en el estrecho de Ormuz y causa un incendio a bordo",
+        "url": "https://www.20minutos.es/internacional/un-proyectil-impacta-contra-un-buque-estrecho-ormuz-causa-un-incendio-bordo_7072933_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:37.354Z"
+      },
+      {
+        "id": "lDfC5j",
+        "title": "Cinco petroleros chocan con minas en el estrecho de Ormuz pese a contar con escolta estadounidense",
+        "url": "https://www.20minutos.es/internacional/cinco-petroleros-chocan-con-minas-estrecho-ormuz-pese-contar-con-escolta-estadounidense_7072850_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-13T23:04:26.337Z"
+      },
+      {
+        "id": "vKc9Wg",
+        "title": "Tres petroleros se incendian tras chocar con minas en Ormuz",
+        "url": "https://www.larazon.es/internacional/tres-petroleros-incendian-chocar-minas-ormuz_202612136b1e774aa2718e0ca320e49e.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-13T23:00:47.564Z"
+      },
+      {
+        "id": "YNzgoO",
+        "title": "Cinco petroleros han chocado contra minas navales en el estrecho de Ormuz, según Irán",
+        "url": "https://www.lavanguardia.com/internacional/20261213/11707399/tres-petroleros-han-chocado-minas-navales-estrecho-ormuz-iran.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-13T23:03:41.163Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "internacional",
+      "news_id": "s0U19X",
+      "news_title": "Un proyectil y minas golpean buques en el estrecho de Ormuz en plena tensión regional",
+      "news_url": "https://www.20minutos.es/internacional/un-proyectil-impacta-contra-un-buque-estrecho-ormuz-causa-un-incendio-bordo_7072933_0.html"
+    },
+    "id": "be19b1726b089ddf789ff3f306e5539f"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [internacional] Trump eleva la presión sobre Cuba con amenazas militares y una oferta de exilio a la cúpula (CkpXly)",
+    "fecha_analisis": "2026-12-14T15:41:49.168398",
+    "secciones": {
+      "contexto": "El gobierno de Estados Unidos, bajo la administración de Donald Trump, ha intensificado su presión sobre la isla de Cuba mediante un embargo energético, sanciones económicas y una campaña de desinformación que incluye la oferta de exilio a altos funcionarios cubanos. En paralelo, la prensa internacional ha publicado una serie de revelaciones que sugieren la existencia de una operación militar planificada contra la cúpula dirigente cubana, a la espera de una orden presidencial. Estas acciones se enmarcan en una estrategia más amplia de EE. UU. para promover un cambio de gobierno en la isla después de más de seis décadas de régimen comunista.",
+      "desarrollo": "Diversas fuentes periodísticas coinciden en que la Casa Blanca mantiene una operación militar preparada para intervenir en Cuba y sustituir a la actual cúpula, compuesta principalmente por Raúl Castro y Miguel Díaz‑Canel. Según una investigación de *The Atlantic*, la operación, denominada provisionalmente “Resolución Absoluta”, está lista y solo requiere la firma del presidente. La misma publicación rememora una operación similar en Venezuela en 2025, que fue pospuesta por condiciones climáticas y ejecutada en enero de 2026 con la captura del dictador Nicolás Maduro. En el caso cubano, la oferta de exilio a Turquía, replicando la propuesta hecha a Maduro, ha sido rechazada por la mayoría de los funcionarios cubanos y calificada por La Habana como “fábulas”. El gobierno cubano, representado por Díaz‑Canel, ha respondido con retórica de resistencia, afirmando que “ninguna fuerza del mundo podrá vencernos” y que está dispuesto a “pagar el máximo precio”. \n\nA pesar de la existencia de estos informes, el propio presidente Trump ha reiterado en varias declaraciones públicas que “todavía no estamos pensando en una acción militar contra Cuba”, aunque ha insinuado que “algo sucederá en un futuro no muy lejano”. Estas declaraciones se produjeron después de que periodistas le preguntaran sobre una posible intervención y sobre la búsqueda de una figura de transición similar a la venezolana Delcy Rodríguez. Trump evitó profundizar en el tema, indicando que no quería “tocar ese tema”. La contradicción entre la supuesta preparación militar y la negación oficial del presidente constituye la principal discrepancia factual entre los diferentes reportes.",
+      "cronologia": "- 2025: *The Atlantic* publica una previsión sobre una operación militar en Venezuela que se pospone y se ejecuta en enero 2026.  \n- Principios de 2026: Se difunden informes de que EE. UU. tiene lista una operación contra la cúpula cubana, pendiente de la orden presidencial.  \n- 14 de diciembre 2026: Trump declara que “todavía no piensa en una acción militar contra Cuba” pero que “algo sucederá en un futuro no muy lejano”.  \n- 14 de diciembre 2026: Medios citan una oferta de exilio en Turquía a varios líderes cubanos, incluida una posible “cúpula de entre tres y seis altos cargos”.  \n- 14 de diciembre 2026: Díaz‑Canel, durante el XII Pleno del Comité Central del PCC, pronuncia un discurso de resistencia y menciona la disposición a “pagar el máximo precio”.",
+      "situacion_actual": "En la fecha de publicación, la presión estadounidense sobre Cuba se mantiene activa. El embargo energético y las sanciones continúan afectando la economía cubana, mientras que la oferta de exilio y la supuesta operación militar siguen sin confirmarse oficialmente. El gobierno cubano rechaza las propuestas de exilio y califica las amenazas de invasión como “reales y crecientes”, pero no ha anunciado medidas defensivas específicas más allá de la retórica de resistencia. En Washington, la administración Trump mantiene la postura de que no está considerando una acción militar inmediata, aunque la comunidad legislativa, particularmente algunos congresistas demócratas, exige que cualquier decisión de guerra reciba autorización del Congreso.",
+      "perspectivas_informativas": "Los informes indican que la operación militar podría ejecutarse antes de fin de año, antes de la asunción del nuevo Congreso con mayoría demócrata, lo que sugiere una posible intención de actuar antes de un posible cambio legislativo. La falta de una orden presidencial pública mantiene la incertidumbre sobre la viabilidad del plan. La oferta de exilio en Turquía, si bien rechazada, podría servir como presión psicológica para dividir la élite cubana. La retórica de Trump, que combina negación pública con insinuaciones de futuro, sugiere una estrategia de ambigüedad destinada a mantener la presión sin comprometerse legalmente. La respuesta cubana, centrada en la resistencia y la denuncia de “fábulas”, indica que el régimen busca legitimar su posición ante la población interna y la comunidad internacional.",
+      "cuestiones_pendientes": "- No se ha confirmado oficialmente la existencia ni el alcance de la operación militar contra Cuba.  \n- La identidad y disposición de los posibles candidatos a exilio en Turquía siguen sin aclararse.  \n- No se conoce la postura definitiva del Congreso estadounidense respecto a autorizar una intervención militar.  \n- La comunidad internacional, incluyendo organismos regionales como la OEA, no ha emitido pronunciamientos claros sobre la situación.  \n- La efectividad del embargo energético y las sanciones como herramienta de presión frente a la resistencia cubana permanece sin evaluación concluyente.  \n- La posible reacción de aliados de EE. UU., como Rusia o China, ante una intervención militar en la región no ha sido abordada en los informes disponibles."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 2,
+        "urls": [
+          "https://www.20minutos.es/internacional/trump-asegura-que-todavia-no-piensa-una-accion-militar-cuba-pero-que-sucedera-un-futuro-no-muy-lejano_7072753_0.html",
+          "https://www.20minutos.es/internacional/motivo-por-que-trump-invito-maduro-exiliarse-turquia-ahora-ofrece-mismo-destino-los-dirigentes-cuba_7072828_0.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/internacional/trump-posible-accion-militar-eeuu-cuba-todavia-no-pensando_1_13732791.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 2,
+        "urls": [
+          "https://www.elespanol.com/mundo/america/eeuu/20261211/eeuu-ofrece-lideres-cubanos-exiliarse-turquia-ofrecio-dia-maduro-sufrir-destino/1003744491483_0.html",
+          "https://www.elespanol.com/mundo/america/eeuu/20261213/trump-dice-todavia-no-contempla-accion-militar-cuba-evita-hablar-figura-transicion-politica/1003744492695_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 3,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/12/6b1d6dbbe85ececd0b8b459f.html?intcmp=masnoticiasportada",
+          "https://www.elmundo.es/internacional/2026/12/13/6b1ed418e85ece2c448b4578.html",
+          "https://www.elmundo.es/internacional/2026/12/13/6b1e4b3ce4d4d84d4b8b456d.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/internacional/trump-asegura-que-todavia-preve-accion-militar-cuba_202612136b1e5fe4ecb81f0eaeea5893.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 10,
+      "total_medios": 6
+    },
+    "ids_noticias": [
+      "CkpXly",
+      "tuJrBD",
+      "NhJh4t",
+      "coVAMw",
+      "c9DttA",
+      "kKK7c8",
+      "4K0XXV",
+      "etIW6v",
+      "CWwphr",
+      "ibHgMB"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "CkpXly",
+        "title": "Trump asegura que \"todavía\" no piensa en una acción militar en Cuba, pero que sucederá \"en un futuro no muy lejano\"",
+        "url": "https://www.20minutos.es/internacional/trump-asegura-que-todavia-no-piensa-una-accion-militar-cuba-pero-que-sucedera-un-futuro-no-muy-lejano_7072753_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-13T23:04:29.740Z"
+      },
+      {
+        "id": "tuJrBD",
+        "title": "EEUU tiene lista una operación militar contra la cúpula cubana a la espera de la orden presidencial, según 'The Atlantic': \"Necesita urgentemente una victoria\"",
+        "url": "https://www.elmundo.es/internacional/2026/12/12/6b1d6dbbe85ececd0b8b459f.html?intcmp=masnoticiasportada",
+        "newspaper": "El Mundo",
+        "date": "2026-12-13T23:03:09.467Z"
+      },
+      {
+        "id": "NhJh4t",
+        "title": "EEUU ofrece a los líderes cubanos exiliarse a Turquía como ya le propuso a Maduro o una posible invasión militar",
+        "url": "https://www.elespanol.com/mundo/america/eeuu/20261211/eeuu-ofrece-lideres-cubanos-exiliarse-turquia-ofrecio-dia-maduro-sufrir-destino/1003744491483_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-13T23:02:04.674Z"
+      },
+      {
+        "id": "coVAMw",
+        "title": "El motivo por el que Trump invitó a Maduro a exiliarse en Turquía y ahora ofrece el mismo destino a los dirigentes de Cuba",
+        "url": "https://www.20minutos.es/internacional/motivo-por-que-trump-invito-maduro-exiliarse-turquia-ahora-ofrece-mismo-destino-los-dirigentes-cuba_7072828_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-13T23:04:27.112Z"
+      },
+      {
+        "id": "c9DttA",
+        "title": "Díaz-Canel copia a Maduro y asegura estar dispuesto a \"pagar el máximo precio\"",
+        "url": "https://www.elmundo.es/internacional/2026/12/13/6b1ed418e85ece2c448b4578.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-13T23:03:09.467Z"
+      },
+      {
+        "id": "kKK7c8",
+        "title": "Trump, sobre una posible acción militar de EEUU contra Cuba: “Todavía no estamos pensando en eso”",
+        "url": "https://www.eldiario.es/internacional/trump-posible-accion-militar-eeuu-cuba-todavia-no-pensando_1_13732791.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-13T22:58:19.891Z"
+      },
+      {
+        "id": "4K0XXV",
+        "title": "Trump dice que \"por ahora\" no prevé una acción militar contra Cuba pero que \"probablemente\" pase algo en un futuro \"no muy lejano\"",
+        "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e4b3ce4d4d84d4b8b456d.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-13T23:03:09.469Z"
+      },
+      {
+        "id": "etIW6v",
+        "title": "Trump dice que \"todavía\" no contempla una acción militar contra Cuba pero \"en un futuro no muy lejano\" algo ocurrirá",
+        "url": "https://www.elespanol.com/mundo/america/eeuu/20261213/trump-dice-todavia-no-contempla-accion-militar-cuba-evita-hablar-figura-transicion-politica/1003744492695_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-13T23:01:58.747Z"
+      },
+      {
+        "id": "CWwphr",
+        "title": "Trump asegura que \"todavía\" no prevé una acción militar contra Cuba",
+        "url": "https://www.larazon.es/internacional/trump-asegura-que-todavia-preve-accion-militar-cuba_202612136b1e5fe4ecb81f0eaeea5893.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-13T23:00:50.509Z"
+      },
+      {
+        "id": "ibHgMB",
+        "title": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”",
+        "url": "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html",
+        "newspaper": "El País",
+        "date": "2026-12-13T22:59:00.156Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "internacional",
+      "news_id": "CkpXly",
+      "news_title": "Trump eleva la presión sobre Cuba con amenazas militares y una oferta de exilio a la cúpula",
+      "news_url": "https://www.20minutos.es/internacional/trump-asegura-que-todavia-no-piensa-una-accion-militar-cuba-pero-que-sucedera-un-futuro-no-muy-lejano_7072753_0.html"
+    },
+    "id": "245b2450cc5298ec8d56963d81431cd7"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [internacional] La UE aplaza votar el levantamiento de sanciones a Delcy Rodríguez tras la petición de España (dXILyg)",
+    "fecha_analisis": "2026-12-14T15:40:45.781926",
+    "secciones": {
+      "contexto": "La Unión Europea mantiene un régimen de sanciones contra funcionarios del gobierno venezolano, entre ellos Delcy Rodríguez, presidenta encargada de Venezuela. Estas medidas, vigentes desde 2017, incluyen prohibiciones de viaje y congelación de bienes, y su renovación está prevista para el 10 de enero de 2027. En el marco de la transición política en España, tras las elecciones generales que dieron la victoria al Partido Popular (PP) liderado por Alberto Núñez Feijóo, el futuro gobierno español ha adoptado una postura crítica respecto al levantamiento de dichas sanciones, argumentando la persistencia de la represión y la existencia de más de 300 presos políticos en Venezuela.",
+      "desarrollo": "El Consejo de Ministros de Asuntos Exteriores de la UE tenía programada para el lunes una votación destinada a decidir si se levantaba o renovaba el paquete de sanciones contra Delcy Rodríguez. El Gobierno en funciones de Pedro Sánchez, consciente de la posición del ganador electoral, solicitó a la Alta Representante para Asuntos Exteriores, Kaja Kallas, que aplazara el debate. Kallas confirmó que, a petición de España, retiró el punto del orden del día, aunque manifestó públicamente su apoyo a la eliminación de las sanciones, argumentando que “no solemos sancionar a los jefes de Estado”.  \n\nEl PP, representado por Feijóo y por la diputada Cayetana Álvarez de Toledo, exigió que el Ejecutivo español se opusiera expresamente al levantamiento de las sanciones hasta que se garantizara la liberación inmediata e incondicional de los presos políticos venezolanos. En un comunicado, el partido señaló que la solicitud de Sánchez de aplazar el debate “condiciona” la posición española frente a la votación. Paralelamente, Álvarez de Toledo viajó a Venezuela para reunirse con la líder oposicionista María Corina Machado, transmitiendo el apoyo del futuro gobierno español a la oposición venezolana y reforzando la postura del PP de mantener las sanciones.  \n\nKallas, al llegar a la sede del Consejo, reiteró que la UE respetará la decisión de España de posponer la votación, pero subrayó la necesidad de encontrar una solución rápida, pues la falta de acuerdo provocaría la caducidad automática de las sanciones el 10 de enero. La postura de la UE se mantiene dividida: mientras algunos Estados miembros apoyan el levantamiento como gesto de normalización, otros, alineados con la posición española, insisten en que persista la presión sobre el régimen de Nicolás Maduro hasta que se cumplan demandas de derechos humanos.",
+      "cronologia": "- Viernes, 13 de noviembre 2026: El Gobierno saliente de Pedro Sánchez solicita a la UE el aplazamiento del debate sobre las sanciones a Delcy Rodríguez, citando la necesidad de consenso con el próximo Ejecutivo.  \n- Sábado, 14 de noviembre: Alberto Núñez Feijóo, como presidente electo del PP, presiona a Sánchez para que paralice el proceso, argumentando que la medida debe esperar a la nueva administración.  \n- Lunes, 16 de noviembre: Kaja Kallas anuncia en la sede del Consejo de Asuntos Exteriores que, a petición de España, la votación queda retirada del orden del día.  \n- Viernes, 20 de noviembre: El PP emite un comunicado exigiendo que el Gobierno español se oponga al levantamiento de sanciones hasta la liberación de los presos políticos.  \n- Sábado, 21 de noviembre: Cayetana Álvarez de Toledo se reúne en Venezuela con María Corina Machado, transmitiendo el apoyo del futuro gobierno español a la oposición.",
+      "situacion_actual": "A la fecha, la votación sobre el levantamiento o la renovación de las sanciones a Delcy Rodríguez está suspendida. La UE mantiene las sanciones vigentes y ha señalado que, de no acordarse una renovación antes del 10 de enero 2027, estas expirarán automáticamente. La posición oficial de la Alta Representante Kaja Kallas combina el respeto a la decisión española con la recomendación de una solución rápida, sin especificar un nuevo calendario. El PP continúa presionando para que el futuro gobierno español mantenga la postura de sancionar al régimen venezolano hasta que se cumplan sus condiciones de derechos humanos.",
+      "perspectivas_informativas": "Los próximos pasos dependerán de la configuración del nuevo Gobierno español y de la capacidad de la UE para alcanzar consenso entre sus 27 Estados miembros. Si el Ejecutivo de Feijóo mantiene la postura de aplazar o bloquear el levantamiento, es probable que la UE tenga que negociar una extensión de las sanciones antes de la fecha límite. Por otro lado, una posible conciliación interna en España podría facilitar la aprobación de una renovación o, eventualmente, el levantamiento de las sanciones, en línea con la posición de algunos países que abogan por la normalización de relaciones con Venezuela. La evolución de la situación de los presos políticos y la presión internacional, incluida la de Estados Unidos, también influirá en la decisión europea.",
+      "cuestiones_pendientes": "- ¿Cuál será la posición definitiva del Gobierno de Feijóo respecto al levantamiento de las sanciones y bajo qué condiciones, si las hubiera, aceptaría su eliminación?  \n- ¿Logrará la UE acordar una prórroga de las sanciones antes del 10 de enero 2027, y bajo qué criterios se establecerá dicha prórroga?  \n- ¿Qué impacto tendrá la presión de la oposición venezolana, representada por María Corina Machado, y de actores externos como EE. UU. en la política de sanciones de la UE?  \n- ¿Se producirá alguna evolución concreta en la situación de los presos políticos en Venezuela que pueda modificar la postura del PP y, por extensión, la de España?  \n- ¿Cómo influirá la posible divergencia entre los Estados miembros de la UE que favorecen el levantamiento y los que apoyan su mantenimiento en la toma de decisiones futuras?"
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/internacional/bruselas-pospone-peticion-espana-votacion-sobre-levantamiento-las-sanciones-delcy-rodriguez_7072953_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 1,
+        "urls": [
+          "https://www.abc.es/internacional/ue-aplaza-levantamiento-sanciones-delcy-rodriguez-solicito-20261214082225-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 2,
+        "urls": [
+          "https://www.eldiario.es/internacional/ue-pospone-debate-levantar-sanciones-delcy-rodriguez-cambio-gobierno-espana_1_13733891.html",
+          "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/mundo/europa/20261214/ue-frena-levantamiento-sanciones-venezolana-delcy-rodriguez-presion-feijoo-sanchez/1003744493259_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/espana/exige-sanchez-que-oponga-levantar-sanciones-europeas-delcy-rodriguez_202612116b1bffcea2718e0ca31fb20c.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261214/11707789/kallas-pospone-votacion-sobre-sanciones-delcy-rodriguez-peticion-espana.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 8,
+      "total_medios": 7
+    },
+    "ids_noticias": [
+      "i4aYg6",
+      "2AaR4d",
+      "dXILyg",
+      "g4ipuy",
+      "D8ghzx",
+      "xE2cCj",
+      "Lfkdd7",
+      "DC0JWV"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "i4aYg6",
+        "title": "Bruselas pospone la votación sobre el levantamiento de las sanciones a Delcy tras la presión de Feijóo sobre Sánchez",
+        "url": "https://www.20minutos.es/internacional/bruselas-pospone-peticion-espana-votacion-sobre-levantamiento-las-sanciones-delcy-rodriguez_7072953_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:35.952Z"
+      },
+      {
+        "id": "2AaR4d",
+        "title": "Kallas pospone la votación sobre las sanciones a Delcy Rodríguez a petición de España",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707789/kallas-pospone-votacion-sobre-sanciones-delcy-rodriguez-peticion-espana.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T11:00:12.237Z"
+      },
+      {
+        "id": "dXILyg",
+        "title": "La UE retrasa la votación sobre las sanciones a Delcy a petición de España pero Kallas insiste en que se deben levantar: \"No solemos sancionar a los jefes de Estado\"",
+        "url": "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:59:17.576Z"
+      },
+      {
+        "id": "g4ipuy",
+        "title": "La UE frena el levantamiento de las sanciones a la venezolana Delcy Rodríguez tras la presión de Feijóo sobre Sánchez",
+        "url": "https://www.elespanol.com/mundo/europa/20261214/ue-frena-levantamiento-sanciones-venezolana-delcy-rodriguez-presion-feijoo-sanchez/1003744493259_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:31.973Z"
+      },
+      {
+        "id": "D8ghzx",
+        "title": "La UE aplaza la votación del levantamiento de las sanciones a Delcy Rodríguez como solicitó España",
+        "url": "https://www.abc.es/internacional/ue-aplaza-levantamiento-sanciones-delcy-rodriguez-solicito-20261214082225-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T08:41:55.000Z"
+      },
+      {
+        "id": "xE2cCj",
+        "title": "La UE pospone el debate sobre levantar las sanciones a Delcy Rodríguez hasta el cambio de Gobierno en España",
+        "url": "https://www.eldiario.es/internacional/ue-pospone-debate-levantar-sanciones-delcy-rodriguez-cambio-gobierno-espana_1_13733891.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-14T10:53:14.126Z"
+      },
+      {
+        "id": "Lfkdd7",
+        "title": "El PP exige a Sánchez que se oponga a levantar las sanciones europeas a Delcy Rodríguez",
+        "url": "https://www.larazon.es/espana/exige-sanchez-que-oponga-levantar-sanciones-europeas-delcy-rodriguez_202612116b1bffcea2718e0ca31fb20c.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-13T23:00:28.310Z"
+      },
+      {
+        "id": "DC0JWV",
+        "title": "Álvarez de Toledo se reúne con Machado en Venezuela para trasladarle el apoyo de Feijóo mientras el PP exige mantener las sanciones a Delcy Rodríguez",
+        "url": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-14T10:53:41.277Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "internacional",
+      "news_id": "dXILyg",
+      "news_title": "La UE aplaza votar el levantamiento de sanciones a Delcy Rodríguez tras la petición de España",
+      "news_url": "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html"
+    },
+    "id": "5d9c97b6ee7c18e9cbdb46db8e0f8beb"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [internacional] Serbia decreta luto por la explosión en una fábrica de explosivos con 13 muertos y cerca de 1.800 heridos (wNRjiQ)",
+    "fecha_analisis": "2026-12-14T15:39:42.124037",
+    "secciones": {
+      "contexto": "Serbia sufrió el sábado una serie de explosiones en la fábrica de explosivos militares Prva Iskra, ubicada en la localidad de Baric, a unos 30‑32 kilómetros al suroeste de Belgrado. La planta forma parte del complejo industrial de defensa del país. La detonación generó una onda expansiva registrada como un sismo de magnitud 2,8 y provocó la destrucción de decenas de viviendas, el corte de suministros de agua en la zona y la evacuación de la población circundante. Las autoridades declararon tres días de luto nacional y activaron el Consejo Nacional de Seguridad para coordinar la respuesta y la investigación.",
+      "desarrollo": "En la madrugada del sábado se produjeron varias explosiones consecutivas en la fábrica Prva Iskra. Los equipos de rescate y bomberos trabajaron durante horas entre los escombros, recuperando cuerpos y atendiendo a los heridos. Las cifras oficiales varían entre los informes: algunos artículos indican 13 fallecidos, incluyendo un bombero y una gendarme, mientras que otros mencionan 14 muertos. El número de heridos se sitúa en torno a 1 800, con aproximadamente 180 personas hospitalizadas; una fuente indica más de 1 770 heridos. Los residentes describen la explosión como comparable a una bomba atómica, con una nube en forma de hongo que iluminó la zona y provocó el colapso de techos y la caída de tejas. La población de Baric, de unos 6 600‑7 000 habitantes, quedó prácticamente devastada; el acceso al pueblo fue restringido y se prohibió el consumo de agua de la cercana localidad de Obrenovac por riesgo de contaminación.\n\nEl presidente interino, Aleksandar Cupic, quien también preside el Parlamento, convocó una reunión del Consejo Nacional de Seguridad, en la que participaron representantes de la Fiscalía y de los ministerios de Interior y Defensa. Cupic declaró que los incendios estaban “bajo control”, aunque advirtió sobre el riesgo de detonaciones de materiales residuales. En sus declaraciones públicas, el mandatario subrayó la necesidad de informar a la ciudadanía la “verdad” sobre los hechos y señaló que ninguna hipótesis había sido descartada, incluida la posibilidad de sabotaje. Las autoridades reforzaron la seguridad en todas las instalaciones militares y de defensa del país.",
+      "cronologia": "- Sábado, madrugada: primeras explosiones en la fábrica Prva Iskra, seguidas de una serie de detonaciones que generaron la onda sísmica de magnitud 2,8.  \n- Inmediatamente después: activación de los servicios de emergencia, rescate de cuerpos y evacuación de la zona.  \n- Sábado, mañana: los equipos de bomberos recuperan dos cuerpos adicionales, elevando la cifra de fallecidos.  \n- Sábado, tarde: se confirma la cifra de aproximadamente 1 800 heridos; unos 180 son ingresados en hospitales.  \n- Domingo, 13 de diciembre: Aleksandar Cupic convoca al Consejo Nacional de Seguridad; anuncia que los fuegos están bajo control y declara tres días de luto nacional.  \n- Domingo, tarde: se reportan cifras actualizadas de muertos (13 o 14) y heridos (cerca de 1 800).  \n- Domingo, noche: se refuerzan las medidas de seguridad en instalaciones militares y se mantiene la zona bajo vigilancia por posible riesgo de nuevas detonaciones.",
+      "situacion_actual": "Al cierre del domingo, la zona sigue bajo control de las fuerzas de seguridad y los servicios de emergencia. Los cuerpos de los fallecidos han sido identificados y se continúan las labores de rescate y atención médica a los heridos. Las autoridades mantienen la prohibición de consumo de agua en Obrenovac y el acceso a Baric sigue restringido. El presidente interino ha reiterado que la investigación está en curso y que no se descarta ninguna causa, incluida la hipótesis de sabotaje. Los organismos de seguridad afirman que la situación está estabilizada, aunque persiste la vigilancia de posibles detonaciones de materiales residuales.",
+      "perspectivas_informativas": "Los próximos pasos incluyen la investigación forense de los restos de la fábrica para determinar la causa exacta de la explosión, la evaluación de posibles fallas técnicas o actos deliberados, y la publicación de un informe oficial. Se espera la intervención de la Fiscalía y de expertos en explosivos, así como la colaboración con organismos internacionales si fuera necesario. La cobertura mediática continuará centrada en la identificación de responsabilidades, la asistencia a los damnificados y la revisión de los protocolos de seguridad en instalaciones militares.",
+      "cuestiones_pendientes": "- Causa definitiva de la explosión: aún no se ha descartado ni confirmado el sabotaje ni una falla operativa.  \n- Número exacto de fallecidos: los informes varían entre 13 y 14 víctimas.  \n- Magnitud y alcance de los daños estructurales en la zona residencial y en la infraestructura de defensa.  \n- Evaluación de la calidad del agua de Obrenovac y posibles riesgos sanitarios asociados.  \n- Medidas a largo plazo para reforzar la seguridad en instalaciones militares y prevenir incidentes similares."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/internacional/como-si-hubiera-caido-una-bomba-atomica-que-se-sabe-explosion-con-11-muertos-cerca-1-800-heridos-serbia_7072708_0.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/internacional/theguardian/serbia-no-descarta-sabotaje-explosion-masiva-13-muertos-1-800-heridos-complejo-industrial_1_13733354.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/13/6b1e5e39e4d4d888578b45ac.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/internacional/serbia-aumenta-seguridad-instalaciones-militares-explosiones-mortales-baric_202612146b1fb4ada2718e0ca32181a9.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261213/11707424/pense-habia-empezado-guerra-terror-madrugada-explosiones-serbia.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/internacional/europa/sube-13-numero-muertos-casi-1-800-heridos-detonaciones-fabrica-explosivos-serbia.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 7,
+      "total_medios": 7
+    },
+    "ids_noticias": [
+      "wNRjiQ",
+      "ZjAtAM",
+      "YRq1M7",
+      "5qEnGd",
+      "p4wlsZ",
+      "vmJMFz",
+      "rpJ0nd"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "wNRjiQ",
+        "title": "Serbia decreta tres días de luto nacional tras la devastadora explosión que dejó al menos 13 muertos y cerca de 1.800 heridos mientras se investigan sus causas",
+        "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e5e39e4d4d888578b45ac.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-13T23:03:09.469Z"
+      },
+      {
+        "id": "ZjAtAM",
+        "title": "Sube a 13 el número de muertos y a casi 1.800 el de heridos tras las detonaciones en una fábrica de explosivos en Serbia",
+        "url": "https://www.publico.es/internacional/europa/sube-13-numero-muertos-casi-1-800-heridos-detonaciones-fabrica-explosivos-serbia.html",
+        "newspaper": "Público",
+        "date": "2026-12-13T23:01:22.122Z"
+      },
+      {
+        "id": "YRq1M7",
+        "title": "Serbia no descarta un sabotaje tras la explosión masiva con 13 muertos y 1.800 heridos en un complejo industrial",
+        "url": "https://www.eldiario.es/internacional/theguardian/serbia-no-descarta-sabotaje-explosion-masiva-13-muertos-1-800-heridos-complejo-industrial_1_13733354.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-13T22:58:10.593Z"
+      },
+      {
+        "id": "5qEnGd",
+        "title": "Los supervivientes de la explosión en Serbia: “Fue como una bomba atómica, de pronto se hizo de día”",
+        "url": "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html",
+        "newspaper": "El País",
+        "date": "2026-12-13T22:58:57.044Z"
+      },
+      {
+        "id": "p4wlsZ",
+        "title": "\"Como si hubiera caído una bomba atómica\": qué se sabe de la explosión con 14 muertos y cerca de 1.800 heridos en Serbia",
+        "url": "https://www.20minutos.es/internacional/como-si-hubiera-caido-una-bomba-atomica-que-se-sabe-explosion-con-11-muertos-cerca-1-800-heridos-serbia_7072708_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-13T23:04:23.448Z"
+      },
+      {
+        "id": "vmJMFz",
+        "title": "“Pensé que había empezado la guerra”: el terror de una madrugada de explosiones en Serbia",
+        "url": "https://www.lavanguardia.com/internacional/20261213/11707424/pense-habia-empezado-guerra-terror-madrugada-explosiones-serbia.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-13T23:03:40.213Z"
+      },
+      {
+        "id": "rpJ0nd",
+        "title": "Serbia aumenta la seguridad en las instalaciones militares tras las explosiones en Baric",
+        "url": "https://www.larazon.es/internacional/serbia-aumenta-seguridad-instalaciones-militares-explosiones-mortales-baric_202612146b1fb4ada2718e0ca32181a9.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-14T10:55:53.367Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "internacional",
+      "news_id": "wNRjiQ",
+      "news_title": "Serbia decreta luto por la explosión en una fábrica de explosivos con 13 muertos y cerca de 1.800 heridos",
+      "news_url": "https://www.elmundo.es/internacional/2026/12/13/6b1e5e39e4d4d888578b45ac.html"
+    },
+    "id": "b1668e9eeb0b275274108d837ee2c366"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [internacional] El nuevo Gobierno israelí aprueba investigar el 7-O y restablece su embajadora en España (3Hoz06)",
+    "fecha_analisis": "2026-12-14T15:38:35.942539",
+    "secciones": {
+      "contexto": "El nuevo gobierno de Israel, encabezado por el primer ministro Gadi Eisenkot, asumió el poder tras la derrota electoral de Benjamin Netanyahu, quien había gobernado el país durante casi dos décadas. Entre las promesas de campaña de Eisenkot estaban la creación de una comisión de investigación sobre los fallos de seguridad que permitieron el ataque de Hamás del 7 de octubre de 2023, y la normalización de las relaciones diplomáticas con países europeos que habían sido tensas bajo el anterior Ejecutivo, en particular España e Irlanda. El contexto internacional incluye la reciente decisión de la Comisión Europea, bajo la presidencia de Ursula von der Leyen, de “resetear” sus relaciones con Israel.",
+      "desarrollo": "El lunes, el gabinete de Eisenkot aprobó por unanimidad la creación de una comisión estatal de investigación para examinar los errores de seguridad y de decisión política que culminaron en el asalto de Hamás del 7 de octubre de 2023, que dejó más de 1 200 muertos y 251 secuestrados en territorio israelí. La medida contrasta con la postura del gobierno anterior, liderado por Netanyahu, que durante más de dos años se opuso a cualquier investigación, argumentando que sería parcial y que debía posponerse por la continuidad del conflicto en Gaza. La iniciativa de Eisenkot, anunciada también en una conversación telefónica con el presidente de la Corte Suprema, Yitzhak Amit, se presenta como una respuesta a la demanda de la sociedad israelí y de las familias de las víctimas, que habían solicitado reiteradamente una revisión exhaustiva de los fallos del pasado, incluida la gestión del propio Eisenkot cuando era jefe del Estado Mayor.\n\nEn paralelo, el nuevo ministro de Asuntos Exteriores, Yair Lapid, anunció la restitución del rango de embajadora en Madrid y la reapertura de la embajada en Dublín. La embajadora retirada en mayo de 2024, Rodica Radian‑Gordon, había sido retirada como represalia al reconocimiento del Estado palestino por parte del gobierno español y a los cuestionamientos del presidente Pedro Sánchez sobre la legalidad de la ofensiva israelí en Gaza. Desde entonces, la representación israelí en España había funcionado únicamente con una encargada de negocios. Lapid también informó del regreso inmediato del embajador en Países Bajos a La Haya. Estas decisiones forman parte de una estrategia del nuevo Ejecutivo para “recuperar el estatus internacional de Israel” y contrarrestar la desinformación percibida.\n\nLa presidenta de la Comisión Europea, Ursula von der Leyen, felicitó telefónicamente a Eisenkot y manifestó la disposición de la UE a “resetear” las relaciones con Israel, subrayando la valoración positiva de las medidas israelíes contra la violencia de colonos y la reactivación de contactos diplomáticos. Von der Leyen describió el deseo de cambio expresado por el pueblo israelí y la intención de abrir un nuevo capítulo en la relación UE‑Israel.",
+      "cronologia": "- 7 octubre 2023: Hamás lleva a cabo el ataque contra Israel, provocando más de 1 200 muertos y 251 secuestros.  \n- 2023‑2024: El gobierno de Netanyahu rechaza la creación de una comisión investigadora y retira a la embajadora en España tras el reconocimiento del Estado palestino por parte de España.  \n- Mayo 2024: Retiro de la embajadora israelí en Madrid.  \n- 2024‑2025: Crisis diplomática con España e Irlanda, cierre de la embajada en Dublín.  \n- 14 diciembre 2026: El nuevo gobierno de Eisenkot aprueba por unanimidad la comisión de investigación y anuncia la restitución del embajador en España y la reapertura de la embajada en Irlanda.  \n- 14 diciembre 2026: Von der Leyen felicita a Eisenkot y declara la disposición de la UE a “resetear” las relaciones.",
+      "situacion_actual": "El gabinete israelí ha puesto en marcha la comisión de investigación, cuyo mandato incluye analizar los fallos de seguridad de la última década y evaluar la responsabilidad de los dirigentes, incluido Eisenkot en su anterior cargo militar. Simultáneamente, la representación diplomática israelí en Madrid vuelve a contar con una embajadora, mientras que la misión en Dublín se prepara para reabrir sus puertas. Las relaciones bilaterales entre Israel y España, y entre Israel e Irlanda, se encuentran en una fase de reactivación, con declaraciones oficiales que enfatizan la voluntad de superar la “política del boicot”. La UE, a través de la Comisión, ha expresado su apertura a un nuevo marco de cooperación, sin detallar condiciones específicas.",
+      "perspectivas_informativas": "Los próximos pasos de la comisión de investigación serán cruciales para determinar responsabilidades y posibles reformas en los sistemas de inteligencia y defensa israelíes. La publicación de sus hallazgos podría influir en la percepción pública interna y en la relación con la comunidad internacional. En el plano diplomático, la reinstauración de la embajada en España y la apertura de la misión en Irlanda podrían generar un aumento de la cooperación en áreas como tecnología, seguridad y comercio, siempre que se mantenga la estabilidad política interna en Israel. La disposición de la UE a “resetear” las relaciones sugiere la posibilidad de negociaciones más amplias sobre temas de derechos humanos y asentamientos, aunque dependerá de la evolución de la situación en Gaza y de la respuesta de los gobiernos europeos.",
+      "cuestiones_pendientes": "- El calendario y el alcance exacto de la comisión investigadora, así como los criterios para la posible imputación de responsabilidades a funcionarios actuales o pasados.  \n- La reacción de los partidos políticos israelíes, particularmente del Likud, frente a la investigación y a la política exterior de Eisenkot.  \n- La respuesta de la sociedad civil palestina y de actores internacionales a la reapertura de la embajada en Irlanda y al restablecimiento de la representación en España.  \n- Los términos concretos bajo los cuales la UE considerará “resetear” sus relaciones, incluyendo posibles condicionantes en materia de derechos humanos y derecho internacional humanitario.  \n- La evolución del conflicto en Gaza y su impacto en la agenda diplomática bilateral y multilateral."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 3,
+        "urls": [
+          "https://www.20minutos.es/internacional/nuevo-gobierno-israel-aprueba-creacion-una-comision-investigacion-sobre-los-ataques-7_7073045_0.html",
+          "https://www.20minutos.es/internacional/israel-anuncia-que-devolvera-su-embajadora-espana-pais-que-recuerdan-ha-vuelto-poder_7072789_0.html",
+          "https://www.20minutos.es/internacional/von-der-leyen-expresa-su-disposicion-resetear-las-relaciones-ue-con-nuevo-gobierno-israel_7072856_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 2,
+        "urls": [
+          "https://www.abc.es/internacional/nuevo-gobierno-eisenkot-israel-aprueba-unanimidad-creacion-20261214110303-nt.html",
+          "https://www.abc.es/espana/espana-israel-preparan-nuevo-tiempo-relaciones-diplomaticas-20261213153531-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 2,
+        "urls": [
+          "https://www.eldiario.es/internacional/nuevo-gobierno-israeli-aprueba-investigar-fallos-detras-ataque-7-octubre-tres-anos-despues_1_13734168.html",
+          "https://www.eldiario.es/internacional/nuevo-gobierno-israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda_1_13733019.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 3,
+        "urls": [
+          "https://www.elespanol.com/mundo/asia/20261214/eisenkot-inicia-legislatura-frente-israel-aprobando-comision-investigacion-hamas/1003744493393_0.html",
+          "https://www.elespanol.com/mundo/oriente-proximo/20261213/israel-anuncia-devolvera-embajadora-espana-recuperar-estatus-internacional/1003744492798_0.html",
+          "https://www.elespanol.com/mundo/europa/20261213/von-der-leyen-felicita-eisenkot-asegura-ue-dispuesta-resetear-relaciones-israel/1003744492915_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/internacional/eisenkot-trasladara-gobierno-lunes-creacion-comision-investigacion-ataques-hamas_202612136b1e7bf6a2718e0ca320e75a.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 14,
+      "total_medios": 8
+    },
+    "ids_noticias": [
+      "3Hoz06",
+      "LIo4sT",
+      "w0j53G",
+      "tOfHAI",
+      "ZEQ1UP",
+      "HHKyUT",
+      "efaZQ4",
+      "QFG2BF",
+      "2tZ5ad",
+      "7ivvDu",
+      "5yIfET",
+      "iXUzTU",
+      "wNUpdW",
+      "2ki73C"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "3Hoz06",
+        "title": "El nuevo Gobierno de Israel aprueba la comisión de investigación sobre los ataques del 7-O, a la que se oponía Netanyahu",
+        "url": "https://www.20minutos.es/internacional/nuevo-gobierno-israel-aprueba-creacion-una-comision-investigacion-sobre-los-ataques-7_7073045_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:34.582Z"
+      },
+      {
+        "id": "LIo4sT",
+        "title": "El nuevo Gobierno de Eisenkot en Israel aprueba por unanimidad la creación de una comisión de investigación sobre el ataque del 7 de octubre",
+        "url": "https://www.abc.es/internacional/nuevo-gobierno-eisenkot-israel-aprueba-unanimidad-creacion-20261214110303-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T10:22:58.000Z"
+      },
+      {
+        "id": "w0j53G",
+        "title": "Eisenkot inicia su mandato aprobando la comisión de investigación del ataque del 7-O a la que Netanyahu se opuso",
+        "url": "https://www.elespanol.com/mundo/asia/20261214/eisenkot-inicia-legislatura-frente-israel-aprobando-comision-investigacion-hamas/1003744493393_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:31.112Z"
+      },
+      {
+        "id": "tOfHAI",
+        "title": "El nuevo Gobierno israelí aprueba investigar los fallos detrás del ataque del 7 de octubre tres años después",
+        "url": "https://www.eldiario.es/internacional/nuevo-gobierno-israeli-aprueba-investigar-fallos-detras-ataque-7-octubre-tres-anos-despues_1_13734168.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-14T10:53:47.654Z"
+      },
+      {
+        "id": "ZEQ1UP",
+        "title": "Eisenkot propondrá al Gobierno el lunes la creación de una comisión de investigación sobre los ataques de Hamás del 7-O",
+        "url": "https://www.larazon.es/internacional/eisenkot-trasladara-gobierno-lunes-creacion-comision-investigacion-ataques-hamas_202612136b1e7bf6a2718e0ca320e75a.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-13T23:00:47.235Z"
+      },
+      {
+        "id": "HHKyUT",
+        "title": "Israel anuncia que su embajadora volverá a España después de dos años de crisis por la guerra en Gaza",
+        "url": "https://www.elespanol.com/mundo/oriente-proximo/20261213/israel-anuncia-devolvera-embajadora-espana-recuperar-estatus-internacional/1003744492798_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-13T23:01:58.425Z"
+      },
+      {
+        "id": "efaZQ4",
+        "title": "Israel anuncia que devolverá a su embajadora a España: \"El país que recuerdan ha vuelto al poder\"",
+        "url": "https://www.20minutos.es/internacional/israel-anuncia-que-devolvera-su-embajadora-espana-pais-que-recuerdan-ha-vuelto-poder_7072789_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-13T23:04:28.627Z"
+      },
+      {
+        "id": "QFG2BF",
+        "title": "El nuevo Gobierno de Israel anuncia que devolverá a su embajadora a España y que reabrirá su delegación en Irlanda",
+        "url": "https://www.eldiario.es/internacional/nuevo-gobierno-israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda_1_13733019.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-13T22:58:18.689Z"
+      },
+      {
+        "id": "2tZ5ad",
+        "title": "España e Israel se preparan para un nuevo tiempo de relaciones diplomáticas",
+        "url": "https://www.abc.es/espana/espana-israel-preparan-nuevo-tiempo-relaciones-diplomaticas-20261213153531-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-13T16:08:49.000Z"
+      },
+      {
+        "id": "7ivvDu",
+        "title": "Israel normaliza la relación con España con el regreso de su embajador",
+        "url": "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-13T23:03:42.072Z"
+      },
+      {
+        "id": "5yIfET",
+        "title": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+        "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+        "newspaper": "El País",
+        "date": "2026-12-13T19:47:27.000Z"
+      },
+      {
+        "id": "iXUzTU",
+        "title": "Israel anuncia el regreso de su embajadora a España tras años de crisis diplomáticas",
+        "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-13T23:03:09.468Z"
+      },
+      {
+        "id": "wNUpdW",
+        "title": "Von der Leyen felicita a Eisenkot y asegura que la UE está dispuesta a \"resetear\" las relaciones con Israel",
+        "url": "https://www.elespanol.com/mundo/europa/20261213/von-der-leyen-felicita-eisenkot-asegura-ue-dispuesta-resetear-relaciones-israel/1003744492915_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-13T23:01:57.507Z"
+      },
+      {
+        "id": "2ki73C",
+        "title": "Von der Leyen expresa su disposición a \"resetear\" las relaciones de la UE con el nuevo Gobierno de Israel",
+        "url": "https://www.20minutos.es/internacional/von-der-leyen-expresa-su-disposicion-resetear-las-relaciones-ue-con-nuevo-gobierno-israel_7072856_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-13T23:04:25.717Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "internacional",
+      "news_id": "3Hoz06",
+      "news_title": "El nuevo Gobierno israelí aprueba investigar el 7-O y restablece su embajadora en España",
+      "news_url": "https://www.20minutos.es/internacional/nuevo-gobierno-israel-aprueba-creacion-una-comision-investigacion-sobre-los-ataques-7_7073045_0.html"
+    },
+    "id": "2020f2f2ba1aa6c98e80047c24d665b0"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [internacional] Un terremoto de magnitud 5,8 deja al menos 61 muertos en el noroeste de China (rwM4lm)",
+    "fecha_analisis": "2026-12-14T15:37:32.432040",
+    "secciones": {
+      "contexto": "El sismo de magnitud 5,8 se produjo en la madrugada del lunes en el noroeste de China, afectando principalmente la provincia de Gansu y la zona limítrofe de Ningxia. La región es montañosa, situada entre el Tíbet y Mongolia Interior, con una altitud media cercana a los 2 000 metros y una capa de nieve de varios centímetros. Las condiciones climáticas previstas incluyen temperaturas que pueden alcanzar los ‑20 °C, lo que agrava la necesidad de protección y refugio para la población afectada.",
+      "desarrollo": "A las 05:13 horas (hora local) del lunes, el Centro de Redes Sismológicas de China registró un temblor con epicentro en el condado de Huining, Gansu, a una profundidad de diez kilómetros. El movimiento telúrico provocó el derrumbe de miles de viviendas; según los informes, 6 380 casas sufrieron colapsos o daños estructurales significativos. Las imágenes oficiales mostraron extensas áreas de escombros y viviendas destruidas en una zona rural de difícil acceso. \n\nEl saldo inicial reportado por las autoridades locales ascendió a 61 fallecidos y más de un centenar de heridos, con una cifra provisional de 121 personas lesionadas. Además, 41 personas quedaron atrapadas bajo los escombros. Dos de los muertos se contabilizaron en la provincia vecina de Ningxia, en el condado de Xiji, a unos 40 kilómetros del epicentro. \n\nAnte la magnitud del desastre, se movilizó un amplio contingente de rescate: más de 900 especialistas, 202 ambulancias, 26 perros de rastreo y cientos de tiendas de campaña fueron enviados al área afectada. El presidente Xi Jinping ordenó intensificar la búsqueda de supervivientes y garantizar alojamiento y protección frente al frío para los damnificados. Las autoridades locales también desplegaron ayuda de emergencia para proteger a la población del clima severo, anticipando temperaturas de hasta 20 grados bajo cero.",
+      "cronologia": "- 05:13 h, lunes: sismo de magnitud 5,8 con epicentro en Huining, Gansu, profundidad 10 km.  \n- Inmediatamente después: colapso de viviendas y atrapamiento de personas; inicio de labores de rescate por equipos locales y nacionales.  \n- Primeras horas: reporte inicial de víctimas mortales y heridos; despliegue de más de 900 rescatistas, 202 ambulancias y 26 perros de rastreo.  \n- Horas posteriores: actualización de cifras a 61 muertos, 121 heridos y 41 atrapados; confirmación de dos fallecidos en Ningxia.  \n- Día siguiente: autoridades anuncian medidas de protección contra el frío y continúan la búsqueda de supervivientes.",
+      "situacion_actual": "Según el último balance gubernamental disponible, el número de fallecidos se mantiene en 61, con 121 personas heridas y 41 atrapadas bajo los escombros. El esfuerzo de rescate sigue en marcha, con la presencia de cientos de equipos de emergencia y la instalación de campamentos temporales para alojar a los desplazados. Las autoridades han puesto en marcha medidas para proporcionar refugio, alimentos y ropa de abrigo, anticipando la llegada de temperaturas extremadamente bajas. No se han reportado nuevos fallecimientos ni rescates exitosos adicionales en los últimos informes.",
+      "perspectivas_informativas": "Se espera que las operaciones de búsqueda y rescate continúen durante los próximos días, dadas las condiciones climáticas adversas y la complejidad del terreno. La exposición a temperaturas bajo cero podría ralentizar las labores y aumentar el riesgo para los heridos y atrapados. Las autoridades han indicado que se mantendrá la movilización de recursos de emergencia y que se reforzarán los esfuerzos de evacuación y asistencia médica. Asimismo, se prevé la necesidad de evaluar la magnitud total de los daños estructurales y planificar la reconstrucción de las viviendas colapsadas.",
+      "cuestiones_pendientes": "- Estado y ubicación exacta de las 41 personas aún atrapadas bajo los escombros.  \n- Evaluación completa del número de viviendas destruidas y de la población desplazada.  \n- Impacto de las bajas temperaturas en la salud de los heridos y en la efectividad de las operaciones de rescate.  \n- Necesidad de recursos adicionales para el albergue y la asistencia a largo plazo, incluyendo suministro de alimentos, agua y calefacción.  \n- Posibles réplicas sísmicas y su influencia en la seguridad de la zona afectada.  \n- Coordinación entre autoridades locales, provinciales y el gobierno central para la reconstrucción y la mitigación de futuros riesgos sísmicos."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/internacional/un-terremoto-magnitud-5-8-deja-menos-39-muertos-noroeste-china_7072928_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 1,
+        "urls": [
+          "https://www.abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/mundo/asia/20261214/muertos-terremoto-magnitud-registrado-noroeste-china-provincia-gansu/1003744493235_0.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261214/11707752/terremoto-noroeste-glacial-china-deja-61-muertos.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 4,
+      "total_medios": 4
+    },
+    "ids_noticias": [
+      "rwM4lm",
+      "KG5bAm",
+      "XeLbeZ",
+      "Sg95t2"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "rwM4lm",
+        "title": "Un terremoto de magnitud 5,8 deja al menos 61 muertos y más de un centenar de heridos en el noroeste de China",
+        "url": "https://www.20minutos.es/internacional/un-terremoto-magnitud-5-8-deja-menos-39-muertos-noroeste-china_7072928_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:37.550Z"
+      },
+      {
+        "id": "KG5bAm",
+        "title": "Al menos 61 muertos tras un terremoto de magnitud 5,8 registrado al noroeste de China, en la provincia de Gansu",
+        "url": "https://www.elespanol.com/mundo/asia/20261214/muertos-terremoto-magnitud-registrado-noroeste-china-provincia-gansu/1003744493235_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:32.102Z"
+      },
+      {
+        "id": "XeLbeZ",
+        "title": "Un terremoto en el noroeste glacial de China deja al menos 61 muertos",
+        "url": "https://www.lavanguardia.com/internacional/20261214/11707752/terremoto-noroeste-glacial-china-deja-61-muertos.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T10:59:48.568Z"
+      },
+      {
+        "id": "Sg95t2",
+        "title": "Un terremoto deja al menos 61 fallecidos y un centenar de heridos en China",
+        "url": "https://www.abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T10:58:24.813Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "internacional",
+      "news_id": "rwM4lm",
+      "news_title": "Un terremoto de magnitud 5,8 deja al menos 61 muertos en el noroeste de China",
+      "news_url": "https://www.20minutos.es/internacional/un-terremoto-magnitud-5-8-deja-menos-39-muertos-noroeste-china_7072928_0.html"
+    },
+    "id": "e3aae131038b413a10f9c1053db62de2"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [espana] La Audiencia Nacional frena cautelarmente la extinción de la Fundación Franco y Cultura recurrirá (dqy7MF)",
+    "fecha_analisis": "2026-12-14T15:36:29.266827",
+    "secciones": {
+      "contexto": "La controversia gira en torno a la Fundación Nacional Francisco Franco, entidad que, según el Ministerio de Cultura, realiza apología del franquismo y vulnera la Ley de Memoria Democrática. Dicha ley, impulsada por el gobierno y respaldada por partidos como el PP y Vox, prohíbe la difusión de contenidos que justifiquen la dictadura y exige la extinción de organizaciones que incurran en esa práctica. En abril de 2026 el Ministerio de Cultura presentó un expediente para solicitar la extinción judicial de la fundación, tras analizar más de 5 000 textos que, según la administración, demuestran el incumplimiento de la normativa.",
+      "desarrollo": "El procedimiento de extinción se inició con la presentación de la demanda ante el tribunal de instancia de Madrid. La Abogacía del Estado solicitó la inadmisión del recurso interpuesto por la fundación contra la resolución del Ministerio, argumentando que la Ley de Fundaciones permite la extinción cuando se vulnera la legislación vigente. Sin embargo, la Fundación Nacional Francisco Franco interpuso un recurso ante la Audiencia Nacional, alegando que la medida vulnera sus derechos. La Sala de lo Contencioso‑Administrativo de la Audiencia Nacional, en auto fechado el jueves 11 de diciembre de 2026, aceptó el recurso y suspendió cautelarmente la ejecución de la resolución del Ministerio, deteniendo así el proceso de extinción mientras se resuelve el recurso. El Ministerio de Cultura calificó la suspensión como “injustificable” y manifestó su plena convicción en la solidez jurídica del expediente, reiterando que la fundación “hace apología de la dictadura y desarrolla una actividad de humillación de sus víctimas”. El ministerio anunció que recurrirá el auto ante el mismo tribunal.",
+      "cronologia": "- Abril 2026: El Ministerio de Cultura, tras el análisis de más de 5 000 textos, presenta la demanda de extinción de la Fundación Franco ante el tribunal de instancia de Madrid.  \n- 11 de diciembre de 2026: La Audiencia Nacional, mediante auto, acepta el recurso de la fundación y suspende cautelarmente la ejecución de la resolución ministerial.  \n- 11 de diciembre de 2026 (horas posteriores): El Ministerio de Cultura comunica, a través de fuentes citadas por Europa Press, su intención de interponer recurso contra la suspensión.",
+      "situacion_actual": "A la fecha de la publicación, la ejecución de la resolución de extinción permanece paralizada por la medida cautelar de la Audiencia Nacional. El Ministerio de Cultura mantiene su posición de que la fundación incumple la Ley de Memoria Democrática y ha anunciado formalmente la interposición de un recurso para revocar la suspensión.",
+      "perspectivas_informativas": "El proceso judicial continuará con la resolución del recurso interpuesto por el Ministerio. La Audiencia Nacional deberá pronunciarse sobre la legalidad de la suspensión y, en su caso, reactivar el procedimiento de extinción. La evolución del caso dependerá de la interpretación que haga el tribunal de la normativa de fundaciones y de la Ley de Memoria Democrática, así como de la valoración de los documentos analizados por el Ministerio.",
+      "cuestiones_pendientes": "- Resultado del recurso del Ministerio de Cultura ante la Audiencia Nacional.  \n- Determinación definitiva sobre la legalidad de la fundación bajo la Ley de Memoria Democrática.  \n- Posibles recursos posteriores a instancias superiores, en caso de que la Audiencia Nacional confirme la suspensión.  \n- Impacto político y social de una eventual extinción o mantenimiento de la fundación, especialmente en el contexto de la agenda de partidos que apoyan la Ley de Memoria Democrática."
+    },
+    "medios": {
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/politica/cultura-ve-injustificable-auto-audiencia-nacional-suspende-resolucion-extinguir-fundacion-franco-recurrira.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 2,
+      "total_medios": 2
+    },
+    "ids_noticias": [
+      "dqy7MF",
+      "gHPiLb"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "dqy7MF",
+        "title": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
+        "url": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html",
+        "newspaper": "El País",
+        "date": "2026-12-13T23:00:11.446Z"
+      },
+      {
+        "id": "gHPiLb",
+        "title": "Cultura ve \"injustificable\" el auto de la Audiencia Nacional que suspende la resolución para extinguir la Fundación Franco y recurrirá",
+        "url": "https://www.publico.es/politica/cultura-ve-injustificable-auto-audiencia-nacional-suspende-resolucion-extinguir-fundacion-franco-recurrira.html",
+        "newspaper": "Público",
+        "date": "2026-12-13T23:01:16.756Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "espana",
+      "news_id": "dqy7MF",
+      "news_title": "La Audiencia Nacional frena cautelarmente la extinción de la Fundación Franco y Cultura recurrirá",
+      "news_url": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html"
+    },
+    "id": "907b1a448983789c26892dfd06a7143d"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [espana] La huelga educativa en Madrid cumple dos meses con una nueva marea verde (LsZmdC)",
+    "fecha_analisis": "2026-12-14T15:35:26.590826",
+    "secciones": {
+      "contexto": "En la Comunidad de Madrid se mantiene una huelga educativa indefinida iniciada hace aproximadamente dos meses, convocada por sindicatos y organizaciones del sector docente público. La medida responde a reivindicaciones relacionadas con la garantía de condiciones “dignas” para la enseñanza pública y la defensa de los servicios públicos. La consejera de Educación, Mercedes Zarzalejo, ha sido instada a cumplir con la obligación legal de iniciar negociaciones con el comité de huelga, sin que hasta la fecha se haya producido un acuerdo. La huelga ha generado una serie de manifestaciones sociales, entre las que destaca la “marea verde”, una movilización que reúne a activistas de numerosos movimientos y que se ha repetido en la capital en fechas cercanas al segundo aniversario del paro.",
+      "desarrollo": "Durante los últimos días, la protesta ha tomado la forma de una marcha que recorre la zona comprendida entre la estación de Atocha y la Plaza de España. Los participantes, identificados por la camiseta verde, han coreado consignas como “Defendemos la pública, defendemos el futuro” y “Ayuso escucha, la pública está en lucha”. Según los organizadores, la concentración alcanzó los 70 000 manifestantes; la Delegación del Gobierno, por su parte, informó de una asistencia de 30 000 personas, mientras que los propios convocantes estiman en 200 000 el número total de personas que se sumaron a la acción. La manifestación se enmarca dentro de una serie de acciones de presión que incluyen paros, concentraciones, despliegue de lonas gigantes y cortes de carretera, sin que la autoridad educativa haya accedido a sentarse a negociar.\n\nEl impacto de la huelga se refleja en la vida cotidiana de las familias. Según testimonios recogidos, la asistencia a los colegios públicos se ha vuelto incierta: algunos alumnos reciben clases, otros permanecen en los patios, y la realización de exámenes depende de la disponibilidad de personal docente. La situación varía entre centros, ya que no todos los profesores participan en la huelga y los colegios concertados y privados continúan su actividad normal. Esta disparidad ha generado una percepción diferenciada del problema entre la población.\n\nEn paralelo, la Comisión organizadora de la Prueba de Acceso a la Universidad (PAU) en la Comunidad de Madrid está evaluando la posibilidad de adaptar la prueba ante el impacto de la huelga en el alumnado de la enseñanza pública. Fuentes del organismo indican que la reflexión está en curso y que, de considerarse necesario, la decisión podría tomarse antes de febrero, fecha señalada como posible límite para cualquier ajuste. No se ha convocado aún una reunión formal para debatir la medida, y la incidencia percibida se describe como insuficiente para justificar una adaptación inmediata, aunque se reconoce el riesgo de una posible injusticia para los estudiantes afectados.",
+      "cronologia": "- Hace aproximadamente dos meses (alrededor de octubre 2026): inicio de la huelga educativa indefinida en los centros públicos de Madrid.  \n- 13 de diciembre de 2026: celebración de la segunda gran manifestación de la “marea verde”, coincidiendo con el cumplimiento de los dos meses de huelga. La marcha recorre Atocha‑Plaza de España y reúne entre 30 000 y 70 000 participantes, según distintas fuentes.  \n- Días posteriores a la manifestación: continúan las protestas y la presión social, sin que la consejera de Educación haya iniciado negociaciones formales.  \n- A finales de diciembre 2026: la Comisión de la PAU comienza a valorar la adaptación de la prueba, con una posible fecha límite en febrero 2027 para tomar una decisión.",
+      "situacion_actual": "La huelga educativa sigue en vigor y no se ha alcanzado un acuerdo entre la consejería de Educación y el comité de huelga. Las manifestaciones continúan, con la “marea verde” como principal expresión de apoyo social a los docentes. Las cifras de asistencia a la protesta varían entre 30 000 y 70 000 según la fuente consultada. Las familias siguen enfrentando incertidumbre respecto al calendario escolar y a la realización de exámenes. La Comisión de la PAU mantiene una evaluación preliminar sobre la necesidad de adaptar la prueba, sin haber definido aún una medida concreta.",
+      "perspectivas_informativas": "Los indicadores actuales sugieren que la presión social podría intensificarse si la autoridad educativa no inicia negociaciones. La posible adaptación de la PAU constituye un elemento que podría influir en la percepción de la huelga por parte del alumnado y sus familias, especialmente si se concreta antes de la fecha límite de febrero 2027. Asimismo, la continuidad de la “marea verde” y la participación de diversos movimientos sociales podrían mantener la visibilidad del conflicto en la agenda pública y mediática.",
+      "cuestiones_pendientes": "- La apertura de un proceso de negociación entre la consejería de Educación y el comité de huelga, conforme a la obligación legal citada.  \n- La decisión definitiva de la Comisión de la PAU sobre la adaptación de la prueba y los criterios que se aplicarán en caso de modificarla.  \n- La evaluación del impacto real de la huelga en el rendimiento académico y la equidad educativa, considerando la variabilidad de la participación docente entre centros.  \n- La determinación de medidas de apoyo a las familias que se encuentran en situación de “rehenes” de la huelga, especialmente en lo relativo a la continuidad de la enseñanza y la organización de exámenes.  \n- La posible intervención de la administración regional o nacional para mediar en el conflicto, en caso de que la presión social no logre un acuerdo."
+    },
+    "medios": {
+      "El Diario": {
+        "articulos": 2,
+        "urls": [
+          "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html",
+          "https://www.eldiario.es/sociedad/adaptar-pau-madrid-huelga-educativa-publica-hay-gente-clase-privada-tiro_1_13728155.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261213/11707385/marea-verde-vuelve-tomar-madrid-defensa-educacion-futuro-servicios.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/sociedad/marea-verde-vuelve-tomar-madrid-defensa-educacion-servicios-publicos.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 5,
+      "total_medios": 4
+    },
+    "ids_noticias": [
+      "LsZmdC",
+      "hrq4Ny",
+      "eFsZ83",
+      "8sJUpA",
+      "rZxnqA"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "LsZmdC",
+        "title": "Una marea verde llena Madrid en defensa de la educación pública tras dos meses de huelga indefinida",
+        "url": "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-13T22:57:32.069Z"
+      },
+      {
+        "id": "hrq4Ny",
+        "title": "La marea verde vuelve a tomar Madrid en defensa de la educación y los servicios públicos",
+        "url": "https://www.publico.es/sociedad/marea-verde-vuelve-tomar-madrid-defensa-educacion-servicios-publicos.html",
+        "newspaper": "Público",
+        "date": "2026-12-13T23:01:00.638Z"
+      },
+      {
+        "id": "eFsZ83",
+        "title": "Las familias, rehenes de una huelga educativa",
+        "url": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:59:17.576Z"
+      },
+      {
+        "id": "8sJUpA",
+        "title": "La marea verde vuelve a tomar Madrid en defensa de la educación y el futuro de los servicios",
+        "url": "https://www.lavanguardia.com/politica/20261213/11707385/marea-verde-vuelve-tomar-madrid-defensa-educacion-futuro-servicios.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-13T23:03:59.577Z"
+      },
+      {
+        "id": "rZxnqA",
+        "title": "¿Adaptar la PAU de Madrid por la huelga educativa? “En la pública hay gente sin clase y la privada va como un tiro”",
+        "url": "https://www.eldiario.es/sociedad/adaptar-pau-madrid-huelga-educativa-publica-hay-gente-clase-privada-tiro_1_13728155.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-14T10:53:12.620Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "espana",
+      "news_id": "LsZmdC",
+      "news_title": "La huelga educativa en Madrid cumple dos meses con una nueva marea verde",
+      "news_url": "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html"
+    },
+    "id": "1cd345a97f69f6c2a0614ada26a9c6f5"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [espana] Muere Pasqual Maragall, alcalde olímpico de Barcelona y expresidente de la Generalitat (IG0jxb)",
+    "fecha_analisis": "2026-12-14T15:34:22.898892",
+    "secciones": {
+      "contexto": "Pasqual Maragall i Mira, destacado dirigente del Partido de los Socialistas de Cataluña (PSC), fue alcalde de Barcelona entre 1982 y 1997, periodo en el que impulsó la transformación urbana que culminó con los Juegos Olímpicos de 1992. En 2003 asumió la presidencia de la Generalitat de Cataluña, convirtiéndose en el primer socialista en ocupar ese cargo tras 23 años de gobierno de Jordi Pujol. En 2007 anunció públicamente que padecía la enfermedad de Alzheimer, gesto que rompió el estigma asociado a la demencia y dio origen a la Fundación Pasqual Maragall, dedicada a la investigación de la enfermedad. El 13 de diciembre de 2026 falleció a los 85 años en su domicilio de Barcelona, tras varios años de deterioro de su salud.",
+      "desarrollo": "El fallecimiento de Maragall se confirmó mediante comunicados de la Fundación Pasqual Maragall y la Fundación Catalunya Europa, que indicaron que el expresidente había estado “en estado grave” en su casa y que su muerte se produjo el domingo 13 de diciembre. La noticia fue reiterada por el presidente de la Generalitat, Salvador Illa, quien expresó su pesar en redes sociales, describiendo a Maragall como un “Muy Honorable Presidente” y resaltando su capacidad para inspirar confianza en Cataluña. El presidente del Gobierno, Pedro Sánchez, también manifestó su condolencia, calificándolo de “referente imprescindible del socialismo y de la historia reciente de nuestro país”. Otros líderes, como el alcalde de Barcelona, Jaume Collboni, y el líder del Partido Popular, Alberto Núñez Feijóo, destacaron tanto su legado político como su dimensión humana.\n\nTras el anuncio, el Govern de la Generalitat decretó cuatro días de luto oficial en todo el territorio catalán, desde el lunes 14 hasta el jueves 17 de diciembre. Durante este periodo, las banderas oficiales ondearán a media asta y los edificios públicos exhibirán un crespón. Se organizó una capilla ardiente en el Palau de la Generalitat el miércoles 16 de diciembre, abierta al público de 9 a 21 horas, y el funeral institucional, denominado “Protocolo Canonges”, se celebrará el jueves 17 en el mismo recinto, sin ceremonias religiosas por deseo de la familia. El féretro será trasladado al Palau el martes 15 a las 18 horas, y el cuerpo será recibido por autoridades y representantes de la sociedad civil.\n\nMaragall dejó una huella profunda en la vida urbana de Barcelona y en la política catalana. Su gestión como alcalde se asoció a la modernización de la ciudad, la expansión del transporte público y la revitalización del litoral, mientras que su mandato como presidente de la Generalitat estuvo marcado por la aprobación del nuevo Estatuto de Autonomía y la promoción de una España federal, proyecto que no logró concretarse plenamente. Su lucha contra el Alzheimer, iniciada con la revelación pública de su diagnóstico en 2007, impulsó la creación de una fundación que hoy se posiciona como referente en investigación y sensibilización sobre la enfermedad.",
+      "cronologia": "- 20 octubre 2007: Maragall hace público su diagnóstico de Alzheimer durante una visita al Hospital de Sant Pau.  \n- 1982‑1997: Periodo como alcalde de Barcelona, con la preparación de los Juegos Olímpicos de 1992.  \n- 2003‑2006: Presidencia de la Generalitat de Cataluña.  \n- 13 diciembre 2026: Fallecimiento de Pasqual Maragall a los 85 años en su domicilio de Barcelona.  \n- 14 diciembre 2026: Decreto de cuatro días de luto oficial en Cataluña.  \n- 15 diciembre 2026, 18:00 h: Llegada del féretro al Palau de la Generalitat.  \n- 16 diciembre 2026, 09:00‑21:00 h: Capilla ardiente abierta al público en el Palau.  \n- 17 diciembre 2026, 10:00 h: Acto de despedida institucional “Protocolo Canonges”.",
+      "situacion_actual": "En los días posteriores al fallecimiento, la ciudadanía ha acudido en gran número al Palau de la Generalitat para rendir homenaje, mientras los medios cubren tanto los actos protocolarios como las reacciones de la clase política. La Fundación Pasqual Maragall ha reiterado su compromiso con la investigación del Alzheimer y ha anunciado la continuidad de sus programas de apoyo a pacientes y familiares. El Govern, a través del Departamento de Presidencia, ha coordinado los preparativos del funeral, garantizando la participación de representantes institucionales y la apertura del acto a la población, en cumplimiento del deseo familiar de evitar ceremonias religiosas.",
+      "perspectivas_informativas": "Los próximos informes se centrarán en la evaluación del legado urbano de Maragall, particularmente en la sostenibilidad de los proyectos iniciados para los Juegos Olímpicos y su influencia en la planificación de ciudades españolas. Asimismo, se espera un seguimiento de la labor de la Fundación Pasqual Maragall, que podría recibir mayor visibilidad y financiación tras la atención mediática generada por la muerte del fundador. En el plano político, los analistas podrían explorar cómo la figura de Maragall sigue siendo utilizada como referente en debates sobre el autogobierno catalán y la reforma del Estado español.",
+      "cuestiones_pendientes": "- Detalles finales del programa del funeral institucional, incluida la lista de asistentes y posibles discursos.  \n- Información sobre la gestión patrimonial y documental de la Fundación Pasqual Maragall tras el fallecimiento de su titular.  \n- Evaluación de la repercusión del luto oficial en la actividad institucional y en la vida cotidiana de los ciudadanos catalanes.  \n- Posibles iniciativas legislativas o institucionales que, en honor a Maragall, busquen reforzar la investigación del Alzheimer o la planificación urbana sostenible."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 2,
+        "urls": [
+          "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html",
+          "https://www.abc.es/espana/cataluna/ultimo-legado-maragall-fundacion-puntera-investigacion-alzheimer-20261214091239-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 2,
+        "urls": [
+          "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
+          "https://www.eldiario.es/catalunya/pasqual-maragall-gran-alcalde-president-politico_1_13733712.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 2,
+        "urls": [
+          "https://www.elespanol.com/espana/20261213/pasqual-maragall-expresidente-cataluna-muere-anos-barcelona-sufria-alzheimer/1003744492544_0.html",
+          "https://metropoliabierta.elespanol.com/quien-hace-barcelona/20261213/frases-pasqual-maragall-constataron-amor-barcelona/1003742820252_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/cataluna/2026/12/13/6b1f1998fc6c83f3458b4592.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/cataluna/muere-pasqual-maragall-expresidente-generalitat-cataluna_202612136b1f12b1ecb81f0eaeeab63a.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 6,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261213/11707529/capilla-ardiente-pasqual-maragall-sera-miercoles-palau-generalitat.html",
+          "https://www.lavanguardia.com/politica/20261214/11707925/asi-sera-protocolo-canonges-funeral-institucional-pasqual-maragall.html",
+          "https://www.lavanguardia.com/politica/20261214/11707772/pasqual-maragall-muere-luto-catalunya-generalitat-decreto.html",
+          "https://www.lavanguardia.com/politica/20261214/11707805/illa-enarbola-patriotismo-maragall-papel-transformacion-barcelona-catalunya.html",
+          "https://www.lavanguardia.com/politica/20261214/11707784/pasqual-maragall-collboni-alcalde-barcelona.html",
+          "https://www.lavanguardia.com/politica/20261214/11707852/sanchez-reivindica-legado-politico-maragall-feijoo-dimension-humana.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/politica/muere-pasqual-maragall-alcalde-barcelona-olimpica.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 16,
+      "total_medios": 8
+    },
+    "ids_noticias": [
+      "IG0jxb",
+      "9UtBOX",
+      "QqubUX",
+      "8IJwTL",
+      "3agoeQ",
+      "WIwAOa",
+      "FwJ7FQ",
+      "VXe3ID",
+      "MdzCka",
+      "2lGmoI",
+      "cjiSJ3",
+      "YrE9UD",
+      "qGDfpt",
+      "9Nx7Jt",
+      "S88Pkq",
+      "6WkxzM"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "IG0jxb",
+        "title": "Muere a los 85 años Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona",
+        "url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:18.574Z"
+      },
+      {
+        "id": "9UtBOX",
+        "title": "Muere Pasqual Maragall a los 85 años, el alcalde de Barcelona en los Juegos y primer socialista en presidir la Generalitat",
+        "url": "https://www.elespanol.com/espana/20261213/pasqual-maragall-expresidente-cataluna-muere-anos-barcelona-sufria-alzheimer/1003744492544_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-13T23:01:44.946Z"
+      },
+      {
+        "id": "QqubUX",
+        "title": "Muere Pasqual Maragall, ex presidente de la Generalitat de Cataluña, a los 85 años",
+        "url": "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-13T23:02:26.275Z"
+      },
+      {
+        "id": "8IJwTL",
+        "title": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona",
+        "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-13T22:57:28.072Z"
+      },
+      {
+        "id": "3agoeQ",
+        "title": "Muere Pasqual Maragall, expresidente de la Generalitat de Cataluña",
+        "url": "https://www.larazon.es/cataluna/muere-pasqual-maragall-expresidente-generalitat-cataluna_202612136b1f12b1ecb81f0eaeeab63a.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-13T23:00:16.055Z"
+      },
+      {
+        "id": "WIwAOa",
+        "title": "Pasqual Maragall, el gran alcalde y president que fue más que un político",
+        "url": "https://www.eldiario.es/catalunya/pasqual-maragall-gran-alcalde-president-politico_1_13733712.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-13T22:57:50.178Z"
+      },
+      {
+        "id": "FwJ7FQ",
+        "title": "Muere Pasqual Maragall, el alcalde de la Barcelona olímpica",
+        "url": "https://www.publico.es/politica/muere-pasqual-maragall-alcalde-barcelona-olimpica.html",
+        "newspaper": "Público",
+        "date": "2026-12-13T23:01:08.359Z"
+      },
+      {
+        "id": "VXe3ID",
+        "title": "La capilla ardiente de Pasqual Maragall será el miércoles en el Palau de la Generalitat",
+        "url": "https://www.lavanguardia.com/politica/20261213/11707529/capilla-ardiente-pasqual-maragall-sera-miercoles-palau-generalitat.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-13T23:03:55.555Z"
+      },
+      {
+        "id": "MdzCka",
+        "title": "Así será el Protocolo Canonges, el funeral institucional de Pasqual Maragall",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707925/asi-sera-protocolo-canonges-funeral-institucional-pasqual-maragall.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T11:00:07.588Z"
+      },
+      {
+        "id": "2lGmoI",
+        "title": "El último legado de Maragall, una fundación puntera en investigación contra el alzhéimer",
+        "url": "https://www.abc.es/espana/cataluna/ultimo-legado-maragall-fundacion-puntera-investigacion-alzheimer-20261214091239-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T10:58:14.382Z"
+      },
+      {
+        "id": "cjiSJ3",
+        "title": "Luto y consternación en la política por la muerte de Pasqual Maragall: \"Un referente político, moral y social\"",
+        "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1f1998fc6c83f3458b4592.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-13T23:02:56.458Z"
+      },
+      {
+        "id": "YrE9UD",
+        "title": "Catalunya decreta cuatro días de luto por la muerte de Pasqual Maragall",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707772/pasqual-maragall-muere-luto-catalunya-generalitat-decreto.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T11:00:12.466Z"
+      },
+      {
+        "id": "qGDfpt",
+        "title": "Illa enarbola el patriotismo de Maragall y su papel en la transformación de Barcelona y de Catalunya",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707805/illa-enarbola-patriotismo-maragall-papel-transformacion-barcelona-catalunya.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T11:00:11.652Z"
+      },
+      {
+        "id": "9Nx7Jt",
+        "title": "Collboni: “Maragall fue el mejor alcalde de la historia de nuestra ciudad”",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707784/pasqual-maragall-collboni-alcalde-barcelona.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T11:00:11.306Z"
+      },
+      {
+        "id": "S88Pkq",
+        "title": "Sánchez reivindica el legado político de Maragall y Feijóo destaca su dimensión humana",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707852/sanchez-reivindica-legado-politico-maragall-feijoo-dimension-humana.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T11:00:11.053Z"
+      },
+      {
+        "id": "6WkxzM",
+        "title": "Las frases de Pasqual Maragall que constataron su amor por Barcelona",
+        "url": "https://metropoliabierta.elespanol.com/quien-hace-barcelona/20261213/frases-pasqual-maragall-constataron-amor-barcelona/1003742820252_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:01.658Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "espana",
+      "news_id": "IG0jxb",
+      "news_title": "Muere Pasqual Maragall, alcalde olímpico de Barcelona y expresidente de la Generalitat",
+      "news_url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html"
+    },
+    "id": "dfe36af70a762a939043b71340605620"
+  },
+  {
+    "tema": "Newsletter 2026-12-14-15-17 - Noticias Diarias [destacada] Sánchez y Feijóo abren en Moncloa el traspaso de poderes bajo desconfianza mutua (ngcbJJ)",
+    "fecha_analisis": "2026-12-14T15:33:19.097857",
+    "secciones": {
+      "contexto": "El presidente del Gobierno en funciones, Pedro Sánchez (PSOE), y el líder del Partido Popular, Alberto Núñez Feijóo, se reúnen en la Moncloa para iniciar el traspaso de poderes tras las elecciones generales del 29‑N. La cita se produce después de casi dos años sin un encuentro cara a cara y en un contexto de creciente desconfianza institucional entre ambos partidos, acentuada por la campaña electoral y por críticas del PP a la gestión del Ejecutivo saliente. El objetivo declarado es fijar reuniones técnicas que permitan un intercambio de documentación y la designación de un equipo negociador que agilice la puesta en funcionamiento del nuevo Gobierno.",
+      "desarrollo": "Durante la reunión, Feijóo plantea la necesidad de que Sánchez designe formalmente un equipo negociador encargado de coordinar el intercambio de información sobre la situación económica, financiera, los proyectos en marcha y la gestión de empresas públicas. Sánchez indica que ya ha propuesto la composición del equipo, señalando al ministro Félix Bolaños y al jefe de gabinete Diego Rubio como sus representantes. Ambas partes reconocen la existencia de “diferencias muy acentuadas” y “enormes discrepancias” acumuladas a lo largo de los últimos años, pero coinciden en la necesidad de establecer un canal de trabajo leal que evite la crispación y garantice la continuidad institucional.\n\nEl PP solicita, además, que se acelere el traspaso de documentación y que se programen reuniones técnicas entre los equipos técnicos de ambos gobiernos. Sánchez, por su parte, ha aplazado decisiones europeas de largo plazo para que el nuevo Ejecutivo las asuma, y ha manifestado la intención de que el proceso se desarrolle “sin crispación”. En el marco de la reunión, se menciona la posible discusión de temas pendientes como el indulto a García Ortiz y el levantamiento de sanciones a Delcy Rodríguez, aunque no se confirman decisiones al respecto.",
+      "cronologia": "- 13 marzo 2025: último encuentro entre Sánchez y Feijóo en la Moncloa.  \n- 29 noviembre 2026: elecciones generales, victoria del PP.  \n- 1 diciembre 2026: Sánchez y Feijóo intercambian breves palabras en el Congreso durante la celebración del Día de la Constitución.  \n- 12 diciembre 2026 (lunes): reunión presencial en la Moncloa a las 10:00 h, primera desde marzo 2025, para iniciar el traspaso de poderes.  \n- 13 diciembre 2026: Feijóo planea solicitar formalmente la designación del equipo negociador; Sánchez confirma la composición propuesta por su gobierno.",
+      "situacion_actual": "La reunión se ha llevado a cabo en un clima de tensión, con reproches mutuos sobre la gestión del Gobierno en funciones y la forma de proceder en la transición. El PP ha presentado un documento con 93 peticiones y diez páginas de requerimientos, mientras que el Ejecutivo en funciones ha reiterado su disposición a colaborar, aunque mantiene la postura de no atender peticiones que considere ilegales. Se ha acordado iniciar el intercambio de documentación y la designación de los interlocutores técnicos, aunque persisten diferencias sobre la velocidad y el alcance del proceso.",
+      "perspectivas_informativas": "Los analistas señalan que la designación de un equipo negociador formal podría facilitar la coordinación entre los dos gobiernos y reducir la incertidumbre institucional, especialmente en áreas críticas como la política europea y la gestión de la deuda pública. Sin embargo, la “desconfianza mutua” y las “enormes diferencias” ideológicas podrían retrasar la puesta en marcha de medidas concretas. La evolución de las negociaciones entre el PP y Vox, que también influyen en la configuración del nuevo Ejecutivo, será un factor determinante para la rapidez del traspaso.",
+      "cuestiones_pendientes": "- Confirmación de la agenda y calendario de las reuniones técnicas entre los equipos negociadores.  \n- Definición concreta de los documentos y datos que se intercambiarán, incluyendo la situación de las cuentas del Estado y los proyectos en curso.  \n- Resolución de los puntos críticos señalados por el PP, como el indulto a García Ortiz y el levantamiento de sanciones a Delcy Rodríguez.  \n- Impacto de las negociaciones con Vox sobre la composición final del Gobierno y sobre el alcance del traspaso de poderes.  \n- Seguimiento de las decisiones europeas aplazadas por el Gobierno en funciones y su transferencia al nuevo Ejecutivo."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 4,
+        "urls": [
+          "https://www.20minutos.es/nacional/sanchez-feijoo-se-reunen-moncloa-con-transicion-ya-marcada-por-tension-desconfianza_7072364_0.html",
+          "https://www.20minutos.es/nacional/reunion-feijoo-sanchez-directo-moncloa-ultimas-noticias-gobierno-pp-vox_7072976_6.html",
+          "https://www.20minutos.es/nacional/pp-reconoce-mucha-distancia-con-psoe-traspaso-poderes-diferencias-enormes-no-ocultar_7072811_0.html",
+          "https://www.20minutos.es/nacional/los-precedentes-reunion-sanchez-feijoo-calvo-sotelo-atipico-traspaso-2018_7072848_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 2,
+        "urls": [
+          "https://www.abc.es/espana/reunion-pedro-sanchez-feijoo-moncloa-directo-ultima-20261214084229-di.html",
+          "https://www.abc.es/espana/feijoo-pedira-sanchez-equipo-negociador-organizar-traspaso-20261213121655-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 2,
+        "urls": [
+          "https://www.eldiario.es/politica/feijoo-pide-sanchez-designe-equipo-negociador-traspaso-poderes_1_13732984.html",
+          "https://www.eldiario.es/politica/sanchez-feijoo-citan-moncloa-traspaso-poderes-marcado-ataques-pp_1_13730042.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 3,
+        "urls": [
+          "https://www.elespanol.com/espana/politica/20261214/ultima-hora-politica-directo-sanchez-feijoo-reunen-moncloa-traspaso-poderes-reproches-desconfianza/1003744493238_10.html",
+          "https://www.elespanol.com/espana/politica/20261214/moncloa-espera-sanchez-feijoo-fijen-reuniones-tecnicas-ejecutar-traspaso-poderes-sin-crispacion/1003744492950_0.html",
+          "https://www.elespanol.com/espana/politica/20261213/feijoo-pide-sanchez-formar-equipo-negociador-traspaso-debe-empezar-intercambio-documentos/1003744492790_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 2,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html",
+          "https://www.elmundo.es/espana/2026/12/14/6b1ecdf8e9cf4a49348b457a.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 3,
+        "urls": [
+          "https://www.larazon.es/espana/sanchez-largas-feijoo-complica-traspaso-poderes-estan-demostrando-poca-elegancia-que-tienen_202612096b19363f3ff32874f90f9869.html",
+          "https://www.larazon.es/espana/gobierno-confirma-que-sanchez-feijoo-reuniran-antes-dia-17-precisar-fecha-concreta_202612096b194599d5ef9f61f4bd2934.html",
+          "https://www.larazon.es/politica/feijoo-pedira-sanchez-que-designe-equipo-negociador-traspaso-poderes-desencuentros-bruselas_202612136b1e7a0fa2718e0ca320e622.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 2,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
+          "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html"
+        ]
+      },
+      "La Voz De Galicia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavozdegalicia.es/noticia/espana/2026/12/13/feijoo-reclama-equipo-negociador-coordinar-traspaso-poderes/00031797177212627151358.htm"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 19,
+      "total_medios": 8
+    },
+    "ids_noticias": [
+      "ngcbJJ",
+      "tX1eOS",
+      "W10fBH",
+      "CTpbRQ",
+      "K7JMnq",
+      "7TA403",
+      "rrMMIl",
+      "NJCwim",
+      "p4Yw08",
+      "AkZNF5",
+      "ueY1lj",
+      "pqTDqu",
+      "NNdGoc",
+      "uk1siP",
+      "FKUIkY",
+      "0rUFIK",
+      "wFTpM8",
+      "6dW0L0",
+      "qvJOx0"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "ngcbJJ",
+        "title": "Sánchez y Feijóo se reúnen en Moncloa con la transición ya marcada por la tensión y la desconfianza",
+        "url": "https://www.20minutos.es/nacional/sanchez-feijoo-se-reunen-moncloa-con-transicion-ya-marcada-por-tension-desconfianza_7072364_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:26.760Z"
+      },
+      {
+        "id": "tX1eOS",
+        "title": "Reunión de Feijóo y Pedro Sánchez, en directo | Arranca la reunión entre Sánchez y Feijóo en la Moncloa marcada por un clima de desconfianza mutua",
+        "url": "https://www.20minutos.es/nacional/reunion-feijoo-sanchez-directo-moncloa-ultimas-noticias-gobierno-pp-vox_7072976_6.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:22.128Z"
+      },
+      {
+        "id": "W10fBH",
+        "title": "Última hora política, en directo | Sánchez y Feijóo ya están reunidos en Moncloa para abordar el traspaso de poderes",
+        "url": "https://www.elespanol.com/espana/politica/20261214/ultima-hora-politica-directo-sanchez-feijoo-reunen-moncloa-traspaso-poderes-reproches-desconfianza/1003744493238_10.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:16.275Z"
+      },
+      {
+        "id": "CTpbRQ",
+        "title": "Moncloa espera que Sánchez y Feijóo fijen reuniones técnicas para ejecutar el traspaso de poderes \"sin crispación\"",
+        "url": "https://www.elespanol.com/espana/politica/20261214/moncloa-espera-sanchez-feijoo-fijen-reuniones-tecnicas-ejecutar-traspaso-poderes-sin-crispacion/1003744492950_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:16.822Z"
+      },
+      {
+        "id": "K7JMnq",
+        "title": "Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes \"y el intercambio de documentación\"",
+        "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-13T23:03:23.449Z"
+      },
+      {
+        "id": "7TA403",
+        "title": "Feijóo pide a Sánchez formar un equipo negociador para el traspaso: \"Debe empezar ya el intercambio de documentos\"",
+        "url": "https://www.elespanol.com/espana/politica/20261213/feijoo-pide-sanchez-formar-equipo-negociador-traspaso-debe-empezar-intercambio-documentos/1003744492790_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-13T23:01:47.162Z"
+      },
+      {
+        "id": "rrMMIl",
+        "title": "Feijóo pide a Sánchez que designe un “equipo negociador” para el traspaso de poderes",
+        "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-designe-equipo-negociador-traspaso-poderes_1_13732984.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-13T22:57:53.302Z"
+      },
+      {
+        "id": "NJCwim",
+        "title": "Sánchez y Feijóo se citan en Moncloa para un traspaso de poderes marcado por los ataques del PP",
+        "url": "https://www.eldiario.es/politica/sanchez-feijoo-citan-moncloa-traspaso-poderes-marcado-ataques-pp_1_13730042.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-13T22:57:52.285Z"
+      },
+      {
+        "id": "p4Yw08",
+        "title": "La \"herencia del sanchismo\" complica el traspaso de poder y la relación entre PP y PSOE hasta después de las autonómicas",
+        "url": "https://www.elmundo.es/espana/2026/12/14/6b1ecdf8e9cf4a49348b457a.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:59:17.574Z"
+      },
+      {
+        "id": "AkZNF5",
+        "title": "Feijóo y Sánchez se citan hoy en la Moncloa tras un doble choque en Europa",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T11:00:13.444Z"
+      },
+      {
+        "id": "ueY1lj",
+        "title": "Reunión entre Pedro Sánchez y Feijóo en Moncloa, en directo: última hora del traspaso de poderes hoy",
+        "url": "https://www.abc.es/espana/reunion-pedro-sanchez-feijoo-moncloa-directo-ultima-20261214084229-di.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T10:58:38.635Z"
+      },
+      {
+        "id": "pqTDqu",
+        "title": "Sánchez da largas a Feijóo y complica el traspaso de poderes: \"Están demostrando la poca elegancia que tienen\"",
+        "url": "https://www.larazon.es/espana/sanchez-largas-feijoo-complica-traspaso-poderes-estan-demostrando-poca-elegancia-que-tienen_202612096b19363f3ff32874f90f9869.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-14T10:55:35.822Z"
+      },
+      {
+        "id": "NNdGoc",
+        "title": "Sánchez y Feijóo se reunirán en la Moncloa quince días después de las elecciones para \"empezar a trabajar\" en el traspaso de poderes",
+        "url": "https://www.larazon.es/espana/gobierno-confirma-que-sanchez-feijoo-reuniran-antes-dia-17-precisar-fecha-concreta_202612096b194599d5ef9f61f4bd2934.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-14T10:55:35.123Z"
+      },
+      {
+        "id": "uk1siP",
+        "title": "Feijóo pedirá a Sánchez que designe un equipo negociador para el traspaso de poderes",
+        "url": "https://www.larazon.es/politica/feijoo-pedira-sanchez-que-designe-equipo-negociador-traspaso-poderes-desencuentros-bruselas_202612136b1e7a0fa2718e0ca320e622.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-13T23:00:26.926Z"
+      },
+      {
+        "id": "FKUIkY",
+        "title": "Feijóo pedirá a Sánchez un equipo negociador para organizar el traspaso de poderes",
+        "url": "https://www.abc.es/espana/feijoo-pedira-sanchez-equipo-negociador-organizar-traspaso-20261213121655-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-13T13:26:44.000Z"
+      },
+      {
+        "id": "0rUFIK",
+        "title": "Feijoo reclama un equipo negociador para coordinar el traspaso de poderes",
+        "url": "https://www.lavozdegalicia.es/noticia/espana/2026/12/13/feijoo-reclama-equipo-negociador-coordinar-traspaso-poderes/00031797177212627151358.htm",
+        "newspaper": "La Voz De Galicia",
+        "date": "2026-12-13T23:02:10.310Z"
+      },
+      {
+        "id": "wFTpM8",
+        "title": "Feijóo pedirá a Sánchez que designe un equipo negociador para el traspaso de poderes",
+        "url": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-13T23:03:59.761Z"
+      },
+      {
+        "id": "6dW0L0",
+        "title": "El PP reconoce mucha distancia con el PSOE en el traspaso de poderes: \"Las diferencias han sido enormes, no lo vamos a ocultar\"",
+        "url": "https://www.20minutos.es/nacional/pp-reconoce-mucha-distancia-con-psoe-traspaso-poderes-diferencias-enormes-no-ocultar_7072811_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-13T23:04:16.321Z"
+      },
+      {
+        "id": "qvJOx0",
+        "title": "Los precedentes de la reunión Sánchez-Feijóo: de Calvo Sotelo al atípico traspaso en 2018",
+        "url": "https://www.20minutos.es/nacional/los-precedentes-reunion-sanchez-feijoo-calvo-sotelo-atipico-traspaso-2018_7072848_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-13T23:04:14.849Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-14-15-17.html",
+      "fecha_newsletter": "2026-12-14-15-17",
+      "titulo_newsletter": "Noticias Diarias",
+      "section": "destacada",
+      "news_id": "ngcbJJ",
+      "news_title": "Sánchez y Feijóo abren en Moncloa el traspaso de poderes bajo desconfianza mutua",
+      "news_url": "https://www.20minutos.es/nacional/sanchez-feijoo-se-reunen-moncloa-con-transicion-ya-marcada-por-tension-desconfianza_7072364_0.html"
+    },
+    "id": "1335a2bd25989ee923855de230f81bd2"
+  },
+  {
+    "tema": "Daily News Intelligence — 2026-12-14 13:58 CET - España 2026-12-14 13:58",
+    "fecha_analisis": "2026-12-14T14:07:59.732558",
+    "secciones": {
+      "contexto": "El panorama sociopolítico español refleja las consecuencias derivadas de las elecciones generales del 29 de noviembre, que dieron paso a un proceso de negociación para un cambio de Gobierno nacional. Este escenario convive con frentes judiciales vinculados a la etapa gubernamental previa, tensiones laborales en el sector educativo madrileño, reclamaciones en el ámbito de la seguridad del Estado y dificultades socioeconómicas estructurales en el acceso a la vivienda.",
+      "desarrollo": "En el terreno político, el Partido Popular y Vox negocian un programa de gobierno orientado a dar estabilidad durante los próximos cuatro años. Las conversaciones contemplan un paquete de reformas legislativas, derogaciones normativas y una reducción de ministerios mediante medidas sujetas a calendario y dotación presupuestaria. El diálogo se desarrolla bajo un hermetismo estricto, sin trascendencia sobre las identidades de los negociadores ni las ubicaciones de los encuentros. Alberto Núñez Feijóo ha trasladado a su entorno el objetivo de tener el Ejecutivo en marcha el 15 de enero, con la intención de cerrar acuerdos antes de la constitución de las Cortes Generales, si bien no se descarta agotar plazos.\n\nEn el ámbito judicial e institucional, el Tribunal de Cuentas ha remitido a la Unidad Central Operativa (UCO) de la Guardia Civil un informe ampliatorio relativo a presuntas donaciones injustificadas en la financiación del PSOE, detallando sus mecanismos de fiscalización. Paralelamente, se señala que el cambio de Gobierno frustró un plan del Ejecutivo anterior para situar a mandos afines en las jefaturas de Policía Judicial e Información de la Guardia Civil con el fin de controlar la UCO, contexto en el cual el juez Pedraz mantiene imputados a la directora del cuerpo y al director adjunto operativo por expedientes a agentes. Por su parte, el Juzgado de Instrucción número 1 de Badajoz ha abierto diligencias contra el expresidente de la Diputación de Badajoz, Miguel Ángel Gallardo, por la contratación de Luis Carrero, exempleado de Moncloa y allegado de David Sánchez, hecho que no se dirimió en el juicio previo de la Audiencia Provincial.\n\nEn el ámbito educativo, la Comunidad de Madrid cumple dos meses de huelga indefinida de profesores en la escuela pública. El paro genera disparidad en el desarrollo de las clases y los exámenes, sin afectar a los centros concertados ni privados. Ante esta situación, la comisión organizadora de la Prueba de Acceso a la Universidad (PAU) valora peticiones de directores de institutos públicos para adaptar el examen con el fin de evitar desigualdades formativas respecto al alumnado de la enseñanza privada, aunque señalan la complejidad de la medida.\n\nEn materia sociolaboral y económica, el sindicato policial Jupol ha denunciado la falta de dotación de ropa térmica y de abrigo por parte del Ministerio del Interior ante la bajada de temperaturas. Finalmente, datos vinculados al Instituto Nacional de Estadística constatan que los jóvenes de entre 25 y 34 años requieren al menos tres años de sueldo íntegro para afrontar la entrada del 58% de las viviendas en venta, dado que el precio de los inmuebles subió un 27% frente a un incremento salarial del 18,2% en un periodo de tres años.",
+      "cronologia": "12 de noviembre: La UCO practica un requerimiento de información en la sede del Tribunal de Cuentas sobre la contabilidad del PSOE.\n\n29 de noviembre: Celebración de las elecciones generales.\n\nDiciembre: Inicio de contactos discretos entre Alberto Núñez Feijóo y Santiago Abascal en Madrid.\n\n23 de diciembre: Fecha fijada para la constitución de las Cortes Generales y plazo prioritario marcado por el Partido Popular para cerrar el pacto programático.\n\n15 de enero: Horizonte previsto por Feijóo para tener operativo el nuevo Gobierno.\n\nFebrero: Mes considerado como fecha límite para que la comisión organizadora decida si adapta la PAU en Madrid por los efectos de la huelga.",
+      "situacion_actual": "Las negociaciones entre el PP y Vox prosiguen bajo estricta reserva para concretar compromisos iniciales. En los tribunales, avanzan las diligencias de investigación sobre contrataciones en Badajoz y la recepción de pruebas periciales sobre las cuentas de Ferraz. En la Comunidad de Madrid, la huelga docente continúa activa tras dos meses, mientras las fuerzas sindicales policiales reiteran sus demandas de equipamiento ante las condiciones meteorológicas invernales.",
+      "perspectivas_informativas": "El foco de la cobertura se centra en la posibilidad de que trasciendan acuerdos de gobierno previos a la apertura de las Cortes. En el plano educativo, la atención mediática se dirige a la decisión sobre la modificación de las pruebas de acceso universitario. A nivel judicial, el interés radica en el curso de los expedientes que afectan a la cúpula de la Guardia Civil y la instrucción de la causa en los juzgados de Badajoz.",
+      "cuestiones_pendientes": "Resta determinar si el pacto programático entre el PP y Vox se cerrará en los plazos fijados o requerirá mayor margen de negociación. Queda por resolver si la comisión técnica educativa convocará reuniones para formalizar cambios en la PAU antes de febrero, así como las eventuales resoluciones de los juzgados sobre las responsabilidades penales de Gallardo y los mandos imputados del Instituto Armado."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 2,
+        "urls": [
+          "https://www.20minutos.es/nacional/pp-vox-intensifican-las-negociaciones-para-cerrar-los-primeros-acuerdos-gobierno-esta-semana_7072791_0.html",
+          "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 2,
+        "urls": [
+          "https://www.abc.es/espana/pp-vox-negocian-acuerdo-cuatro-anos-reduccion-20261214021246-nt.html",
+          "https://www.abc.es/espana/marlaska-policias-nacionales-vestuario-frio-lluvia-20261214015817-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/sociedad/adaptar-pau-madrid-huelga-educativa-publica-hay-gente-clase-privada-tiro_1_13728155.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/espana/20261214/cambio-gobierno-frustra-plan-sanchez-controlar-policia-judicial-mandos-afines-guardia-civil/1003744491335_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 3,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
+          "https://www.elmundo.es/espana/2026/12/14/6b1ea093e9cf4a00698b457a.html",
+          "https://www.elmundo.es/espana/extremadura/2026/12/14/6b1fbb31fc6c838a348b45a0.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/espana/feijoo-nucleo-duro-quiero-tener-gobierno-marcha-15-enero_202612126b1cb02e9b69b52b4e3e9b07.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 10,
+      "total_medios": 6
+    },
+    "ids_noticias": [
+      "eFsZ83",
+      "rZxnqA",
+      "kxqXZR",
+      "AcTG3B",
+      "NR1Iz4",
+      "brA7wD",
+      "Qeymjg",
+      "am3nZT",
+      "HmKfbZ",
+      "A0VkaG"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "eFsZ83",
+        "title": "Las familias, rehenes de una huelga educativa",
+        "url": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:59:17.576Z"
+      },
+      {
+        "id": "rZxnqA",
+        "title": "¿Adaptar la PAU de Madrid por la huelga educativa? “En la pública hay gente sin clase y la privada va como un tiro”",
+        "url": "https://www.eldiario.es/sociedad/adaptar-pau-madrid-huelga-educativa-publica-hay-gente-clase-privada-tiro_1_13728155.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-14T10:53:12.620Z"
+      },
+      {
+        "id": "kxqXZR",
+        "title": "Financiación irregular del PSOE: el Tribunal de Cuentas entrega a la UCO el informe sobre las donaciones injustificadas de Ferraz",
+        "url": "https://www.elmundo.es/espana/2026/12/14/6b1ea093e9cf4a00698b457a.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:59:17.576Z"
+      },
+      {
+        "id": "AcTG3B",
+        "title": "Un juzgado abre nuevas diligencias contra Gallardo por el enchufe del amigo de David Sánchez en la Diputación de Badajoz",
+        "url": "https://www.elmundo.es/espana/extremadura/2026/12/14/6b1fbb31fc6c838a348b45a0.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:59:17.575Z"
+      },
+      {
+        "id": "NR1Iz4",
+        "title": "El cambio de Gobierno frustra un plan de Sánchez para controlar la Policía Judicial con mandos afines de Guardia Civil",
+        "url": "https://www.elespanol.com/espana/20261214/cambio-gobierno-frustra-plan-sanchez-controlar-policia-judicial-mandos-afines-guardia-civil/1003744491335_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:18.508Z"
+      },
+      {
+        "id": "brA7wD",
+        "title": "PP y Vox negocian un acuerdo de cuatro años y una reducción drástica de ministerios",
+        "url": "https://www.abc.es/espana/pp-vox-negocian-acuerdo-cuatro-anos-reduccion-20261214021246-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T01:13:44.000Z"
+      },
+      {
+        "id": "Qeymjg",
+        "title": "Feijóo a su núcleo duro: «Quiero tener el Gobierno en marcha el 15 de enero»",
+        "url": "https://www.larazon.es/espana/feijoo-nucleo-duro-quiero-tener-gobierno-marcha-15-enero_202612126b1cb02e9b69b52b4e3e9b07.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-14T10:55:31.603Z"
+      },
+      {
+        "id": "am3nZT",
+        "title": "PP y Vox intensifican las negociaciones para cerrar los primeros acuerdos de Gobierno esta semana",
+        "url": "https://www.20minutos.es/nacional/pp-vox-intensifican-las-negociaciones-para-cerrar-los-primeros-acuerdos-gobierno-esta-semana_7072791_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-13T23:04:19.053Z"
+      },
+      {
+        "id": "HmKfbZ",
+        "title": "Marlaska deja a los policías nacionales sin vestuario para el frío y la lluvia",
+        "url": "https://www.abc.es/espana/marlaska-policias-nacionales-vestuario-frio-lluvia-20261214015817-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T00:59:56.000Z"
+      },
+      {
+        "id": "A0VkaG",
+        "title": "Los jóvenes necesitan al menos tres años de sueldo íntegro para pagar la entrada del 60% de las viviendas a la venta",
+        "url": "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:27.124Z"
+      }
+    ],
+    "id": "ed33da88139b9fc602cacdecfd195a81"
+  },
+  {
+    "tema": "Daily News Intelligence — 2026-12-14 13:58 CET - Importantes 2026-12-14 14:02",
+    "fecha_analisis": "2026-12-14T14:03:39.566759",
+    "secciones": {
+      "contexto": "El escenario político español e institucional registra dos focos principales de atención: por un lado, el fallecimiento del expresidente de la Generalitat de Cataluña y exalcalde de Barcelona, Pasqual Maragall, a los 85 años; por otro, el inicio formal de las conversaciones para el traspaso de poderes en el Gobierno de España tras las elecciones, en un marco de tensión política y con impacto directo en decisiones de política exterior en la Unión Europea.",
+      "desarrollo": "Pasqual Maragall falleció este domingo a los 85 años de edad, circunstancia confirmada por la Fundación Pasqual Maragall, la Fundación Catalunya Europa y el actual presidente catalán, Salvador Illa. Maragall, diagnosticado de alzhéimer en 2007, encabezó el Ayuntamiento de Barcelona durante quince años, periodo que incluyó la celebración de los Juegos Olímpicos de 1992, y posteriormente fue el primer presidente socialista de la Generalitat catalana tras más de dos décadas de mandatos de Jordi Pujol. Ante su deceso, el Govern de la Generalitat ha decretado cuatro días de luto oficial en Cataluña, ordenando que las banderas ondeen a media asta en los edificios públicos e instituciones de la comunidad. Asimismo, se ha dispuesto la apertura de un velatorio a la ciudadanía en el Palau de la Generalitat. Diversos dirigentes políticos, entre ellos Pedro Sánchez y Salvador Illa, han emitido mensajes reconociendo su trayectoria pública y su papel en el autogobierno catalán.\n\nDe forma simultánea, el presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular y ganador de los comicios, Alberto Núñez Feijóo, se han reunido en el Palacio de la Moncloa para abordar el proceso de traspaso de poderes. El encuentro, el primero entre ambos tras un periodo de un año y nueve meses sin reuniones directas, se desarrolla en un contexto de desconfianza mutua y discrepancias sobre el papel y las atribuciones de un Ejecutivo en funciones. Entre los asuntos planteados en torno a la transición figuran la designación de equipos técnicos para el intercambio de documentación, la controversia sobre un eventual indulto a García Ortiz y la postura ante las sanciones internacionales.\n\nEsta dinámica de transición nacional ha influido en la agenda comunitaria en Bruselas. La alta representante de la Unión Europea para Asuntos Exteriores, Kaja Kallas, anunció el aplazamiento de la votación prevista en el Consejo de ministros de Exteriores respecto al levantamiento de las sanciones a Delcy Rodríguez. La decisión de retirar el punto del orden del día se adoptó a solicitud del Gobierno español en funciones, tras los reclamos expresados por Núñez Feijóo para paralizar la medida durante la fase de relevo de poder. Kallas declaró que la Unión respetará la petición de España al requerirse el consenso de los socios, si bien manifestó su posición favorable a suspender dichas medidas al señalar que habitualmente no se sanciona a jefes de Estado.",
+      "cronologia": "2007: Pasqual Maragall hace público su diagnóstico de alzhéimer.\n13 de marzo de 2025: Última reunión registrada entre Pedro Sánchez y Alberto Núñez Feijóo previa al periodo de transición.\nDomingo: Fallece Pasqual Maragall a los 85 años. El punto sobre las sanciones a Delcy Rodríguez permanece en la agenda de la Unión Europea hasta la medianoche.\nLunes: El Govern de Cataluña decreta cuatro días de luto oficial. Kaja Kallas confirma la suspensión de la votación sobre las sanciones europeas a petición de España. Pedro Sánchez y Alberto Núñez Feijóo se reúnen en el Palacio de la Moncloa.\nMiércoles: Apertura prevista del velatorio público de Pasqual Maragall en el Palau de la Generalitat.\nJueves: Finalización del periodo de luto oficial en Cataluña.\n10 de enero: Fecha en la que decae la vigencia del marco de sanciones de la Unión Europea contra dirigentes venezolanos si no se aprueba su renovación formal.",
+      "situacion_actual": "En Cataluña se mantienen activas las medidas institucionales de luto oficial hasta el jueves. En Madrid, la reunión entre el Ejecutivo saliente y el equipo entrante se centra en dirimir los mecanismos técnicos del traspaso institucional y delimitar los márgenes de actuación administrativa en funciones. En el plano comunitario, el debate sobre el régimen de sanciones a mandatarios de Venezuela permanece congelado tras la exclusión del asunto de la agenda ministerial europea.",
+      "perspectivas_informativas": "La cobertura se bifurca entre la conmemoración de la figura de Pasqual Maragall y las repercusiones de la transición política en España. En este último ámbito, el interés mediático se orienta a determinar si la reunión de Moncloa derivará en un calendario estructurado de traspaso o si se mantendrán los reproches por decisiones de calado institucional y exterior adoptadas durante el periodo en funciones. En el plano europeo, la atención se concentra en la resolución diplomática respecto a las medidas coercitivas a representantes venezolanos.",
+      "cuestiones_pendientes": "Resta por concretar si la reunión entre Sánchez y Feijóo culminará con la creación efectiva de las comisiones de trabajo técnico solicitadas para la entrega de carteras. Asimismo, queda pendiente el calendario definitivo que adoptará la Unión Europea para someter nuevamente a debate el levantamiento o renovación de las sanciones a dirigentes de Venezuela antes de la fecha límite del 10 de enero."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 3,
+        "urls": [
+          "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
+          "https://www.20minutos.es/nacional/sanchez-feijoo-se-reunen-moncloa-con-transicion-ya-marcada-por-tension-desconfianza_7072364_0.html",
+          "https://www.20minutos.es/internacional/bruselas-pospone-peticion-espana-votacion-sobre-levantamiento-las-sanciones-delcy-rodriguez_7072953_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 2,
+        "urls": [
+          "https://www.abc.es/espana/reunion-pedro-sanchez-feijoo-moncloa-directo-ultima-20261214084229-di.html",
+          "https://www.abc.es/internacional/ue-aplaza-levantamiento-sanciones-delcy-rodriguez-solicito-20261214082225-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 2,
+        "urls": [
+          "https://www.elespanol.com/espana/20261213/pasqual-maragall-expresidente-cataluna-muere-anos-barcelona-sufria-alzheimer/1003744492544_0.html",
+          "https://www.elespanol.com/espana/politica/20261214/ultima-hora-politica-directo-sanchez-feijoo-reunen-moncloa-traspaso-poderes-reproches-desconfianza/1003744493238_10.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 3,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261214/11707772/pasqual-maragall-muere-luto-catalunya-generalitat-decreto.html",
+          "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
+          "https://www.lavanguardia.com/politica/20261214/11707789/kallas-pospone-votacion-sobre-sanciones-delcy-rodriguez-peticion-espana.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 12,
+      "total_medios": 6
+    },
+    "ids_noticias": [
+      "IG0jxb",
+      "YrE9UD",
+      "9UtBOX",
+      "8IJwTL",
+      "ngcbJJ",
+      "AkZNF5",
+      "ueY1lj",
+      "W10fBH",
+      "i4aYg6",
+      "2AaR4d",
+      "dXILyg",
+      "D8ghzx"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "IG0jxb",
+        "title": "Muere a los 85 años Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona",
+        "url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:18.574Z"
+      },
+      {
+        "id": "YrE9UD",
+        "title": "Catalunya decreta cuatro días de luto por la muerte de Pasqual Maragall",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707772/pasqual-maragall-muere-luto-catalunya-generalitat-decreto.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T11:00:12.466Z"
+      },
+      {
+        "id": "9UtBOX",
+        "title": "Muere Pasqual Maragall a los 85 años, el alcalde de Barcelona en los Juegos y primer socialista en presidir la Generalitat",
+        "url": "https://www.elespanol.com/espana/20261213/pasqual-maragall-expresidente-cataluna-muere-anos-barcelona-sufria-alzheimer/1003744492544_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-13T23:01:44.946Z"
+      },
+      {
+        "id": "8IJwTL",
+        "title": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona",
+        "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-13T22:57:28.072Z"
+      },
+      {
+        "id": "ngcbJJ",
+        "title": "Sánchez y Feijóo se reúnen en Moncloa con la transición ya marcada por la tensión y la desconfianza",
+        "url": "https://www.20minutos.es/nacional/sanchez-feijoo-se-reunen-moncloa-con-transicion-ya-marcada-por-tension-desconfianza_7072364_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:26.760Z"
+      },
+      {
+        "id": "AkZNF5",
+        "title": "Feijóo y Sánchez se citan hoy en la Moncloa tras un doble choque en Europa",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T11:00:13.444Z"
+      },
+      {
+        "id": "ueY1lj",
+        "title": "Reunión entre Pedro Sánchez y Feijóo en Moncloa, en directo: última hora del traspaso de poderes hoy",
+        "url": "https://www.abc.es/espana/reunion-pedro-sanchez-feijoo-moncloa-directo-ultima-20261214084229-di.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T10:58:38.635Z"
+      },
+      {
+        "id": "W10fBH",
+        "title": "Última hora política, en directo | Sánchez y Feijóo ya están reunidos en Moncloa para abordar el traspaso de poderes",
+        "url": "https://www.elespanol.com/espana/politica/20261214/ultima-hora-politica-directo-sanchez-feijoo-reunen-moncloa-traspaso-poderes-reproches-desconfianza/1003744493238_10.html",
+        "newspaper": "El Español",
+        "date": "2026-12-14T10:57:16.275Z"
+      },
+      {
+        "id": "i4aYg6",
+        "title": "Bruselas pospone la votación sobre el levantamiento de las sanciones a Delcy tras la presión de Feijóo sobre Sánchez",
+        "url": "https://www.20minutos.es/internacional/bruselas-pospone-peticion-espana-votacion-sobre-levantamiento-las-sanciones-delcy-rodriguez_7072953_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-14T11:00:35.952Z"
+      },
+      {
+        "id": "2AaR4d",
+        "title": "Kallas pospone la votación sobre las sanciones a Delcy Rodríguez a petición de España",
+        "url": "https://www.lavanguardia.com/politica/20261214/11707789/kallas-pospone-votacion-sobre-sanciones-delcy-rodriguez-peticion-espana.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-14T11:00:12.237Z"
+      },
+      {
+        "id": "dXILyg",
+        "title": "La UE retrasa la votación sobre las sanciones a Delcy a petición de España pero Kallas insiste en que se deben levantar: \"No solemos sancionar a los jefes de Estado\"",
+        "url": "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-14T10:59:17.576Z"
+      },
+      {
+        "id": "D8ghzx",
+        "title": "La UE aplaza la votación del levantamiento de las sanciones a Delcy Rodríguez como solicitó España",
+        "url": "https://www.abc.es/internacional/ue-aplaza-levantamiento-sanciones-delcy-rodriguez-solicito-20261214082225-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-14T08:41:55.000Z"
+      }
+    ],
+    "id": "6740e750b6725332b0a9570bb293f2ef"
+  },
+  {
     "tema": "Newsletter Internacional 2026-12-14 13:28",
     "fecha_analisis": "2026-12-14T13:31:31.334961",
     "secciones": {
