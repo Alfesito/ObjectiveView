@@ -31,6 +31,27 @@ def _normalizar_tema(tema):
     return tema.strip().casefold() if isinstance(tema, str) else ""
 
 
+def _parse_fecha_analisis(valor):
+    """Convierte fecha_analisis ISO a datetime naive local para ordenar; None si no es válida."""
+    if not isinstance(valor, str) or not valor.strip():
+        return None
+    try:
+        fecha = datetime.fromisoformat(valor.replace("Z", "+00:00"))
+    except Exception:
+        return None
+    if fecha.tzinfo is not None:
+        fecha = fecha.astimezone().replace(tzinfo=None)
+    return fecha
+
+
+def _clave_orden_historico(item):
+    """Ordena por día descendente y, dentro del mismo día, por hora ascendente."""
+    fecha = _parse_fecha_analisis(item.get("fecha_analisis") if isinstance(item, dict) else None)
+    if fecha is None:
+        return (1, 0, datetime.min.time())
+    return (0, -fecha.date().toordinal(), fecha.time())
+
+
 def _leer_archivo_analisis(ruta):
     """Lee y valida un histórico. Un archivo corrupto nunca se interpreta como vacío."""
     try:
@@ -80,11 +101,12 @@ def inicializar_almacenamiento():
 
 def cargar_analisis_historico():
     inicializar_almacenamiento()
-    return _leer_archivo_analisis(ANALISIS_FILE)
+    analisis = _leer_archivo_analisis(ANALISIS_FILE)
+    return sorted(analisis, key=_clave_orden_historico)
 
 
 def guardar_analisis(nuevo_analisis):
-    """Añade el análisis al principio o actualiza el tema existente y lo mueve arriba."""
+    """Añade o actualiza un análisis y mantiene el histórico ordenado por fecha_analisis."""
     if not isinstance(nuevo_analisis, dict):
         raise ValueError("El análisis que se va a guardar debe ser un objeto JSON.")
 
@@ -93,7 +115,7 @@ def guardar_analisis(nuevo_analisis):
         raise ValueError("El análisis debe incluir un tema no vacío.")
 
     inicializar_almacenamiento()
-    analisis_existentes = cargar_analisis_historico()
+    analisis_existentes = _leer_archivo_analisis(ANALISIS_FILE)
     coincidencias = [
         item for item in analisis_existentes
         if _normalizar_tema(item.get("tema")) == titulo_nuevo
@@ -109,7 +131,7 @@ def guardar_analisis(nuevo_analisis):
         raise ValueError("El análisis debe incluir una fecha para generar su id.")
     identificador = hashlib.md5(fecha_analisis.encode("utf-8")).hexdigest()
     analisis_guardado = {**nuevo_analisis, "id": identificador}
-    resultado = [analisis_guardado] + analisis_filtrados
+    resultado = sorted([analisis_guardado] + analisis_filtrados, key=_clave_orden_historico)
     _escribir_json_atomico(ANALISIS_FILE, resultado)
     return accion, len(resultado)
 

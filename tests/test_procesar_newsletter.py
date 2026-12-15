@@ -68,6 +68,9 @@ class ProcesarNewsletterTests(unittest.TestCase):
              patch.object(pn, "generar_analisis_por_ids", side_effect=fake_generar) as gen, \
              patch.object(pn, "guardar_analisis", side_effect=lambda a: (guardados.append(a) or ("añadido", len(guardados)))) as guardar, \
              patch.object(pn, "eliminar_analisis_antiguos", return_value=0), \
+             patch.object(pn, "publicar_pendientes_en_instagram", return_value={
+                 "procesados": 0, "publicados": 0, "fallidos": 0, "sin_imagen": 0, "omitidos_dry_run": 0
+             }) as publicar_ig, \
              patch.object(pn, "_git"), \
              patch.object(pn.subprocess, "run") as run, \
              patch.object(pn.time, "sleep") as sleep:

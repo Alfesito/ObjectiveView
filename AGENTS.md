@@ -36,8 +36,9 @@ El comportamiento objetivo es **guardar bajo demanda**, no guardar automáticame
 - Generar un análisis solo debe actualizar el estado de sesión y mostrar el resultado.
 - La interfaz debe mostrar un botón inequívoco, por ejemplo `Guardar análisis`, cuando exista un resultado generado que todavía no se haya guardado.
 - Al pulsarlo, se debe persistir el análisis en `data/analisis_noticias.json`.
-- Un análisis nuevo debe insertarse al principio del array JSON, para que el más reciente aparezca primero.
-- Si ya existe un registro cuyo `tema` coincide con el nuevo (comparación normalizada sin distinguir mayúsculas/minúsculas y eliminando espacios exteriores), se debe actualizar y mover ese registro al principio. No se deben crear duplicados por tema.
+- El histórico debe quedar ordenado por `fecha_analisis`: los días más recientes van arriba y los días anteriores abajo; dentro de un mismo día, los análisis se ordenan de más antiguo a más nuevo.
+- Al guardar, se debe insertar el análisis nuevo o actualizar el existente y mantener ese orden en el array JSON.
+- Si ya existe un registro cuyo `tema` coincide con el nuevo (comparación normalizada sin distinguir mayúsculas/minúsculas y eliminando espacios exteriores), se debe actualizar ese registro sin crear duplicados. Su posición debe quedar determinada por su `fecha_analisis` según el criterio anterior.
 - La interfaz debe informar si el análisis se ha añadido o actualizado y mostrar el número total de registros.
 - Tras guardar, se debe refrescar el histórico de `st.session_state`.
 - Un fallo de escritura no debe borrar el resultado de sesión ni comunicar que se ha guardado.
@@ -206,8 +207,8 @@ Prioriza pruebas unitarias de las funciones puras y de persistencia. Como mínim
 5. Construcción de `Topic` conserva el título, los tags y los artículos seleccionados.
 6. Normalización de respuestas TOON válidas e inválidas.
 7. Respuesta de proveedor con campos obligatorios ausentes.
-8. Guardado de un análisis nuevo al principio del array.
-9. Actualización de un tema existente sin crear duplicados.
+8. Guardado de un análisis nuevo respetando el orden por `fecha_analisis`: día descendente y, dentro del mismo día, hora ascendente.
+9. Actualización de un tema existente sin crear duplicados y reubicándolo según su `fecha_analisis`.
 10. Error de escritura: el resultado permanece visible en sesión y no se notifica un guardado exitoso.
 11. La generación por sí sola no modifica el histórico; solo lo hace la acción explícita de guardar.
 

@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 from src.analisis_por_ids import generar_analisis_por_ids
+from src.instagram import publicar_pendientes_en_instagram
 from src.utils import (
     buscar_analisis_por_titulo,
     cargar_noticias_toon,
@@ -292,27 +293,36 @@ def ejecutar(
     eliminados = eliminar_analisis_antiguos(dias=7)
     print(f"   Eliminados: {eliminados}")
 
-    print("7) Preparando commit/push de artefactos...")
+    print("7) Publicando artículos pendientes en Instagram...")
     try:
-        rel_html = ruta_html.relative_to(REPO_ROOT)
-    except ValueError:
-        rel_html = ruta_html
-    _git("add", str(rel_html))
-    _git("add", "data/analisis_noticias.json")
+        resumen_ig = publicar_pendientes_en_instagram(noticias=noticias)
+        print(
+            "   Instagram: "
+            f"procesados={resumen_ig['procesados']}, "
+            f"publicados={resumen_ig['publicados']}, "
+            f"fallidos={resumen_ig['fallidos']}, "
+            f"sin_imagen={resumen_ig['sin_imagen']}"
+        )
+    except Exception as e:
+        print(f"   AVISO: no se pudo completar la publicación en Instagram: {e}")
 
-    status = subprocess.run(
-        ["git", "status", "--porcelain"],
+    print("8) Preparando commit/push de artefactos...")
+    target = "data/analisis_noticias.json"
+    _git("add", "--", target)
+
+    staged = subprocess.run(
+        ["git", "diff", "--cached", "--name-only", "--", target],
         cwd=REPO_ROOT,
         check=True,
         capture_output=True,
         text=True,
     )
-    if not status.stdout.strip():
-        print("   No hay cambios para commit.")
+    if not staged.stdout.strip():
+        print(f"   No hay cambios para commit en {target}.")
         return 0
 
-    msg = f"chore(newsletter): procesar newsletter {datetime.now().strftime('%Y-%m-%d %H:%M')}"
-    _git("commit", "-m", msg)
+    msg = f"chore(newsletter): actualizar {target} ({datetime.now().strftime('%Y-%m-%d %H:%M')})"
+    _git("commit", "-m", msg, "--", target)
     print("   Commit realizado.")
 
     if hacer_push:

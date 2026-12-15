@@ -338,7 +338,7 @@ if st.session_state.analisis_resultado:
                     )
                 else:
                     st.success(
-                        f"Análisis añadido al principio del histórico. Total: {total} análisis guardados."
+                        f"Análisis añadido al histórico. Total: {total} análisis guardados."
                     )
             except Exception as e:
                 st.error(f"No se pudo guardar el análisis. El resultado sigue disponible en pantalla: {e}")

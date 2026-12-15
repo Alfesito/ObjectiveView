@@ -59,10 +59,12 @@
     },
     "id": "aa0304ff15ea0af91c2e8f05309e620b",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'Aot1GxPvCiCeQkS4uzqUjgW'}}",
+      "estado": "publicado",
+      "media_id": "17956917873303643",
+      "creation_id": "18052827059645730",
       "imagen_url": "https://www.publico.es/files/image_horizontal_mobile/files/fp/uploads/2026/12/14/6b1fa8096d87f.r_d.965-586-2500.jpeg",
-      "fecha_intento": "2026-12-14T23:47:42.854530+00:00"
+      "fecha_publicacion": "2026-12-15T09:07:12.401529+00:00",
+      "caption_preview": "La violencia política crece un 16% en 2026 y alcanza a 1.400 millones de personas\n\nEl índice de Datos de Ubicación y Eventos de Conflictos Armados (ACLED), una base de datos independiente que registra incidentes de violencia política a nivel mundial, publicó su informe anual corr"
     }
   },
   {
@@ -111,10 +113,12 @@
     },
     "id": "e2cc9024c2f3012e37e3ee7fa3c9e63a",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'Att7giCy-MMogH_uRRTCAjm'}}",
+      "estado": "publicado",
+      "media_id": "18447172054197798",
+      "creation_id": "18052826798645730",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11420851.jpg?p=c:3079:1731:nowe:0:50/w:1024/h:576&h=fWC9a9t1",
-      "fecha_intento": "2026-12-14T23:47:42.760154+00:00"
+      "fecha_publicacion": "2026-12-15T09:07:02.915222+00:00",
+      "caption_preview": "La ONU reafirma al Sáhara Occidental como territorio pendiente de descolonización\n\nLa cuestión del Sáhara Occidental ha sido objeto de debate internacional desde la retirada de España en 1975. Marruecos reclama soberanía sobre el territorio, mientras que el Frente Polisario, que "
     }
   },
   {
@@ -177,10 +181,12 @@
     },
     "id": "43f640288bcdf326635169db31d19e42",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'AP1JUAwCzvhBX9nK6N0atri'}}",
+      "estado": "publicado",
+      "media_id": "17922931377496162",
+      "creation_id": "18052826633645730",
       "imagen_url": "https://static.eldiario.es/clip/45d5099b-48ee-464b-986c-7350bbd802aa_16-9-discover-aspect-ratio_default_0.jpg",
-      "fecha_intento": "2026-12-14T23:47:42.607891+00:00"
+      "fecha_publicacion": "2026-12-15T09:06:48.113415+00:00",
+      "caption_preview": "Una caída técnica de Meta deja sin servicio a WhatsApp, Instagram y Facebook\n\nMeta Platforms, Inc. experimentó una interrupción técnica que afectó a sus principales aplicaciones de mensajería y redes sociales a nivel mundial. Los servicios involucrados fueron Instagram, WhatsApp,"
     }
   },
   {
@@ -266,10 +272,12 @@
     },
     "id": "1a593e32ede772ad6a5733d56cfb3c1a",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'AEe_4QUgRCj4GagLQmhER_u'}}",
+      "estado": "publicado",
+      "media_id": "17973730553965665",
+      "creation_id": "18052826564645730",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2022/10/18/fotografo-jorge-paris-hernandez-previsiones-20m-tema-recursos-inmobiliarias-vivienda-se-vende-se-alquila-hipotecas-alquiler-venta-de-pisos-3.jpeg",
-      "fecha_intento": "2026-12-14T23:47:42.422736+00:00"
+      "fecha_publicacion": "2026-12-15T09:06:38.537273+00:00",
+      "caption_preview": "Los jóvenes necesitan al menos tres años de sueldo íntegro para la entrada de una vivienda\n\nEl mercado de la vivienda en España muestra una brecha creciente entre la evolución de los ingresos y la de los precios. Según datos del Instituto Nacional de Estadística (INE), el salario"
     }
   },
   {
@@ -346,10 +354,12 @@
     },
     "id": "4afc08a74744c318f508579b5da67780",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'AfUb89w2Giq9Br6sMvJlzh_'}}",
+      "estado": "publicado",
+      "media_id": "18200067502360191",
+      "creation_id": "18052826519645730",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11423901.jpg?p=w:1706/h:960&h=n_TFRglt",
-      "fecha_intento": "2026-12-14T23:47:42.339443+00:00"
+      "fecha_publicacion": "2026-12-15T09:06:29.320789+00:00",
+      "caption_preview": "El Gobierno en funciones aprueba la subida de las pensiones un 3,5% en 2027\n\nEl Gobierno en funciones, que mantiene la gestión del Estado hasta la toma de posesión del nuevo Ejecutivo liderado por Alberto Núñez Feijóo, se ha visto obligado a aprobar una serie de medidas urgentes "
     }
   },
   {
@@ -486,10 +496,12 @@
     },
     "id": "4b6a43e0390f3323ed85516e956a2ef5",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'ARlt6rQW0KLESZvR6MH5LT8'}}",
+      "estado": "publicado",
+      "media_id": "18120707036116861",
+      "creation_id": "18052826471645730",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11422675.png?p=c:1006:566:nowe:0:102/w:1024/h:576&h=kedeXmY0",
-      "fecha_intento": "2026-12-14T23:47:42.178674+00:00"
+      "fecha_publicacion": "2026-12-15T09:06:14.964085+00:00",
+      "caption_preview": "Trump convierte el G20 de Miami en una cumbre a su medida en pleno pulso con China y Rusia\n\nEl G20 se celebra en Miami del 30 de octubre al 1 de noviembre de 2024, marcando la primera vez que Estados Unidos acoge la cumbre desde 2009. La elección de Florida, bastión republicano y"
     }
   },
   {
@@ -552,10 +564,12 @@
     },
     "id": "f0cfdb0dafa428764e8ac66baae49b44",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'Arg416zMYy6-nuHfEKukV4G'}}",
+      "estado": "publicado",
+      "media_id": "18129941060292839",
+      "creation_id": "18052826393645730",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11423062.jpg?p=g:fp:0.47:0.25/w:1706/h:960&h=Wllg6QSu",
-      "fecha_intento": "2026-12-14T23:47:42.034821+00:00"
+      "fecha_publicacion": "2026-12-15T09:05:59.227487+00:00",
+      "caption_preview": "El Senado de EE. UU. aprueba fondos provisionales y evita un cierre del Gobierno hasta marzo\n\nEl Congreso de Estados Unidos enfrentaba el vencimiento del presupuesto federal, lo que amenazaba con un cierre parcial del Gobierno. La presión se intensificó tras el cierre de 43 días "
     }
   },
   {
@@ -618,10 +632,12 @@
     },
     "id": "37a8459b413eda7cabd7be0cb233a648",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'AWeWWViGE5QiuBE6BJj-Hh8'}}",
+      "estado": "publicado",
+      "media_id": "18208637101379111",
+      "creation_id": "18052826336645730",
       "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972425310267.jpg",
-      "fecha_intento": "2026-12-14T23:47:41.957090+00:00"
+      "fecha_publicacion": "2026-12-15T09:05:43.955400+00:00",
+      "caption_preview": "Irán golpea una base estadounidense en Kuwait y un proyectil impacta un buque en Ormuz\n\nIrán ha intensificado sus acciones militares contra intereses estadounidenses y aliados en la región del Golfo, en medio de una escalada de tensiones que incluye represalias por supuestos ataq"
     }
   },
   {
@@ -698,10 +714,12 @@
     },
     "id": "391256be80b6a4fc84b51288d7a55458",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'AwIWY7ZyqCHqKsngTNm8d0z'}}",
+      "estado": "publicado",
+      "media_id": "18121486502521795",
+      "creation_id": "18052826252645730",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/14/6b1fa59c016956-31112634.jpeg",
-      "fecha_intento": "2026-12-14T23:47:41.844259+00:00"
+      "fecha_publicacion": "2026-12-15T09:05:33.099064+00:00",
+      "caption_preview": "Reino Unido atribuye a Rusia un ciberataque contra su sector energético y sanciona al FSB\n\nEl Gobierno del Reino Unido informó que en junio del presente año se produjo un ciberataque contra infraestructuras del sector energético británico. En el comunicado oficial se señaló que e"
     }
   },
   {
@@ -793,9 +811,9 @@
     "id": "cd75ef6863aadd95d028f71cdf0ca63f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'AvTszcTAbSg3Xue06VIIS3h'}}",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': 'The aspect ratio is not supported.', 'code': 36003, 'type': 'OAuthException', 'error_subcode': 2207009, 'is_transient': False, 'error_user_msg': 'No se puede publicar la imagen enviada con la relación de aspecto (). Envía una imagen con una relación de aspecto válida.', 'error_user_title': 'Relación de aspecto no válida', 'fbtrace_id': 'Axe5_pWf2yKXoj2vXbVY-fi'}}",
       "imagen_url": "https://www.20minutos.es/images/Trust-Logo-Horizontal.svg",
-      "fecha_intento": "2026-12-14T23:47:41.754285+00:00"
+      "fecha_intento": "2026-12-15T09:05:24.369332+00:00"
     }
   },
   {
@@ -844,10 +862,12 @@
     },
     "id": "73c8570a25bd298a28766ebc673f8943",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'A9YnPtIQ-Qiq-eVYZrih3j-'}}",
+      "estado": "publicado",
+      "media_id": "18108824396533908",
+      "creation_id": "18052826177645730",
       "imagen_url": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/photo_2025-05-09_13-00-11-RILTAnkEw6uq6WWP1ugKHqK-1200x840@diario_abc.jpg",
-      "fecha_intento": "2026-12-14T23:47:41.675283+00:00"
+      "fecha_publicacion": "2026-12-15T09:05:20.508621+00:00",
+      "caption_preview": "España pone fin a 20 años de misión militar en el Líbano sin cumplir todos los objetivos\n\nEspaña ha mantenido una presencia militar en el Líbano durante veinte años, iniciada el 15 de septiembre de 2006 cuando más de medio millar de infantes de Marina desembarcaron en la playa de"
     }
   },
   {
@@ -975,10 +995,12 @@
     },
     "id": "aab5618a7fbffab780ae269c54b25e2f",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'APqw4nFLVIH7cEf0-8l82oI'}}",
+      "estado": "publicado",
+      "media_id": "18004035126019126",
+      "creation_id": "18052826084645730",
       "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972323924786.jpg",
-      "fecha_intento": "2026-12-14T23:47:41.569954+00:00"
+      "fecha_publicacion": "2026-12-15T09:05:05.966070+00:00",
+      "caption_preview": "La UE aplaza la votación sobre las sanciones a Delcy Rodríguez tras la petición de España\n\nLa Unión Europea mantiene un régimen de sanciones contra funcionarios del gobierno venezolano, entre los que se incluye a Delcy Rodríguez, presidenta encargada de Venezuela. Estas medidas f"
     }
   },
   {
@@ -1214,10 +1236,12 @@
     },
     "id": "f0bf0eef533d4b51a1607584ca7f382d",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'AwZ2Sb3P0p9-bPKw8qGB6-P'}}",
+      "estado": "publicado",
+      "media_id": "18140263954738100",
+      "creation_id": "18052826000645730",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/13/6b1f200367c911-06554891.jpeg",
-      "fecha_intento": "2026-12-14T23:47:41.455556+00:00"
+      "fecha_publicacion": "2026-12-15T09:04:49.845749+00:00",
+      "caption_preview": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat\n\nPasqual Maragall, político socialista que fue alcalde de Barcelona (1982‑1997) y presidente de la Generalitat de Catalunya (2003‑2006), falleció a los 85 años tras varios años de lucha contra la enfe"
     }
   },
   {
@@ -1381,10 +1405,12 @@
     },
     "id": "f2cbeec46288cd92ba110859f8efe27d",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'AG-385p2reXaZpMN2P4snLT'}}",
+      "estado": "publicado",
+      "media_id": "18121859519022163",
+      "creation_id": "18052825940645730",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/11/6b1c1a390fb680-24257342.jpeg",
-      "fecha_intento": "2026-12-14T23:47:41.361065+00:00"
+      "fecha_publicacion": "2026-12-15T09:04:34.693557+00:00",
+      "caption_preview": "Sánchez y Feijóo se reúnen en Moncloa en un clima de desconfianza sobre el traspaso de poderes\n\nEl presidente en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo, se reúnen en la Moncloa para iniciar el traspaso de poderes tras la victoria del PP en "
     }
   },
   {
@@ -1512,10 +1538,12 @@
     },
     "id": "f689c06c7c4015081969b9cedbf94bf5",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Invalid OAuth access token - Cannot parse access token', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'AskSjatRO2LUHevFiXZoJdh'}}",
+      "estado": "publicado",
+      "media_id": "17927674662449312",
+      "creation_id": "18052825838645730",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11423898.jpg?p=w:1706/h:960&h=pTUQcrRJ",
-      "fecha_intento": "2026-12-14T23:47:41.280996+00:00"
+      "fecha_publicacion": "2026-12-15T09:04:26.030772+00:00",
+      "caption_preview": "El nuevo Gobierno de Israel aprueba una comisión estatal sobre los ataques del 7 de octubre\n\nEl 7 de octubre de 2023 Hamás perpetró un ataque contra territorio israelí que dejó más de 1 200 muertos y 251 personas secuestradas. El hecho desencadenó una ofensiva militar israelí en "
     }
   }
 ]

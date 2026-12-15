@@ -4,6 +4,26 @@ ObjectiveView es una aplicación web basada en Streamlit para analizar cómo dis
 
 El propósito es facilitar la lectura comparada de la cobertura informativa mediante una síntesis periodística trazable. El análisis generado por IA debe tratarse como una ayuda para el análisis, no como una verificación independiente de los hechos.
 
+## Comandos basicos
+
+Ese comando ya la incluye:
+```shell
+./scripts/run_newsletter_pipeline.sh \
+  --agent daily-news-editor \
+  --toon-url "https://.../corpus.toon" \
+  --opencode-timeout-seconds 1800 \
+  --model "Openai GPT oss 120b" \
+  --delay-seconds 60 \
+  --force \
+  --push
+```
+
+Para ejecutarla manualmente (solo Instagram, sin regenerar newsletter/análisis):
+``` shell
+python -m src.publicar_instagram --dry-run   # ver qué publicaría
+python -m src.publicar_instagram             # publicar pendientes
+```
+
 ## Qué permite hacer
 
 - Cargar noticias desde una URL que devuelve JSON.
@@ -17,6 +37,7 @@ El propósito es facilitar la lectura comparada de la cobertura informativa medi
 - Consultar una síntesis estructurada, las estadísticas y los artículos agrupados por medio.
 - Descargar el resultado del análisis en formato JSON.
 - Consultar, exportar y eliminar análisis del histórico local.
+- Publicar automáticamente en Instagram los artículos nuevos analizados (una publicación por artículo), usando la imagen del periódico y un pie con resumen breve + enlace a `https://elpanoramax.com`.
 
 Los proveedores implementados en el código actual son Gemini y Groq. La arquitectura separa los adaptadores de proveedor para facilitar la incorporación futura de otros servicios.
 
@@ -47,9 +68,14 @@ ObjectiveView/
 │   │   ├── http.py
 │   │   └── modelos.py
 │   ├── app.py
+│   ├── instagram.py
+│   ├── procesar_newsletter.py
+│   ├── publicar_instagram.py
 │   ├── topic.py
 │   ├── utils.py
 │   └── visualization_utils.py
+├── scripts/
+│   └── run_newsletter_pipeline.sh
 ├── tests/
 ├── AGENTS.md
 ├── README.md
@@ -69,6 +95,12 @@ TAGS_JSON_URL=https://example.com/tags.json
 
 GEMINI_API_KEY=tu_clave_de_gemini
 GROQ_API_KEY=tu_clave_de_groq
+
+# Publicación automática en Instagram (Graph API)
+INSTAGRAM_ACCESS_TOKEN=tu_token_de_instagram
+INSTAGRAM_USER_ID=tu_id_de_usuario_profesional
+META_APP_ID=tu_app_id
+META_APP_SECRET=tu_app_secret
 ```
 
 Sustituye las URLs de ejemplo por las direcciones reales de tus recursos JSON y añade las claves de los proveedores que quieras utilizar.
@@ -82,6 +114,10 @@ Variables:
 | `TAGS_JSON_URL` | No | URL del diccionario JSON de tags. Si no se define, la aplicación utiliza la URL predeterminada configurada en `src/utils.py`. |
 | `GEMINI_API_KEY` | Según proveedor | Clave de acceso a Gemini. |
 | `GROQ_API_KEY` | Según proveedor | Clave de acceso a Groq. |
+| `INSTAGRAM_ACCESS_TOKEN` | Para publicar en Instagram | Token de acceso de Instagram Graph API (cuenta profesional). |
+| `INSTAGRAM_USER_ID` | Para publicar en Instagram | ID del usuario profesional de Instagram. |
+| `META_APP_ID` | Configuración OAuth/app | ID de la app de Meta (necesario para configurar/renovar acceso). |
+| `META_APP_SECRET` | Configuración OAuth/app | Secreto de la app de Meta (necesario para configurar/renovar acceso). |
 
 No escribas claves reales en este documento, en el código fuente ni en archivos versionados. Comprueba que `config/.env` está excluido de Git.
 
@@ -159,7 +195,9 @@ Esto hace:
 - postprocesa el HTML: 1 análisis por noticia, validando IDs contra el TOON,
 - espera 60s entre llamadas al modelo por defecto (evita rate limits),
 - omite noticias ya analizadas (reanudable),
-- limpia análisis con más de 7 días.
+- limpia análisis con más de 7 días,
+- publica automáticamente en Instagram los artículos pendientes (una publicación por artículo),
+- hace `git add/commit` (y `push` opcional) solo de `data/analisis_noticias.json`.
 
 #### Variantes útiles
 
@@ -172,6 +210,9 @@ Esto hace:
 
 # Cambiar modelo / delay
 ./scripts/run_newsletter_pipeline.sh --model "Openai GPT oss 120b" --delay-seconds 60
+
+# Ajustar timeout de OpenCode (si se queda colgado / deja procesos en background)
+./scripts/run_newsletter_pipeline.sh --opencode-timeout-seconds 1800
 
 # Ver qué ejecutaría sin hacerlo
 ./scripts/run_newsletter_pipeline.sh --dry-run
@@ -189,7 +230,33 @@ python -m src.procesar_newsletter \
   --delay-seconds 60
 ```
 
-Requiere `NEWS_TOON_URL` configurada. Con `--push` intenta hacer commit y push de ese HTML y `data/analisis_noticias.json`. El proceso es reanudable: omite noticias ya analizadas y espera 60s entre llamadas al modelo por defecto.
+Requiere `NEWS_TOON_URL` configurada. Con `--push` hace commit y push **solo** de `data/analisis_noticias.json` (no añade el HTML). El proceso es reanudable: omite noticias ya analizadas y espera 60s entre llamadas al modelo por defecto.
+
+### Publicación automática en Instagram
+
+Al finalizar el postproceso del newsletter, la aplicación publica automáticamente en Instagram los análisis pendientes del histórico (`data/analisis_noticias.json`):
+
+- **Una publicación por artículo/análisis**.
+- Usa la **URL de imagen original del periódico** como `image_url` (no descarga ni sube la imagen).
+- El pie de foto incluye el titular, **un párrafo muy resumido** de la noticia y el enlace `https://elpanoramax.com`.
+- Evita duplicados: si un registro ya tiene `instagram.estado = "publicado"` con `media_id`, no se vuelve a publicar.
+- Si falta la imagen o Instagram rechaza la URL, se registra el error en el JSON y continúa con el siguiente artículo.
+- El estado de publicación se guarda en el propio `data/analisis_noticias.json`.
+
+También se puede ejecutar manualmente:
+
+```bash
+# Ver qué se publicaría (sin llamar a Instagram)
+python -m src.publicar_instagram --dry-run
+
+# Publicar pendientes
+python -m src.publicar_instagram
+```
+
+Notas:
+- Requiere una cuenta de Instagram profesional y credenciales de Instagram Graph API (`INSTAGRAM_ACCESS_TOKEN`, `INSTAGRAM_USER_ID`).
+- La API de Instagram necesita que la imagen sea una URL pública HTTPS accesible por Meta; algunas URLs de periódicos pueden fallar.
+- El enlace en el pie de foto no suele ser clicable en publicaciones normales de Instagram.
 
 ### Guardado en el histórico
 
