@@ -183,7 +183,7 @@ class ToonAnalysisTests(unittest.TestCase):
         self.assertTrue(all(item.get("id") for item in historico))
         self.assertNotEqual(historico[0]["id"], historico[1]["id"])
 
-    def test_guardar_analisis_ordena_por_dia_desc_y_hora_asc(self):
+    def test_guardar_analisis_ordena_por_fecha_descendente(self):
         with tempfile.TemporaryDirectory() as directorio:
             archivo = Path(directorio) / "data" / "analisis_noticias.json"
             with patch.object(utils, "ANALISIS_FILE", archivo):
@@ -203,7 +203,7 @@ class ToonAnalysisTests(unittest.TestCase):
 
         self.assertEqual(
             [item["tema"] for item in historico],
-            ["Manana", "Mediodia", "Tarde", "Ayer"],
+            ["Tarde", "Mediodia", "Manana", "Ayer"],
         )
 
     def test_actualizar_analisis_reubica_segun_fecha(self):
@@ -222,8 +222,8 @@ class ToonAnalysisTests(unittest.TestCase):
                 historico = json.loads(archivo.read_text(encoding="utf-8"))
 
         self.assertEqual((accion, total), ("actualizado", 2))
-        self.assertEqual([item["tema"] for item in historico], ["Otro", "Tema"])
-        self.assertEqual(historico[1]["resumen"], "v2")
+        self.assertEqual([item["tema"] for item in historico], ["Tema", "Otro"])
+        self.assertEqual(historico[0]["resumen"], "v2")
 
     def test_analysis_rejects_empty_response_without_a_second_model_call(self):
         article = {

@@ -45,11 +45,12 @@ def _parse_fecha_analisis(valor):
 
 
 def _clave_orden_historico(item):
-    """Ordena por día descendente y, dentro del mismo día, por hora ascendente."""
+    """Ordena por fecha_analisis descendente (más reciente primero)."""
     fecha = _parse_fecha_analisis(item.get("fecha_analisis") if isinstance(item, dict) else None)
     if fecha is None:
-        return (1, 0, datetime.min.time())
-    return (0, -fecha.date().toordinal(), fecha.time())
+        return (1, 0.0)
+    # Naive local datetime: timestamp() da un orden cronológico total.
+    return (0, -fecha.timestamp())
 
 
 def _leer_archivo_analisis(ruta):
@@ -106,7 +107,7 @@ def cargar_analisis_historico():
 
 
 def guardar_analisis(nuevo_analisis):
-    """Añade o actualiza un análisis y mantiene el histórico ordenado por fecha_analisis."""
+    """Añade o actualiza un análisis y mantiene el histórico ordenado por fecha_analisis (más reciente primero)."""
     if not isinstance(nuevo_analisis, dict):
         raise ValueError("El análisis que se va a guardar debe ser un objeto JSON.")
 
