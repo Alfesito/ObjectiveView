@@ -238,12 +238,17 @@ def ejecutar(
     noticias = cargar_noticias_toon()
     print(f"   Cargadas {len(noticias)} noticias.")
 
-    total = len(items)
+    # Procesar de abajo hacia arriba del HTML para que las noticias del inicio
+    # (más importantes/destacadas) se analicen al final, queden con fecha más
+    # reciente y se publiquen las últimas en Instagram (aparecen arriba).
+    items_a_procesar = list(reversed(items))
+
+    total = len(items_a_procesar)
     generados = 0
     omitidos = 0
     llamadas_realizadas = 0
 
-    for idx, item in enumerate(items, start=1):
+    for idx, item in enumerate(items_a_procesar, start=1):
         tema = _tema_item(newsletter_label, item)
         ids = item["source_ids"]
         if len(ids) > 30:

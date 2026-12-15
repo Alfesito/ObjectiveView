@@ -85,14 +85,20 @@ class ProcesarNewsletterTests(unittest.TestCase):
             )
 
         self.assertEqual(codigo, 0)
-        # n2 exists -> omitted; n1 and n3 generated
+        # Se procesa de abajo hacia arriba del HTML: n3, n2 (omitida), n1.
+        # Así n1 (destacada, arriba del HTML) se analiza al final y queda más
+        # reciente para publicarse la última en Instagram.
         self.assertEqual(gen.call_count, 2)
         self.assertEqual(guardar.call_count, 2)
         # delay only between actual calls (once)
         sleep.assert_called_once_with(60)
-        self.assertEqual(guardados[0]["newsletter"]["section"], "destacada")
-        self.assertEqual(guardados[1]["newsletter"]["news_id"], "n3")
-        self.assertEqual(guardados[1]["ids_noticias"], ["n3", "c1", "c2"])
+        self.assertEqual(gen.call_args_list[0].kwargs["ids"], ["n3", "c1", "c2"])
+        self.assertEqual(gen.call_args_list[1].kwargs["ids"], ["n1", "a1"])
+        self.assertEqual(guardados[0]["newsletter"]["news_id"], "n3")
+        self.assertEqual(guardados[0]["newsletter"]["section"], "internacional")
+        self.assertEqual(guardados[0]["ids_noticias"], ["n3", "c1", "c2"])
+        self.assertEqual(guardados[1]["newsletter"]["news_id"], "n1")
+        self.assertEqual(guardados[1]["newsletter"]["section"], "destacada")
 
 
 if __name__ == "__main__":
