@@ -5,6 +5,7 @@ from datetime import datetime
 from topic import Topic
 from providers import analizar as analizar_con_proveedor
 from providers.modelos import MODELOS
+from instagram.hashtags import texto_con_hashtags
 from utils import (
     cargar_noticias,
     cargar_tags,
@@ -221,10 +222,13 @@ else:
             if url:
                 st.markdown(f"[Abrir noticia original]({url})")
             with st.expander("Leer cuerpo de la noticia"):
+                cuerpo = noticia.get("body") or noticia.get("content") or "Sin cuerpo disponible."
                 st.write(
-                    noticia.get("body")
-                    or noticia.get("content")
-                    or "Sin cuerpo disponible."
+                    texto_con_hashtags(
+                        cuerpo,
+                        noticia,
+                        diccionario_tags=st.session_state.get("tags_disponibles"),
+                    )
                 )
 
         if st.session_state[clave_checkbox]:

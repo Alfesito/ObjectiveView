@@ -10,18 +10,25 @@ Ese comando ya la incluye:
 ```shell
 ./scripts/run_newsletter_pipeline.sh \
   --agent daily-news-editor \
-  --toon-url "https://.../corpus.toon" \
+  --toon-url "https://raw.githubusercontent.com/Alfesito/ES-News-Topics/refs/heads/main/data/noticias_24h.toon" \
   --opencode-timeout-seconds 1800 \
   --model "Openai GPT oss 120b" \
   --delay-seconds 60 \
   --force \
+  --instagram \
   --push
+```
+
+Opciones útiles de Instagram en el pipeline:
+```shell
+./scripts/run_newsletter_pipeline.sh --html Newsletters/data/2026-12-14-13-28.html --skip-generation --instagram-dry-run
+./scripts/run_newsletter_pipeline.sh --html Newsletters/data/2026-12-14-13-28.html --skip-generation --instagram
 ```
 
 Para ejecutarla manualmente (solo Instagram, sin regenerar newsletter/análisis):
 ``` shell
-python -m src.publicar_instagram --dry-run   # ver qué publicaría
-python -m src.publicar_instagram             # publicar pendientes
+python -m src.instagram.publicar_instagram --dry-run   # ver qué publicaría
+python -m src.instagram.publicar_instagram             # publicar pendientes
 ```
 
 ## Qué permite hacer
@@ -38,6 +45,7 @@ python -m src.publicar_instagram             # publicar pendientes
 - Descargar el resultado del análisis en formato JSON.
 - Consultar, exportar y eliminar análisis del histórico local.
 - Publicar automáticamente en Instagram los artículos nuevos analizados (una publicación por artículo), usando la imagen del periódico y un pie con resumen breve + enlace a `https://elpanoramax.com`.
+- Añadir hashtags al final de cada noticia en la app: usa los `tags` de la noticia y, si no tiene, busca coincidencias en el `body` usando el diccionario de tags.
 
 Los proveedores implementados en el código actual son Gemini y Groq. La arquitectura separa los adaptadores de proveedor para facilitar la incorporación futura de otros servicios.
 
@@ -67,10 +75,14 @@ ObjectiveView/
 │   │   ├── groq.py
 │   │   ├── http.py
 │   │   └── modelos.py
+│   ├── instagram/
+│   │   ├── __init__.py
+│   │   ├── hashtags.py
+│   │   ├── publicar_instagram.py
+│   │   └── publishing.py
 │   ├── app.py
-│   ├── instagram.py
 │   ├── procesar_newsletter.py
-│   ├── publicar_instagram.py
+│   ├── publicar_instagram.py   # shim de compatibilidad
 │   ├── topic.py
 │   ├── utils.py
 │   └── visualization_utils.py

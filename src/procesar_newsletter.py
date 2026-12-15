@@ -211,6 +211,8 @@ def ejecutar(
     hacer_push: bool = False,
     delay_seconds: int = 60,
     force: bool = False,
+    publicar_instagram: bool = False,
+    instagram_dry_run: bool = False,
 ) -> int:
     ruta_html = Path(html_path)
     if not ruta_html.is_absolute():
@@ -293,18 +295,26 @@ def ejecutar(
     eliminados = eliminar_analisis_antiguos(dias=7)
     print(f"   Eliminados: {eliminados}")
 
-    print("7) Publicando artículos pendientes en Instagram...")
-    try:
-        resumen_ig = publicar_pendientes_en_instagram(noticias=noticias)
-        print(
-            "   Instagram: "
-            f"procesados={resumen_ig['procesados']}, "
-            f"publicados={resumen_ig['publicados']}, "
-            f"fallidos={resumen_ig['fallidos']}, "
-            f"sin_imagen={resumen_ig['sin_imagen']}"
-        )
-    except Exception as e:
-        print(f"   AVISO: no se pudo completar la publicación en Instagram: {e}")
+    if publicar_instagram:
+        modo = " (dry-run)" if instagram_dry_run else ""
+        print(f"7) Publicando artículos pendientes en Instagram{modo}...")
+        try:
+            resumen_ig = publicar_pendientes_en_instagram(
+                noticias=noticias,
+                dry_run=instagram_dry_run,
+            )
+            print(
+                "   Instagram: "
+                f"procesados={resumen_ig['procesados']}, "
+                f"publicados={resumen_ig['publicados']}, "
+                f"fallidos={resumen_ig['fallidos']}, "
+                f"sin_imagen={resumen_ig['sin_imagen']}, "
+                f"omitidos_dry_run={resumen_ig.get('omitidos_dry_run', 0)}"
+            )
+        except Exception as e:
+            print(f"   AVISO: no se pudo completar la publicación en Instagram: {e}")
+    else:
+        print("7) Publicación en Instagram omitida (usa --instagram para activarla).")
 
     print("8) Preparando commit/push de artefactos...")
     target = "data/analisis_noticias.json"
@@ -364,6 +374,16 @@ def main(argv: Optional[List[str]] = None) -> int:
         action="store_true",
         help="Hace git push tras el commit (opcional).",
     )
+    parser.add_argument(
+        "--instagram",
+        action="store_true",
+        help="Publica en Instagram los análisis pendientes después de guardar el histórico.",
+    )
+    parser.add_argument(
+        "--instagram-dry-run",
+        action="store_true",
+        help="Muestra qué se publicaría en Instagram sin publicar (implica --instagram).",
+    )
     args = parser.parse_args(argv)
 
     try:
@@ -373,6 +393,8 @@ def main(argv: Optional[List[str]] = None) -> int:
             hacer_push=args.push,
             delay_seconds=args.delay_seconds,
             force=args.force,
+            publicar_instagram=args.instagram or args.instagram_dry_run,
+            instagram_dry_run=args.instagram_dry_run,
         )
     except Exception as e:
         print(f"ERROR: {e}", file=sys.stderr)

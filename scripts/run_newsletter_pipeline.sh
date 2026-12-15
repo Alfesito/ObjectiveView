@@ -18,6 +18,8 @@ Opciones:
   --opencode-timeout-seconds N   Timeout para OpenCode; al vencer mata el proceso/grupo (default: 1800, 0=sin timeout).
   --push                         Hace commit y push en el postproceso.
   --force                        Regenera análisis aunque ya existan.
+  --instagram                    Publica en Instagram los análisis pendientes tras el postproceso.
+  --instagram-dry-run            Simula la publicación en Instagram (no publica).
   --skip-generation              No llama a OpenCode; requiere --html.
   --dry-run                      Muestra las acciones sin ejecutarlas.
   -h, --help                     Muestra esta ayuda.
@@ -29,7 +31,7 @@ Variables de entorno útiles:
   NEWS_TOON_URL              URL del corpus TOON (puede venir de config/.env).
 
 Ejemplo:
-  ./scripts/run_newsletter_pipeline.sh --push
+  ./scripts/run_newsletter_pipeline.sh --push --instagram
 EOF
 }
 
@@ -51,6 +53,8 @@ TOON_URL="${NEWS_TOON_URL:-}"
 HTML_PATH=""
 DO_PUSH=0
 FORCE=0
+DO_INSTAGRAM=0
+INSTAGRAM_DRY_RUN=0
 SKIP_GENERATION=0
 DRY_RUN=0
 OPENCODE_TIMEOUT_SECONDS="${OPENCODE_TIMEOUT_SECONDS:-1800}"
@@ -87,6 +91,15 @@ while [[ $# -gt 0 ]]; do
       ;;
     --force)
       FORCE=1
+      shift
+      ;;
+    --instagram)
+      DO_INSTAGRAM=1
+      shift
+      ;;
+    --instagram-dry-run)
+      DO_INSTAGRAM=1
+      INSTAGRAM_DRY_RUN=1
       shift
       ;;
     --skip-generation)
@@ -241,9 +254,16 @@ if [[ ! -f "$ROOT_DIR/$HTML_PATH" && "$DRY_RUN" -eq 0 ]]; then
 fi
 
 echo "==> Postprocesando newsletter (análisis por noticia)"
-echo "    HTML:   $HTML_PATH"
-echo "    Modelo: $MODEL"
-echo "    Delay:  ${DELAY_SECONDS}s"
+echo "    HTML:      $HTML_PATH"
+echo "    Modelo:    $MODEL"
+echo "    Delay:     ${DELAY_SECONDS}s"
+if [[ "$INSTAGRAM_DRY_RUN" -eq 1 ]]; then
+  echo "    Instagram: dry-run"
+elif [[ "$DO_INSTAGRAM" -eq 1 ]]; then
+  echo "    Instagram: activado"
+else
+  echo "    Instagram: omitido"
+fi
 
 POST_CMD=("$PYTHON_BIN" -m src.procesar_newsletter --html "$HTML_PATH" --modelo "$MODEL" --delay-seconds "$DELAY_SECONDS")
 if [[ "$DO_PUSH" -eq 1 ]]; then
@@ -251,6 +271,11 @@ if [[ "$DO_PUSH" -eq 1 ]]; then
 fi
 if [[ "$FORCE" -eq 1 ]]; then
   POST_CMD+=(--force)
+fi
+if [[ "$INSTAGRAM_DRY_RUN" -eq 1 ]]; then
+  POST_CMD+=(--instagram-dry-run)
+elif [[ "$DO_INSTAGRAM" -eq 1 ]]; then
+  POST_CMD+=(--instagram)
 fi
 
 if [[ "$DRY_RUN" -eq 1 ]]; then

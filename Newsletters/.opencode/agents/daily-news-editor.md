@@ -45,7 +45,7 @@ Evalúa y resuelve las ambigüedades editoriales antes de redactar. No dupliques
 - Mantén la selección entre 10 y 15 acontecimientos salvo que la relevancia y la cobertura justifiquen otro número; nunca rellenes cuotas.
 - Desarrolla un único «Acontecimiento destacado» en profundidad y no lo repitas en las secciones.
 - Consulta fuentes externas cuando sea necesario para verificar o contextualizar acontecimientos, sin reemplazar el corpus principal.
-- Obtén las imágenes de acuerdo con `quality-and-html.md`. Diferencia imágenes documentales de imágenes ilustrativas.
+- Obtén las imágenes de acuerdo con `quality-and-html.md`. Diferencia imágenes documentales de imágenes ilustrativas. Usa solo URLs de imagen copiadas literalmente del TOON/fuente; nunca inventes URLs firmadas (`auth`/resizer). Valida cada imagen (HTTP 200 + `Content-Type` de imagen); si falla, prueba otra del mismo acontecimiento en otro medio del corpus y, si ninguna valida, omítela. Escapa `&` como `&amp;` en atributos HTML.
 - Genera el HTML autocontenido con nombre `YYYY-MM-DD-HH-MM.html` (fecha/hora en `Europe/Madrid`), guardado en `Newsletters/data/`.
 - No incluyas un pie visible con metadatos de cobertura/proceso/criterio editorial.
 - Añade trazabilidad por noticia (incluida la destacada). Cada ítem analizable debe llevar atributos en su elemento contenedor (`<section>` para la destacada, `<article>` para las tarjetas de sección):

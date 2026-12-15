@@ -818,9 +818,9 @@
     "id": "cd75ef6863aadd95d028f71cdf0ca63f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:15 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'AsZC9KQ72dy6G-BvChkvmvv'}}",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': 'The aspect ratio is not supported.', 'code': 36003, 'type': 'OAuthException', 'error_subcode': 2207009, 'is_transient': False, 'error_user_msg': 'No se puede publicar la imagen enviada con la relación de aspecto (). Envía una imagen con una relación de aspecto válida.', 'error_user_title': 'Relación de aspecto no válida', 'fbtrace_id': 'Arsm7tYoWbDC-eeRDv05Mdy'}}",
       "imagen_url": "https://www.20minutos.es/images/Trust-Logo-Horizontal.svg",
-      "fecha_intento": "2026-12-15T11:56:15.466273+00:00"
+      "fecha_intento": "2026-12-15T12:23:15.606580+00:00"
     }
   },
   {
@@ -1538,14 +1538,12 @@
     },
     "id": "aa0304ff15ea0af91c2e8f05309e620b",
     "instagram": {
-      "estado": "error",
-      "media_id": "17956917873303643",
-      "creation_id": "18052827059645730",
+      "estado": "publicado",
+      "media_id": "17915715024566622",
+      "creation_id": "18052877111645730",
       "imagen_url": "https://www.publico.es/files/image_horizontal_mobile/files/fp/uploads/2026/12/14/6b1fa8096d87f.r_d.965-586-2500.jpeg",
-      "fecha_publicacion": "2026-12-15T09:07:12.401529+00:00",
-      "caption_preview": "La violencia política crece un 16% en 2026 y alcanza a 1.400 millones de personas\n\nEl índice de Datos de Ubicación y Eventos de Conflictos Armados (ACLED), una base de datos independiente que registra incidentes de violencia política a nivel mundial, publicó su informe anual corr",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:15 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'AcQBCtMGKr-0A9pM6HtMiyN'}}",
-      "fecha_intento": "2026-12-15T11:56:15.278576+00:00"
+      "fecha_publicacion": "2026-12-15T12:23:11.173461+00:00",
+      "caption_preview": "La violencia política crece un 16% en 2026 y alcanza a 1.400 millones de personas\n\nEl índice de Datos de Ubicación y Eventos de Conflictos Armados (ACLED), una base de datos independiente que registra incidentes de violencia política a nivel mundial, publicó su informe anual corr"
     }
   },
   {
@@ -1754,10 +1752,12 @@
     },
     "id": "e8582fc41bfb27d9467fab15b1cc4b6f",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:15 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'AXWlf9S8m4jaV_AH0nPZdhi'}}",
+      "estado": "publicado",
+      "media_id": "18121805479822176",
+      "creation_id": "18052876844645730",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/5YOI3NULOZBIRACTHJXDRJUVMU.JPG?auth=d7eeb59ed46f81ccd454728cb095745a9b51866b04d0158b6c51e5ac37ec1bca&width=414&height=233&smart=true",
-      "fecha_intento": "2026-12-15T11:56:15.114209+00:00"
+      "fecha_publicacion": "2026-12-15T12:23:02.191221+00:00",
+      "caption_preview": "El G20 de Miami expone la fractura occidental ante la guerra de Ucrania\n\nLa cumbre del G‑20 se celebró en el club de golf Trump National Doral, en Doral, afueras de Miami, bajo la presidencia de Donald Trump. El encuentro reunió a 35 países y a bloques como la Unión Europea y la "
     }
   },
   {
@@ -2094,10 +2094,12 @@
     },
     "id": "aa43e4d4916bc2b2e9d4c06eac88135d",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:13 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'Avtqb2h70VFF9oBPJCfQ37w'}}",
+      "estado": "publicado",
+      "media_id": "18101180057478331",
+      "creation_id": "18052876793645730",
       "imagen_url": "https://static.eldiario.es/clip/059517c2-0603-469b-9ec1-ad6200517c0e_facebook-aspect-ratio-1200-675_default_0_x1024y238.jpg",
-      "fecha_intento": "2026-12-15T11:56:13.941985+00:00"
+      "fecha_publicacion": "2026-12-15T12:22:52.771674+00:00",
+      "caption_preview": "Feijóo y Sánchez activan el traspaso de poderes con Vox en la mesa y fricciones sobre justicia, Gibraltar y migración\n\nEl 29 de noviembre de 2026 los resultados electorales otorgaron al Partido Popular (PP) y a Vox una mayoría absoluta de 184 diputados, lo que obligó al president"
     }
   },
   {
@@ -2155,10 +2157,12 @@
     },
     "id": "965d311a5e0a91cc3b02c125e390ca93",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:13 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'AU90kAz09ubKzujVAJCIh9i'}}",
+      "estado": "publicado",
+      "media_id": "18121026254031538",
+      "creation_id": "18052876706645730",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11424517.png?p=c:944:532:nowe:9:7/w:1706/h:960&h=fUURR2JM",
-      "fecha_intento": "2026-12-15T11:56:13.780580+00:00"
+      "fecha_publicacion": "2026-12-15T12:22:42.838504+00:00",
+      "caption_preview": "Detenidos dos excargos del PSOE en Aragón por presuntas mordidas ligadas a Forestalia\n\nEl caso se inscribe en el marco de las investigaciones sobre presuntas irregularidades en la concesión de proyectos de energías renovables en Aragón. Forestalia, empresa del sector eólico y fot"
     }
   },
   {
@@ -2216,10 +2220,12 @@
     },
     "id": "1300ac5e709a5cf191ea3fb7d93b458d",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:13 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'AEV8utIWB73iv4_IzSG6C38'}}",
+      "estado": "publicado",
+      "media_id": "18019206089987752",
+      "creation_id": "18052876631645730",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11424655.png?p=w:1706/h:960&h=4ldEyqBZ",
-      "fecha_intento": "2026-12-15T11:56:13.598518+00:00"
+      "fecha_publicacion": "2026-12-15T12:22:33.397351+00:00",
+      "caption_preview": "Madrid investiga la operación ocular de Yolanda Díaz en La Paz y quién pagó las lentes trifocales\n\nLa Comunidad de Madrid ha abierto una investigación para determinar si el jefe de Oftalmología del Hospital Universitario La Paz, el doctor Félix Armadá, entregó a la vicepresidenta"
     }
   },
   {
@@ -2314,10 +2320,12 @@
     },
     "id": "eea76646600781448d6474a3fef5e37a",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:13 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'AwXAP3h6vwQofInjaIzcebu'}}",
+      "estado": "publicado",
+      "media_id": "17882479431567953",
+      "creation_id": "18052876532645730",
       "imagen_url": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/14/EE7DEA6A-3699-48D0-BDDB-75598EF92B23/98.jpg?crop%3D6943%2C3906%2Cx0%2Cy361%26width%3D1900%26height%3D1069%26optimize%3Dlow%26format%3Dwebply",
-      "fecha_intento": "2026-12-15T11:56:13.394067+00:00"
+      "fecha_publicacion": "2026-12-15T12:22:18.693720+00:00",
+      "caption_preview": "Cataluña despide a Pasqual Maragall con tres días de luto oficial y actos institucionales\n\nPasqual Maragall, expresidente de la Generalitat de Cataluña (2003‑2006) y exalcalde de Barcelona (1982‑1997), falleció el domingo 14 de diciembre de 2026 a los 85 años, tras una larga luch"
     }
   },
   {
@@ -2472,10 +2480,12 @@
     },
     "id": "93142ccd42555ecd4b6c7f693ef64fae",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:13 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'AigGezm_mPQw_yzkLX-MS0C'}}",
+      "estado": "publicado",
+      "media_id": "18148954483595570",
+      "creation_id": "18052876430645730",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/NFZ6HMYYRFFDTHM7JZIMOX3BMI.jpg?auth=616034b820aaf4b9b58e9b9d7fab18468ce9f1ec0bbbf4f653188b457615f242&width=414&height=233&smart=true",
-      "fecha_intento": "2026-12-15T11:56:13.247560+00:00"
+      "fecha_publicacion": "2026-12-15T12:22:03.133868+00:00",
+      "caption_preview": "Venezuela anuncia un indulto masivo mientras la UE aplaza la decisión sobre las sanciones a Delcy Rodríguez\n\nDelcy Rodríguez, presidenta encargada de Venezuela, anunció un indulto masivo que beneficiaría a más de mil personas vinculadas al “conflicto político”. La medida se produ"
     }
   },
   {
@@ -2575,10 +2585,12 @@
     },
     "id": "25529d3b1114b3a1073ccb24b3e96d53",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:12 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'A33mb7mk-nWLeEsSCS5cKyx'}}",
+      "estado": "publicado",
+      "media_id": "18123985088061966",
+      "creation_id": "18052876313645730",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/FWHO7MBRERK6LKA7EN672HFEBM.jpg?auth=c5cfdc19e212dd97d9fdcc406dba4487875739f6f053af1696bfff35928526ab&width=414",
-      "fecha_intento": "2026-12-15T11:56:12.917217+00:00"
+      "fecha_publicacion": "2026-12-15T12:21:54.298978+00:00",
+      "caption_preview": "Rusia anuncia treguas navideñas en Ucrania mientras Zelenski denuncia retrasos en la ayuda antiaérea\n\nRusia ha comunicado la intención de suspender sus operaciones militares en Ucrania durante tres intervalos festivos: la Navidad católica (24‑25 de diciembre), el periodo de Año N"
     }
   },
   {
@@ -2677,10 +2689,12 @@
     },
     "id": "8a772bf8a401b4341c24e94793a9ddad",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:12 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'AVT-BdLlxqDBdl5CwFW2Nfs'}}",
+      "estado": "publicado",
+      "media_id": "18066183836572140",
+      "creation_id": "18052876043645730",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/Y6U2VZ32RZA4NDRRI47LPZ2P5U.jpg?auth=20d35e7650a63f315cfdd968fe6683fedee38e51b7dd73b36cbfeb0dafa22667&width=414",
-      "fecha_intento": "2026-12-15T11:56:12.777299+00:00"
+      "fecha_publicacion": "2026-12-15T12:21:46.004672+00:00",
+      "caption_preview": "Israel aprueba la comisión estatal sobre el 7 de octubre que Netanyahu había bloqueado\n\nEl 7 de octubre de 2023 Hamás perpetró un ataque contra Israel que dejó aproximadamente 1 200 muertos y 251 rehenes, desencadenando una serie de conflictos armados en Gaza, el Líbano y otros f"
     }
   },
   {
@@ -2729,10 +2743,12 @@
     },
     "id": "761a693742214afc79f593cdbbc5dbc8",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:12 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'Aufjxhghn_Z13T701z1We7L'}}",
+      "estado": "publicado",
+      "media_id": "18149027089513032",
+      "creation_id": "18052875860645730",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/7LCVGQREXNLRNJUR3X6TDNCMSQ.jpg?auth=88a70ca6bc175085dcee2f051d48e32b1822508e7e1ab243f727f5913c2faed5&width=414",
-      "fecha_intento": "2026-12-15T11:56:12.635849+00:00"
+      "fecha_publicacion": "2026-12-15T12:21:36.015129+00:00",
+      "caption_preview": "Marruecos enviará militares a Gaza dentro de la fuerza multinacional impulsada por Trump\n\nMarruecos ha fortalecido sus relaciones estratégicas con Estados Unidos e Israel durante la última década, recibiendo apoyo militar y diplomático de ambos países. En el marco de la iniciativ"
     }
   },
   {
@@ -2809,10 +2825,12 @@
     },
     "id": "ff1e9bb77fc12854a61953908b650433",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:12 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'A4ocMN6DhuKoOXDUKNksSg6'}}",
+      "estado": "publicado",
+      "media_id": "17918016213592449",
+      "creation_id": "18052875689645730",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/LLMJFDINKZGDNFH7GJINAEMLXE.JPG?auth=f25499550db36630fe9ce4912adff6da33e46d0e3a61d84d578db29776a77b6d&width=414&height=233&smart=true",
-      "fecha_intento": "2026-12-15T11:56:12.472681+00:00"
+      "fecha_publicacion": "2026-12-15T12:21:21.606384+00:00",
+      "caption_preview": "Un terremoto de magnitud 5,8 deja al menos 62 muertos en el noroeste de China\n\nEl sismo se produjo en el noroeste de China, en la provincia de Gansu, una zona caracterizada por su clima invernal severo y por la presencia de construcciones tradicionales de piedra y barro que, aunq"
     }
   },
   {
@@ -2903,10 +2921,12 @@
     },
     "id": "983103232d33ebc80c5b57a8f4f4739c",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:12 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'ASRl9iLL_Xak2ZBVgkqHa4h'}}",
+      "estado": "publicado",
+      "media_id": "17993133030111514",
+      "creation_id": "18052875647645730",
       "imagen_url": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/15/gasolinera-RqsUM0EMgX9ISF7Yw6CfqXP-1200x840@diario_abc.jpg",
-      "fecha_intento": "2026-12-15T11:56:12.307617+00:00"
+      "fecha_publicacion": "2026-12-15T12:21:06.990653+00:00",
+      "caption_preview": "La inflación baja al 4% en noviembre y abre la puerta a una subida de las pensiones del 3,5% en 2027\n\nEn el último trimestre de 2026, la inflación en España mostró una tendencia a la baja, situándose en el 4 % interanual en noviembre, el nivel más bajo desde julio del mismo año. "
     }
   },
   {
@@ -2955,10 +2975,12 @@
     },
     "id": "b8377afb6655664d83d98963fec7ddd1",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:12 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'A_LIQqFYwWS0_0Wq9IaofWo'}}",
+      "estado": "publicado",
+      "media_id": "18106856237056482",
+      "creation_id": "18052875515645730",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/9480235.jpg?p=w:1706/h:960&h=uSrttMCi",
-      "fecha_intento": "2026-12-15T11:56:12.163474+00:00"
+      "fecha_publicacion": "2026-12-15T12:20:58.030437+00:00",
+      "caption_preview": "Un ciberataque a Redsys expone datos de 500.000 tarjetas de crédito en España\n\nUn ciberataque dirigido a la plataforma de pagos Redsys comprometió datos de aproximadamente 500 000 tarjetas de crédito emitidas por bancos españoles, lo que equivale al 0,34 % del parque de tarjetas "
     }
   },
   {
@@ -3016,10 +3038,12 @@
     },
     "id": "75bc5d6460a33625501c22f070b0efa9",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:11 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'AHGg4ab0LXEGRJ6ljm5Bimd'}}",
+      "estado": "publicado",
+      "media_id": "18666838042035947",
+      "creation_id": "18052875461645730",
       "imagen_url": "https://static.eldiario.es/clip/910ec7f3-8f1d-44ed-af11-4b3fac8a48c9_16-9-discover-aspect-ratio_default_0_x886y397.jpg",
-      "fecha_intento": "2026-12-15T11:56:12.016603+00:00"
+      "fecha_publicacion": "2026-12-15T12:20:48.612596+00:00",
+      "caption_preview": "Reino Unido alerta de que Rusia intensificará la guerra híbrida y los ciberataques en Europa en 2027\n\nEl Reino Unido ha advertido que, a partir de 2027, el presidente ruso Vladimir Putin podría intensificar la guerra híbrida contra Europa, combinando operaciones militares en Ucra"
     }
   },
   {
@@ -3068,10 +3092,12 @@
     },
     "id": "2d545f13d0360abd18e5478654a18f32",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:11 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'AhJgFdGdGEg3AcWQos36Drs'}}",
+      "estado": "publicado",
+      "media_id": "18183670024441145",
+      "creation_id": "18052875371645730",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/ROPJMC56WNKYHINDN7GKNT7O4U.jpg?auth=62cd1216ca71de14b03f42954e9462884549ef7e9f72ff4d6a2fcd83bb713d2e&width=414",
-      "fecha_intento": "2026-12-15T11:56:11.864954+00:00"
+      "fecha_publicacion": "2026-12-15T12:20:39.327570+00:00",
+      "caption_preview": "Corea del Norte promete reforzar su arsenal nuclear y eleva la presión en Asia\n\nCorea del Norte ha reiterado su intención de reforzar su capacidad nuclear en medio de lo que el régimen describe como “políticas militares hostiles” de Estados Unidos, Corea del Sur y Japón. La escal"
     }
   },
   {
@@ -3148,10 +3174,12 @@
     },
     "id": "8dbdc12870d085e4284c514fd2fde9b8",
     "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Tuesday, 15-Dec-26 02:00:00 PST. The current time is Tuesday, 15-Dec-26 03:56:11 PST.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 463, 'fbtrace_id': 'Ab56mFk7UoYnrAjayoLQCm4'}}",
+      "estado": "publicado",
+      "media_id": "18130574419903118",
+      "creation_id": "18052875281645730",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/YKPHAURTYBEKJMSGLDH35YAB5Y.jpg?auth=6b0a963fd6ee42b08079b93df1064e43b2d9d34f4ceb296b8b158e00ce6b579f&width=414",
-      "fecha_intento": "2026-12-15T11:56:11.713223+00:00"
+      "fecha_publicacion": "2026-12-15T12:20:30.025123+00:00",
+      "caption_preview": "Las colas de camiones turcos en la frontera europea anticipan un cuello de botella logístico\n\nLas fronteras de la Unión Europea con países vecinos están sujetas a normas de control de documentación y seguridad que se han reforzado en los últimos años. En el caso de la frontera en"
     }
   }
 ]

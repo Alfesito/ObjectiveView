@@ -50,7 +50,7 @@ No uses fuentes externas, decorativas o distintas por sección.
 ### Estructura editorial
 
 - Usa un fondo exterior antracita y un contenedor central marfil de aproximadamente 700–740 px.
-- Mantén una columna principal. Dentro de las tarjetas puede haber una composición horizontal imagen/texto en proporción aproximada 32/68.
+- Mantén una columna principal. Dentro de las tarjetas, el titular va a ancho completo y, debajo, la imagen se alinea a la izquierda (aprox. 32–38% del ancho, con `max-width`) para que el texto del cuerpo fluya a su alrededor; no uses una composición rígida en dos columnas separadas.
 - La cabecera debe incluir marca, nombre del informe, fecha y ventana temporal.
 - Presenta **solo** un «Acontecimiento destacado» como tarjeta oscura principal, con desarrollo completo (qué ha ocurrido, contexto, por qué importa, consecuencias/escenarios y fuentes). No lo repitas como tarjeta en las secciones.
 - Las demás noticias van en tarjetas claras dentro de sus secciones.
@@ -64,7 +64,7 @@ No uses fuentes externas, decorativas o distintas por sección.
 
 Usa siempre el mismo conjunto de clases en todos los HTML generados (puedes omitir las que no apliquen en un informe concreto, pero no inventes nombres alternativos para los mismos roles):
 
-- Layout: `wrap` (fondo exterior), `container` (contenedor central), `pad` (padding lateral responsive), `stack` (columna que se apila en móvil), `divider` (separador fino).
+- Layout: `wrap` (fondo exterior), `container` (contenedor central), `pad` (padding lateral responsive), `stack` (columna que se apila en móvil), `divider` (separador fino), `photo-float` (contenedor de imagen y pie flotado a la izquierda; en móvil pasa a ancho completo).
 - Texto/metadatos: `meta` (metadatos/pie), `kicker` (etiqueta pequeña de sección/bloque), `section-title` (título de sección), `headline` (titular de acontecimiento), `body-text` (párrafo de cuerpo), `sources` (línea de fuentes), `caption` (pie de foto).
 - Tarjetas: `card` (tarjeta de acontecimiento).
 
@@ -74,21 +74,25 @@ Mantén los estilos en línea como fuente principal; las clases se usan para coh
 
 - Prioriza imágenes originales asociadas a los artículos.
 - Intenta incluir una imagen relevante por sección cuando exista una opción adecuada y verificable; no añadas imágenes para completar una cuota.
+- Usa **solo** URLs de imagen copiadas literalmente del TOON/fuente o de la página original de la noticia; **nunca** construyas URLs de resizer firmadas ni inventes parámetros (`auth`, hashes, rutas derivadas, etc.).
+- Antes de insertar una imagen, valida la URL: debe responder `HTTP 200` y devolver `Content-Type` de imagen (`image/*`). Si devuelve `403/404`, redirección a HTML/login, expira o no es imagen, descártala.
+- Si la imagen falla la validación, prueba otra imagen del **mismo acontecimiento** procedente de otro medio presente en el corpus. Si ninguna candidata válida existe, omite la imagen.
 - No presentes una imagen ilustrativa como si documentara el acontecimiento real.
-- Añade un pie de imagen breve y enlace a la fuente.
+- Añade un pie de imagen breve y crédito/fuente coherente con la imagen realmente usada; no reutilices el pie o crédito de una imagen distinta.
 - Si no puedes obtener una imagen adecuada, omítela.
 - No generes imágenes ficticias de personas, lugares o sucesos reales.
+- En atributos HTML (`src`, etc.) escapa `&` como `&amp;`.
 
 ## Requisitos del HTML
 
 - Guarda un único archivo `.html` con nombre `YYYY-MM-DD-HH-MM.html`, usando la fecha/hora de `Europe/Madrid`.
-- El texto debe estar justificado y ajustando el texto alrededor de la imagen.
+- Coloca el titular de cada tarjeta antes de la imagen. La imagen va debajo del titular; el texto del cuerpo debe ir justificado (`text-align: justify`) y ajustarse alrededor de la imagen (por ejemplo, imagen/contenedor de foto con `align="left"` y `float:left`, y un `clear:both` antes de la línea de fuentes).
 - Incluye `<!doctype html>`, `<html lang="es">`, UTF-8 y diseño adaptable a móvil.
 - Usa `<header>`, `<main>`, `<section>` y `<footer>`, con títulos navegables.
 - Utiliza CSS sencillo y autocontenido, compatible con clientes de correo.
 - Mantén una maquetación de una sola columna, legible en Gmail, Outlook y navegadores.
 - Usa tablas HTML de presentación (`role="presentation"`), estilos en línea y, como máximo, un bloque `<style>` con una media query móvil.
-- En móvil, las columnas de imagen y texto deben apilarse cuando el cliente admita media queries.
+- En móvil, la imagen/contenedor flotado (`photo-float`) debe pasar a ancho completo (`float:none; width:100%; max-width:100%`) y apilarse sobre el texto cuando el cliente admita media queries.
 - No uses JavaScript, formularios, iframes, SVG complejo, fuentes web, hojas de estilo externas, `display:grid`, `flexbox`, `position:absolute` ni fondos con imágenes.
 - Conserva enlaces directos `https://` a las publicaciones originales.
 - Usa imágenes con URL absoluta `https://`.

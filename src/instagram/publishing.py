@@ -24,9 +24,10 @@ from src.utils import (
     inicializar_almacenamiento,
     obtener_id_noticia,
 )
+from .hashtags import formatear_hashtags, obtener_hashtags_noticia
 
 load_dotenv()
-load_dotenv(Path(__file__).resolve().parent.parent / "config" / ".env")
+load_dotenv(Path(__file__).resolve().parents[2] / "config" / ".env")
 
 GRAPH_API_VERSION = os.getenv("INSTAGRAM_GRAPH_API_VERSION", "v21.0")
 GRAPH_API_HOST = os.getenv("INSTAGRAM_GRAPH_API_HOST", "https://graph.instagram.com")
@@ -87,11 +88,16 @@ def _extraer_parrafo_resumen(analisis: Dict[str, Any]) -> str:
     return texto
 
 
-def construir_caption(analisis: Dict[str, Any]) -> str:
+def construir_caption(analisis: Dict[str, Any], hashtags: Optional[List[str]] = None) -> str:
     tema = _normalizar_espacios(str(analisis.get("tema") or "Noticia"))
     resumen = _extraer_parrafo_resumen(analisis)
     pie = f"Más información: {ELPANORAMAX_URL}"
-    caption = f"{tema}\n\n{resumen}\n\n{pie}"
+    bloque_hashtags = formatear_hashtags(hashtags or [])
+
+    partes = [tema, "", resumen, "", pie]
+    if bloque_hashtags:
+        partes.extend(["", bloque_hashtags])
+    caption = "\n".join(partes)
 
     if len(caption) <= MAX_CAPTION_LENGTH:
         return caption
@@ -99,10 +105,16 @@ def construir_caption(analisis: Dict[str, Any]) -> str:
     # Recortar resumen para respetar el límite de Instagram.
     base = f"{tema}\n\n"
     suffix = f"\n\n{pie}"
+    if bloque_hashtags:
+        suffix = f"{suffix}\n\n{bloque_hashtags}"
     disponible = MAX_CAPTION_LENGTH - len(base) - len(suffix) - 3
     if disponible < 40:
-        # caso extremo: priorizar tema + enlace
+        # caso extremo: priorizar tema + enlace (+ hashtags si caben)
         corto = f"{tema}\n\n{pie}"
+        if bloque_hashtags:
+            corto_con_tags = f"{corto}\n\n{bloque_hashtags}"
+            if len(corto_con_tags) <= MAX_CAPTION_LENGTH:
+                return corto_con_tags
         return corto[:MAX_CAPTION_LENGTH]
     resumen_recortado = resumen[:disponible].rsplit(" ", 1)[0].strip() or resumen[:disponible]
     return f"{base}{resumen_recortado}...{suffix}"
@@ -388,7 +400,28 @@ def publicar_pendientes_en_instagram(
             print(f"   [instagram] OMITIDO sin imagen: {tema}")
             continue
 
-        caption = construir_caption(analisis)
+        noticia_principal = None
+        if indice_noticias:
+            candidatos_ids: List[str] = []
+            newsletter = analisis.get("newsletter")
+            if isinstance(newsletter, dict):
+                nid = newsletter.get("news_id")
+                if isinstance(nid, str) and nid.strip():
+                    candidatos_ids.append(nid.strip())
+            ids = analisis.get("ids_noticias")
+            if isinstance(ids, list):
+                for item in ids:
+                    if isinstance(item, str) and item.strip() and item.strip() not in candidatos_ids:
+                        candidatos_ids.append(item.strip())
+            for nid in candidatos_ids:
+                noticia_principal = indice_noticias.get(nid)
+                if isinstance(noticia_principal, dict):
+                    break
+            else:
+                noticia_principal = None
+
+        hashtags = obtener_hashtags_noticia(noticia_principal) if isinstance(noticia_principal, dict) else []
+        caption = construir_caption(analisis, hashtags=hashtags)
         if dry_run:
             omitidos += 1
             print(f"   [instagram] DRY-RUN publicaría: {tema}")
