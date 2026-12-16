@@ -16,7 +16,7 @@
 
 ## Identidad visual y composición
 
-El HTML debe adoptar una presentación editorial sobria, cálida y contemporánea, inspirada en la identidad visual de El Panorama. La prioridad es la legibilidad; no reproduzcas navegación, buscadores, botones de suscripción ni filtros de una web.
+El HTML debe adoptar una presentación editorial sobria, cálida y contemporánea, inspirada en la identidad visual de El Panoramax. La prioridad es la legibilidad; no reproduzcas navegación, buscadores, botones de suscripción ni filtros de una web.
 
 ### Paleta
 
@@ -38,7 +38,7 @@ Mantén contraste suficiente. Reserva el verde azulado para enlaces, indicadores
 
 - Titulares: `Georgia, 'Times New Roman', serif`.
 - Texto, navegación, etiquetas y metadatos: `Arial, Helvetica, sans-serif`.
-- Marca «El Panorama»: sans serif en negrita, aproximadamente 21–23 px.
+- Marca «El Panoramax»: sans serif en negrita, aproximadamente 21–23 px.
 - Titular principal: Georgia, 28–32 px en escritorio y 25–28 px en móvil, con interlineado 1.12–1.2.
 - Titulares de acontecimientos: Georgia, 21–24 px en escritorio y 20–22 px en móvil, con interlineado 1.2.
 - Cuerpo: Arial, 16 px e interlineado 1.5–1.65; nunca menos de 15 px para lectura continua.

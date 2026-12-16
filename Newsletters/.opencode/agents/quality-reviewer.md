@@ -74,7 +74,7 @@ Si falta evidencia necesaria para verificar una afirmación, clasifica el punto 
 
 - Comprueba `<!doctype html>`, `lang="es"`, UTF-8 y estructura semántica.
 - Comprueba que hay una columna principal y que, cuando hay imagen, el titular va antes y la imagen queda debajo del titular con el texto justificado ajustándose a su alrededor (no en columnas rígidas).
-- Comprueba que se aplica la identidad visual de El Panorama: fondo antracita, superficies marfil, titulares Georgia y cuerpo Arial/Helvetica.
+- Comprueba que se aplica la identidad visual de El Panoramax: fondo antracita, superficies marfil, titulares Georgia y cuerpo Arial/Helvetica.
 - Comprueba tamaños, interlineado, contraste, espaciado y jerarquía visual.
 - Comprueba que el diseño no depende de una cuadrícula compleja y que las tarjetas siguen siendo legibles en móvil.
 - Comprueba que se usa la convención fija de clases CSS definida en `quality-and-html.md` (sin nombres alternativos para los mismos roles).

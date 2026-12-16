@@ -64,4 +64,4 @@ El agente principal debe conservar un dossier trazable y suficientemente detalla
 - Indicación de posibles agencias, sindicaciones o reproducciones no independientes.
 - Motivo de inclusión y, cuando sea útil, motivo de descarte de otros acontecimientos.
 
-Incluye también las métricas de cobertura y las limitaciones del corpus. No inventes información que no aparezca en las fuentes.
+No incluyas las métricas de cobertura y las limitaciones del corpus. No inventes información que no aparezca en las fuentes.
