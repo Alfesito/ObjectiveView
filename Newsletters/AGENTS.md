@@ -28,7 +28,8 @@ Este repositorio contiene la configuración de OpenCode para producir un informe
 ## Artefactos y operaciones
 
 - En ObjectiveView, el HTML del newsletter lo genera Claude Code/OpenCode con el agente `daily-news-editor` (skill `daily-news-intelligence`), guardándolo en `Newsletters/data/YYYY-MM-DD-HH-MM.html` (se sobrescribe si ya existe ese nombre).
-- Cada noticia del HTML (incluida la destacada) debe llevar trazabilidad parseable en su propio elemento (`<article>` o `<section>` según corresponda): `data-section` (`destacada`, `espana` o `internacional`), `data-news-id`, `data-news-title`, `data-news-url` y `data-source-ids` (IDs del TOON separados por comas, sin espacios innecesarios).
+- Cada noticia del HTML (incluida la destacada) debe llevar trazabilidad parseable en su propio elemento (`<article>` o `<section>` según corresponda): `data-section` (`destacada`, `espana` o `internacional`), `data-news-id`, `data-news-title`, `data-news-url` (URL de la fuente original), `data-source-ids` (IDs del TOON separados por comas, sin espacios innecesarios) y `data-elpanoramax-url` (permalink en El Panoramax: `https://elpanoramax.com/analisis/<slug>/`, donde `<slug>` se deriva del `data-news-title` en minúsculas, sin tildes, con espacios/puntuación como guiones).
+- Cada tarjeta debe incluir un enlace visible a su permalink de El Panoramax (por ejemplo al final de la línea de fuentes: `El Panoramax`).
 - No se usan bloques globales de IDs por sección. La trazabilidad va por noticia.
 - Después de generar el HTML, ejecutar el postprocesador Python para validar IDs contra el TOON, crear **un análisis por noticia** en `data/analisis_noticias.json`, limpiar históricos >7 días y (opcional) hacer commit/push.
 - El postprocesador debe ser reanudable: si un análisis por noticia ya existe, lo omite; entre llamadas al modelo espera un retardo configurable (por defecto 60s) y reintenta ante 429.

@@ -37,6 +37,28 @@ class ProcesarNewsletterTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "formato antiguo"):
             pn._extraer_items_noticias(html)
 
+    def test_inyecta_url_elpanoramax_en_html_idempotente(self):
+        html = """
+<html><body>
+<article class="card" data-section="espana" data-news-id="n2" data-news-title="España 1" data-news-url="https://example.com/n2" data-source-ids="n2,b1">
+  <h2>España 1</h2>
+  <p class="sources" style="margin:10px 0 0 0;"><span>Fuentes:</span> <a href="https://example.com/n2">Medio</a></p>
+</article>
+</body></html>
+"""
+        items = pn._extraer_items_noticias(html)
+        actualizado, cambios = pn._inyectar_urls_elpanoramax_en_html(html, items)
+        self.assertGreater(cambios, 0)
+        self.assertIn('data-elpanoramax-url="https://elpanoramax.com/analisis/espana-1/"', actualizado)
+        self.assertIn('href="https://elpanoramax.com/analisis/espana-1/"', actualizado)
+        self.assertIn('>El Panoramax</a>', actualizado)
+        # no toca la URL original de la fuente
+        self.assertIn('data-news-url="https://example.com/n2"', actualizado)
+
+        actualizado2, cambios2 = pn._inyectar_urls_elpanoramax_en_html(actualizado, items)
+        self.assertEqual(cambios2, 0)
+        self.assertEqual(actualizado2, actualizado)
+
     def test_ejecutar_genera_por_noticia_y_omite_existentes(self):
         noticias = [
             {"id": "n1", "title": "N1", "url": "u1", "newspaper": "A", "date": "2026-01-01"},
@@ -63,6 +85,7 @@ class ProcesarNewsletterTests(unittest.TestCase):
             }
 
         with patch.object(pn, "_leer_html", return_value=HTML_EJEMPLO), \
+             patch.object(pn, "_escribir_texto_atomico") as escribir_html, \
              patch.object(pn, "cargar_noticias_toon", return_value=noticias), \
              patch.object(pn, "buscar_analisis_por_titulo", side_effect=fake_buscar), \
              patch.object(pn, "generar_analisis_por_ids", side_effect=fake_generar) as gen, \
@@ -96,9 +119,15 @@ class ProcesarNewsletterTests(unittest.TestCase):
         self.assertEqual(gen.call_args_list[1].kwargs["ids"], ["n1", "a1"])
         self.assertEqual(guardados[0]["newsletter"]["news_id"], "n3")
         self.assertEqual(guardados[0]["newsletter"]["section"], "internacional")
+        self.assertEqual(guardados[0]["newsletter"]["elpanoramax_url"], "https://elpanoramax.com/analisis/inter-1/")
         self.assertEqual(guardados[0]["ids_noticias"], ["n3", "c1", "c2"])
         self.assertEqual(guardados[1]["newsletter"]["news_id"], "n1")
         self.assertEqual(guardados[1]["newsletter"]["section"], "destacada")
+        self.assertEqual(guardados[1]["newsletter"]["elpanoramax_url"], "https://elpanoramax.com/analisis/destacada/")
+        escribir_html.assert_called_once()
+        html_guardado = escribir_html.call_args.args[1]
+        self.assertIn('data-elpanoramax-url="https://elpanoramax.com/analisis/destacada/"', html_guardado)
+        self.assertIn('data-elpanoramax-url="https://elpanoramax.com/analisis/inter-1/"', html_guardado)
 
 
 if __name__ == "__main__":

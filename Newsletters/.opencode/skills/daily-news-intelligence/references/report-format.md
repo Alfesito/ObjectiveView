@@ -10,7 +10,7 @@ El informe debe:
 
 ## Metadatos de trazabilidad
 
-Cada noticia del informe (incluida la destacada) debe incluir trazabilidad en su propio elemento HTML mediante atributos `data-*`: `data-section`, `data-news-id`, `data-news-title`, `data-news-url` y `data-source-ids`. Los `data-source-ids` son los IDs reales del campo `id` del corpus TOON que respaldan esa noticia, separados por comas. Ver el formato exacto en `quality-and-html.md`.
+Cada noticia del informe (incluida la destacada) debe incluir trazabilidad en su propio elemento HTML mediante atributos `data-*`: `data-section`, `data-news-id`, `data-news-title`, `data-news-url`, `data-elpanoramax-url` y `data-source-ids`. Los `data-source-ids` son los IDs reales del campo `id` del corpus TOON que respaldan esa noticia, separados por comas. `data-elpanoramax-url` es el permalink propio de la noticia en El Panoramax. Ver el formato exacto en `quality-and-html.md`.
 
 ## Secciones
 

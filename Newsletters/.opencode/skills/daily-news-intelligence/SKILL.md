@@ -73,7 +73,8 @@ Si no se puede ejecutar la revisión independiente, indícalo en la respuesta de
 ### 5. Generar y entregar el HTML
 
 - Guarda el informe como un único HTML autocontenido en `Newsletters/data/` con nombre `YYYY-MM-DD-HH-MM.html`, usando fecha/hora en `Europe/Madrid`.
-- Añade trazabilidad por noticia (incluida la destacada) con atributos `data-section`, `data-news-id`, `data-news-title`, `data-news-url` y `data-source-ids` en cada ítem analizable. Los `data-source-ids` deben ser IDs reales del TOON, separados por comas.
+- Añade trazabilidad por noticia (incluida la destacada) con atributos `data-section`, `data-news-id`, `data-news-title`, `data-news-url` (fuente original), `data-elpanoramax-url` (permalink en El Panoramax) y `data-source-ids` en cada ítem analizable. Los `data-source-ids` deben ser IDs reales del TOON, separados por comas.
+- Incluye un enlace visible por noticia a su permalink de El Panoramax.
 - No uses bloques globales de IDs por sección.
 - Respeta los requisitos de `quality-and-html.md` si existe.
 - Devuelve la ruta al fichero generado y un resumen breve de cobertura y revisión.

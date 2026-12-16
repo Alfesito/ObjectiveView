@@ -57,7 +57,7 @@ No uses fuentes externas, decorativas o distintas por sección.
 - Separa las secciones con título serif, etiqueta pequeña y divisor fino.
 - Usa tarjetas para acontecimientos completos, no para cada párrafo.
 - Integra cada acontecimiento en dos a cuatro párrafos naturales; no repitas mecánicamente las etiquetas «Qué ha ocurrido», «Contexto», «Por qué importa» y «Posibles consecuencias».
-- Coloca las fuentes al final de cada tarjeta, en una línea diferenciada.
+- Coloca las fuentes al final de cada tarjeta, en una línea diferenciada. Incluye también el permalink de El Panoramax de la noticia (enlace visible: `El Panoramax`).
 - No incluyas un pie visible con metadatos de cobertura, proceso o criterio editorial. La trazabilidad para análisis se incluye como atributos `data-*` en cada noticia (incluida la destacada), no como bloque global visible.
 
 ### Clases CSS (convención fija)
@@ -107,12 +107,15 @@ Mantén los estilos en línea como fuente principal; las clases se usan para coh
   data-news-id="f7hkFY"
   data-news-title="Reino Unido atribuye a Rusia una campaña de interferencia"
   data-news-url="https://ejemplo.test/noticia"
+  data-elpanoramax-url="https://elpanoramax.com/analisis/reino-unido-atribuye-a-rusia-una-campana-de-interferencia/"
   data-source-ids="f7hkFY,nrI6dC,6xlB8L">
   ...
+  <p class="sources">... · <a href="https://elpanoramax.com/analisis/reino-unido-atribuye-a-rusia-una-campana-de-interferencia/">El Panoramax</a></p>
 </article>
 ```
 
 - Para la destacada, usa el mismo patrón en su contenedor principal (`<section ...>` o el elemento que corresponda), con `data-section="destacada"` (o la sección editorial que se haya decidido, siempre de forma explícita).
+- `data-news-url` es la URL de la fuente original; `data-elpanoramax-url` es el permalink propio en El Panoramax (slug derivado del titular: minúsculas, sin tildes, separadores no alfanuméricos como `-`).
 - `data-source-ids` debe contener solo IDs reales del campo `id` del corpus TOON que respaldan esa noticia, separados por comas, sin duplicados ni espacios innecesarios.
 - No uses bloques globales `analysis-news-ids-important/espana/international`.
 
@@ -128,6 +131,7 @@ Comprueba como mínimo:
 - Uso consistente de la convención fija de clases CSS (sin nombres alternativos para los mismos roles).
 - Un único «Acontecimiento destacado» desarrollado en profundidad, sin repetición en secciones.
 - Ausencia de pie visible con metadatos de cobertura/proceso/criterio editorial.
-- Trazabilidad por noticia presente en cada ítem (incluida la destacada): `data-section`, `data-news-id`, `data-news-title`, `data-news-url`, `data-source-ids` con IDs reales del corpus.
+- Trazabilidad por noticia presente en cada ítem (incluida la destacada): `data-section`, `data-news-id`, `data-news-title`, `data-news-url`, `data-elpanoramax-url`, `data-source-ids` con IDs reales del corpus.
+- Cada noticia incluye enlace visible al permalink de El Panoramax.
 - Ausencia de bloques globales antiguos `analysis-news-ids-*`.
 - Nombre del archivo con la fecha/hora correcta de `Europe/Madrid`.

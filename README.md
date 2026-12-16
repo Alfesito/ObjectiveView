@@ -44,7 +44,7 @@ python -m src.instagram.publicar_instagram             # publicar pendientes
 - Consultar una síntesis estructurada, las estadísticas y los artículos agrupados por medio.
 - Descargar el resultado del análisis en formato JSON.
 - Consultar, exportar y eliminar análisis del histórico local.
-- Publicar automáticamente en Instagram los artículos nuevos analizados (una publicación por artículo), usando la imagen del periódico y un pie con resumen breve + enlace a `https://elpanoramax.com`.
+- Publicar automáticamente en Instagram los artículos nuevos analizados (una publicación por artículo), usando la imagen del periódico y un pie con resumen breve + enlace al artículo en `https://elpanoramax.com/analisis/<slug>/`.
 - Añadir hashtags al final de cada noticia en la app: usa los `tags` de la noticia y, si no tiene, busca coincidencias en el `body` usando el diccionario de tags.
 
 Los proveedores implementados en el código actual son Gemini y Groq. La arquitectura separa los adaptadores de proveedor para facilitar la incorporación futura de otros servicios.
@@ -250,7 +250,7 @@ Al finalizar el postproceso del newsletter, la aplicación publica automáticame
 
 - **Una publicación por artículo/análisis**.
 - Usa la **URL de imagen original del periódico** como `image_url` (no descarga ni sube la imagen).
-- El pie de foto incluye el titular, **un párrafo muy resumido** de la noticia y el enlace `https://elpanoramax.com`.
+- El pie de foto incluye el titular, **un párrafo muy resumido** de la noticia y el enlace al permalink del artículo en El Panoramax (`https://elpanoramax.com/analisis/<slug>/`, derivado del titular).
 - Evita duplicados: si un registro ya tiene `instagram.estado = "publicado"` con `media_id`, no se vuelve a publicar.
 - Si falta la imagen o Instagram rechaza la URL, se registra el error en el JSON y continúa con el siguiente artículo.
 - El estado de publicación se guarda en el propio `data/analisis_noticias.json`.

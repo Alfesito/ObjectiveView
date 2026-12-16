@@ -26,9 +26,30 @@ TAGS_JSON_URL = os.getenv("TAGS_JSON_URL") or (
 ANALISIS_FILE = Path(__file__).resolve().parent.parent / "data" / "analisis_noticias.json"
 
 
+ELPANORAMAX_BASE_URL = "https://elpanoramax.com"
+
+
 def _normalizar_tema(tema):
     """Normaliza el nombre de un tema para comparar registros sin duplicarlos."""
     return tema.strip().casefold() if isinstance(tema, str) else ""
+
+
+def slugify_titulo(titulo):
+    """Convierte un título en un slug URL-safe (minúsculas, sin tildes, guiones)."""
+    texto = unicodedata.normalize("NFKD", titulo or "")
+    texto = texto.encode("ascii", "ignore").decode("ascii")
+    texto = texto.lower()
+    texto = re.sub(r"[^a-z0-9]+", "-", texto)
+    return texto.strip("-")
+
+
+def url_noticia_elpanoramax(titulo, base_url=ELPANORAMAX_BASE_URL):
+    """Devuelve el permalink de la noticia en El Panoramax a partir del título."""
+    slug = slugify_titulo(titulo)
+    base = (base_url or ELPANORAMAX_BASE_URL).rstrip("/")
+    if not slug:
+        return base
+    return f"{base}/analisis/{slug}/"
 
 
 def _parse_fecha_analisis(valor):

@@ -18,11 +18,13 @@ from pathlib import Path
 
 from src.utils import (
     ANALISIS_FILE,
+    ELPANORAMAX_BASE_URL,
     _escribir_json_atomico,
     _leer_archivo_analisis,
     cargar_noticias_toon,
     inicializar_almacenamiento,
     obtener_id_noticia,
+    url_noticia_elpanoramax,
 )
 from .hashtags import formatear_hashtags, obtener_hashtags_noticia
 
@@ -31,7 +33,7 @@ load_dotenv(Path(__file__).resolve().parents[2] / "config" / ".env")
 
 GRAPH_API_VERSION = os.getenv("INSTAGRAM_GRAPH_API_VERSION", "v21.0")
 GRAPH_API_HOST = os.getenv("INSTAGRAM_GRAPH_API_HOST", "https://graph.instagram.com")
-ELPANORAMAX_URL = "https://elpanoramax.com"
+ELPANORAMAX_URL = ELPANORAMAX_BASE_URL
 MAX_CAPTION_LENGTH = 2200
 MAX_RESUMEN_CHARS = 700
 
@@ -91,7 +93,8 @@ def _extraer_parrafo_resumen(analisis: Dict[str, Any]) -> str:
 def construir_caption(analisis: Dict[str, Any], hashtags: Optional[List[str]] = None) -> str:
     tema = _normalizar_espacios(str(analisis.get("tema") or "Noticia"))
     resumen = _extraer_parrafo_resumen(analisis)
-    pie = f"Más información: {ELPANORAMAX_URL}"
+    enlace_noticia = url_noticia_elpanoramax(tema)
+    pie = f"Más información: {enlace_noticia}"
     bloque_hashtags = formatear_hashtags(hashtags or [])
 
     partes = [tema, "", resumen, "", pie]
@@ -435,6 +438,7 @@ def publicar_pendientes_en_instagram(
                 "media_id": resultado["media_id"],
                 "creation_id": resultado["creation_id"],
                 "imagen_url": image_url,
+                "elpanoramax_url": url_noticia_elpanoramax(tema),
                 "fecha_publicacion": datetime.now(timezone.utc).isoformat(),
                 "caption_preview": caption[:280],
             }

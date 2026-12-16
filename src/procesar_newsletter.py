@@ -24,6 +24,7 @@ from src.utils import (
     eliminar_analisis_antiguos,
     guardar_analisis,
     obtener_id_noticia,
+    url_noticia_elpanoramax,
 )
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -64,6 +65,138 @@ def _extraer_fecha_newsletter(ruta: Path) -> str:
     if m:
         return m.group(1)
     return ruta.stem
+
+
+def _slugify_para_attr(texto: str) -> str:
+    # Solo para comparar/inyectar de forma segura en atributos HTML.
+    return html_lib.escape(texto or "", quote=True)
+
+
+def _inyectar_urls_elpanoramax_en_html(html: str, items: List[Dict[str, Any]]) -> Tuple[str, int]:
+    """Inyecta data-elpanoramax-url y un enlace visible por noticia (idempotente).
+
+    Devuelve (html_actualizado, numero_de_cambios).
+    """
+    if not items:
+        return html, 0
+
+    urls_por_clave: Dict[Tuple[str, str], str] = {}
+    for item in items:
+        clave = (str(item.get("section") or ""), str(item.get("news_id") or ""))
+        urls_por_clave[clave] = url_noticia_elpanoramax(str(item.get("news_title") or ""))
+
+    cambios = 0
+
+    # 1) Inyectar atributo data-elpanoramax-url en la etiqueta del ítem.
+    tag_replacements: List[Tuple[int, int, str]] = []
+    for match in _TAG_RE.finditer(html):
+        attrs = _parse_attrs(match.group(2))
+        source_ids = _extraer_ids_csv(attrs.get("data-source-ids", ""))
+        if not source_ids:
+            continue
+        section = (attrs.get("data-section") or "").strip().lower()
+        news_id = (attrs.get("data-news-id") or source_ids[0]).strip()
+        clave = (section, news_id)
+        url = urls_por_clave.get(clave)
+        if not url:
+            # Fallback por news_id sin sección (defensivo).
+            for (sec, nid), candidate in urls_por_clave.items():
+                if nid == news_id:
+                    url = candidate
+                    break
+        if not url:
+            continue
+        if (attrs.get("data-elpanoramax-url") or "").strip() == url:
+            continue
+        if "data-elpanoramax-url" in attrs:
+            # Actualizar valor existente distinto.
+            nuevo_tag = re.sub(
+                r"""(data-elpanoramax-url\s*=\s*)(?:"[^"]*"|'[^']*')""",
+                rf'\1"{_slugify_para_attr(url)}"',
+                match.group(0),
+                count=1,
+                flags=re.IGNORECASE,
+            )
+        else:
+            # Insertar antes del cierre de la etiqueta de apertura.
+            nuevo_tag = match.group(0)[:-1] + f' data-elpanoramax-url="{_slugify_para_attr(url)}"' + match.group(0)[-1]
+        if nuevo_tag != match.group(0):
+            tag_replacements.append((match.start(), match.end(), nuevo_tag))
+
+    for start, end, nuevo in reversed(tag_replacements):
+        html = html[:start] + nuevo + html[end:]
+        cambios += 1
+
+    # 2) Inyectar enlace visible en la línea de fuentes de cada tarjeta (best-effort).
+    #    Buscamos por data-news-id para acotar la tarjeta y luego su párrafo de fuentes.
+    for item in items:
+        news_id = str(item.get("news_id") or "").strip()
+        section = str(item.get("section") or "").strip().lower()
+        if not news_id:
+            continue
+        url = url_noticia_elpanoramax(str(item.get("news_title") or ""))
+        escaped_url = _slugify_para_attr(url)
+        # Localizar la etiqueta del ítem.
+        tag_pattern = re.compile(
+            r"""<(article|section)\b[^>]*\bdata-news-id\s*=\s*["']""" + re.escape(news_id) + r"""["'][^>]*>""",
+            re.IGNORECASE,
+        )
+        tag_match = tag_pattern.search(html)
+        if not tag_match:
+            continue
+        # Si hay varias noticias con mismo id (no debería), preferimos la de la sección.
+        if section:
+            tag_pattern_sec = re.compile(
+                r"""<(article|section)\b[^>]*\bdata-section\s*=\s*["']""" + re.escape(section) + r"""["'][^>]*\bdata-news-id\s*=\s*["']""" + re.escape(news_id) + r"""["'][^>]*>""",
+                re.IGNORECASE,
+            )
+            m2 = tag_pattern_sec.search(html)
+            if not m2:
+                # intentar orden inverso de atributos
+                tag_pattern_sec2 = re.compile(
+                    r"""<(article|section)\b[^>]*\bdata-news-id\s*=\s*["']""" + re.escape(news_id) + r"""["'][^>]*\bdata-section\s*=\s*["']""" + re.escape(section) + r"""["'][^>]*>""",
+                    re.IGNORECASE,
+                )
+                m2 = tag_pattern_sec2.search(html)
+            if m2:
+                tag_match = m2
+
+        tag_name = tag_match.group(1).lower()
+        # Limitar búsqueda al interior de la tarjeta.
+        close_match = re.search(rf"</{tag_name}\s*>", html[tag_match.end():], re.IGNORECASE)
+        if not close_match:
+            continue
+        card_end = tag_match.end() + close_match.start()
+        card_html = html[tag_match.start():card_end]
+
+        if escaped_url in card_html and ">El Panoramax</a>" in card_html:
+            # Ya hay enlace visible en la tarjeta.
+            continue
+
+        # Buscar el párrafo de fuentes dentro de la tarjeta.
+        sources_match = None
+        for m in re.finditer(r"""<p\b[^>]*\bclass\s*=\s*["'][^"']*\bsources\b[^"']*["'][^>]*>.*?</p>""", card_html, re.IGNORECASE | re.DOTALL):
+            sources_match = m
+        if not sources_match:
+            continue
+
+        link_html = f' · <a href="{escaped_url}" style="color:#167D68;text-decoration:underline;">El Panoramax</a>'
+        old_p = sources_match.group(0)
+        if old_p.rstrip().lower().endswith("</p>"):
+            # Insertar antes del </p> final.
+            insert_at = old_p.lower().rfind("</p>")
+            new_p = old_p[:insert_at] + link_html + old_p[insert_at:]
+        else:
+            continue
+        if new_p == old_p:
+            continue
+
+        abs_start = tag_match.start() + sources_match.start()
+        abs_end = tag_match.start() + sources_match.end()
+        html = html[:abs_start] + new_p + html[abs_end:]
+        cambios += 1
+
+    return html, cambios
 
 
 def _parse_attrs(attr_text: str) -> Dict[str, str]:
@@ -205,6 +338,18 @@ def _esperar_entre_llamadas(segundos: int) -> None:
         time.sleep(segundos)
 
 
+def _escribir_texto_atomico(ruta: Path, contenido: str) -> None:
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    tmp = ruta.with_suffix(ruta.suffix + ".tmp")
+    try:
+        tmp.write_text(contenido, encoding="utf-8")
+        tmp.replace(ruta)
+    except Exception:
+        if tmp.exists():
+            tmp.unlink()
+        raise
+
+
 def ejecutar(
     html_path: str,
     modelo: str,
@@ -227,6 +372,14 @@ def ejecutar(
     print(f"   Fecha newsletter: {newsletter_fecha}")
 
     items = _extraer_items_noticias(html)
+    html_actualizado, cambios_html = _inyectar_urls_elpanoramax_en_html(html, items)
+    if cambios_html > 0:
+        _escribir_texto_atomico(ruta_html, html_actualizado)
+        html = html_actualizado
+        print(f"   HTML actualizado con URLs de El Panoramax ({cambios_html} cambios).")
+    else:
+        print("   HTML ya contiene URLs de El Panoramax.")
+
     print(f"2) Noticias detectadas: {len(items)}")
     for idx, item in enumerate(items, start=1):
         print(
@@ -285,6 +438,7 @@ def ejecutar(
             "news_id": item["news_id"],
             "news_title": item["news_title"],
             "news_url": item["news_url"],
+            "elpanoramax_url": url_noticia_elpanoramax(item["news_title"]),
         }
 
         accion, total_historico = guardar_analisis(analisis)

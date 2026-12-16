@@ -52,8 +52,10 @@ Evalúa y resuelve las ambigüedades editoriales antes de redactar. No dupliques
   - `data-section="destacada|espana|internacional"`
   - `data-news-id="<id principal>"`
   - `data-news-title="<titular editorial>"`
-  - `data-news-url="<url principal>"`
+  - `data-news-url="<url principal de la fuente original>"`
+  - `data-elpanoramax-url="https://elpanoramax.com/analisis/<slug>/"` (permalink propio; `<slug>` derivado del titular editorial: minúsculas, sin tildes/ñ normalizada a ASCII, separadores no alfanuméricos como `-`)
   - `data-source-ids="id1,id2,id3"` (IDs reales del campo `id` del TOON que respaldan esa noticia; solo IDs usados, separados por comas, sin espacios innecesarios, sin duplicados; máximo razonable 30)
+- Incluye en cada tarjeta un enlace visible al permalink de El Panoramax (por ejemplo al final de la línea de fuentes: `· <a href="https://elpanoramax.com/analisis/<slug>/">El Panoramax</a>`).
 - No uses bloques globales de IDs por sección. La trazabilidad se declara en cada noticia.
 - La destacada también debe incluir estos atributos para que el postprocesador pueda generar su análisis individual.
 
