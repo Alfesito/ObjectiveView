@@ -1,5 +1,1491 @@
 [
   {
+    "tema": "La Fiscalía Europea acorrala a Buxadé y registra la sede de Vox por el uso de fondos comunitarios",
+    "fecha_analisis": "2026-12-18T08:43:17.257754",
+    "secciones": {
+      "contexto": "El caso que afecta a Vox se inscribe dentro de una serie de investigaciones de la Fiscalía Europea (EPPO) sobre el uso de fondos comunitarios por parte de partidos y eurodiputados. Ya habían sido objeto de escrutinio figuras como Marine Le Pen, Nigel Farage o François Bayrou por supuestas irregularidades en la remuneración de asistentes parlamentarios. En este marco, la Fiscalía Europea ha abierto una causa contra el partido español Vox y, concretamente, contra su jefe de delegación en la Eurocámara, el eurodiputado Jorge Buxadé, por presuntos delitos de fraude al presupuesto de la Unión Europea, malversación de fondos públicos y falsedad documental vinculados a la contratación de asistentes locales.",
+      "desarrollo": "La investigación se centra en una serie de contratos de asistentes locales que, aunque están vinculados a los eurodiputados de Vox, son pagados por la empresa Majer Consulting y, según la Fiscalía, podrían haber sido utilizados para financiar actividades del partido en España. La EPPO solicitó al Parlamento Europeo el levantamiento de la inmunidad parlamentaria de Buxadé y de otros tres eurodiputados (Arno Bausemer, Petr Bystron y Tomasz Froelich) para permitir la práctica de diligencias penales. En cumplimiento de esa solicitud, la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional se personó en la sede nacional de Vox, situada en la calle Bambú de Madrid, el jueves 12 de diciembre de 2026. Durante aproximadamente diez horas, los agentes requirieron documentación relativa a los contratos, cotizaciones a la Seguridad Social, justificantes de transferencias bancarias y nóminas, y volcaron correos electrónicos de al menos dos trabajadores del partido. La actuación se realizó bajo autorización judicial del juez de garantías de la Audiencia Nacional, Ismael Moreno.  \n\nVox ha manifestado sorpresa y ha calificado la intervención como una “campaña de persecución política” y, en palabras de sus dirigentes, como el “coletazo final del sanchismo”. El propio Buxadé ha negado que se haya producido un registro material, describiendo la presencia de la UDEF como un “requerimiento documental” sin aperturas de cajones ni incautación de objetos. Asimismo, ha defendido la legalidad de los contratos, argumentando que los asistentes locales trabajan para Vox en Europa y que la investigación persigue interferir en las negociaciones de gobierno entre Vox y el PP.",
+      "cronologia": "- 2025: La EPPO abre una investigación preliminar sobre la contratación de asesores de los eurodiputados de Vox.  \n- 15 de dic 2026: La presidenta del Parlamento Europeo, Roberta Metsola, anuncia la solicitud de levantamiento de la inmunidad parlamentaria de Jorge Buxadé y de otros tres eurodiputados.  \n- 12 de dic 2026 (jueves, antes de las 9 h): La UDEF llega a la sede de Vox en Madrid y comienza la toma de documentos.  \n- 12 de dic 2026 (19:30 h): Los agentes abandonan la sede tras completar la recopilación de la documentación solicitada.  \n- 13 de dic 2026: Buxadé y representantes de Vox emiten declaraciones públicas negando la existencia de un registro y calificando la medida de “circo” político.",
+      "situacion_actual": "A 16 de dic 2026, la solicitud de la EPPO para levantar la inmunidad de Buxadé y de los demás eurodiputados sigue pendiente de votación en el Pleno de la Eurocámara. Mientras tanto, la documentación recabada por la UDEF está bajo custodia de la Fiscalía Europea, que continúa analizando los contratos y los correos electrónicos obtenidos. Vox mantiene su postura de colaboración formal, pero insiste en la legalidad de los contratos y denuncia una persecución política vinculada al proceso de transición de gobierno en España. No se ha anunciado formalmente la presentación de cargos penales.",
+      "perspectivas_informativas": "El procedimiento de levantamiento de inmunidad es rutinario en el marco de la EPPO y, de aprobarse, permitiría a la Fiscalía avanzar con la instrucción penal contra Buxadé y los demás implicados. La experiencia de casos anteriores (Le Pen, Farage, Bayrou) muestra que la EPPO puede llegar a conclusiones que conllevan sanciones económicas o, en casos graves, procesos judiciales en los tribunales nacionales. La atención mediática se ha intensificado por la coincidencia del operativo con las negociaciones para la formación de gobierno entre Vox y el PP, lo que podría traducirse en un mayor escrutinio político y en la utilización del caso como argumento en el debate parlamentario. La defensa de Vox se apoya en la ausencia de pruebas de desvío efectivo de fondos y en la interpretación de los contratos como legítimos dentro del marco de la normativa europea sobre asistentes parlamentarios.",
+      "cuestiones_pendientes": "- La votación del Pleno de la Eurocámara sobre el levantamiento de la inmunidad de los cuatro eurodiputados.  \n- El resultado del análisis de la documentación recabada: si se confirma la existencia de irregularidades en la facturación o en la ejecución de los contratos.  \n- La posible apertura de procedimientos penales contra Buxadé y, eventualmente, contra la empresa Majer Consulting.  \n- La respuesta de otras instituciones europeas y de la Audiencia Nacional ante eventuales acusaciones de falsedad documental o malversación.  \n- El impacto del caso en las negociaciones de gobierno en España y en la percepción pública de Vox como partido."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 3,
+        "urls": [
+          "https://www.20minutos.es/internacional/precedente-le-pen-rol-los-asesores-un-posible-fraude-con-fondos-ue-las-claves-caso-que-salpica-vox-bruselas_7074618_0.html",
+          "https://www.20minutos.es/nacional/udef-abandona-sede-vox-tras-diez-horas-diligencias-por-investigacion-sobre-jorge-buxade_7075040_0.html",
+          "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 4,
+        "urls": [
+          "https://www.elespanol.com/reportajes/20261218/revisionista-holocausto-fotografos-abascal-asistentes-vox-fiscalia-investiga-buxade/1003744498938_0.html",
+          "https://www.elespanol.com/espana/politica/20261217/udef-entra-sede-vox-pedir-fiscalia-europea-investigar-buxade-contratos-asistentes/1003744497945_0.html",
+          "https://www.elespanol.com/espana/politica/20261217/udef-registra-bambu-pos-pagos-asesores-buxade-vox-ve-coletazo-final-sanchismo/1003744499194_0.html",
+          "https://www.elespanol.com/espana/politica/20261218/ultima-hora-politica-directo-buxade-afirma-investigacion-pretende-interferir-negociaciones-pp-formar-gobierno/1003744499352_10.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 2,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/17/6b24432de85ece18258b45bb.html",
+          "https://www.elmundo.es/espana/2026/12/18/6b244c6b21efa0fd518b45df.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/espana/udef-requisa-correos-vox-evitar-que-eliminen-pruebas_202612186b24d239e379b114e4dfcf5d.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261218/11711349/udef-entra-sede-vox-presuntas-irregularidades-europa.html"
+        ]
+      },
+      "La Voz De Galicia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavozdegalicia.es/noticia/espana/2026/12/18/exfalangista-centro-investigacion/0003_202612G18P2994.htm"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/politica/fraude-malversacion-siete-asistentes-locales-sabe-investigacion-europea-buxade.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 15,
+      "total_medios": 9
+    },
+    "ids_noticias": [
+      "Qz3jYZ",
+      "TyPokZ",
+      "TrvPfp",
+      "UtwORr",
+      "60zxBQ",
+      "6GeYEo",
+      "uH4upy",
+      "zyb9KV",
+      "U6l5Gy",
+      "T1YBl5",
+      "x2jJJR",
+      "tRviBe",
+      "nM2MEj",
+      "cP71mt",
+      "A9caYK"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "Qz3jYZ",
+        "title": "El precedente de Le Pen, el rol de los asesores y un posible fraude con fondos de la UE: las claves del caso que salpica a Vox en Bruselas",
+        "url": "https://www.20minutos.es/internacional/precedente-le-pen-rol-los-asesores-un-posible-fraude-con-fondos-ue-las-claves-caso-que-salpica-vox-bruselas_7074618_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T06:59:28.767Z"
+      },
+      {
+        "id": "TyPokZ",
+        "title": "Le Pen, Farage, la Liga o Bayrou: otros investigados como Vox por presunto fraude con sus asesores",
+        "url": "https://www.lavanguardia.com/politica/20261218/11711349/udef-entra-sede-vox-presuntas-irregularidades-europa.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-18T06:59:04.052Z"
+      },
+      {
+        "id": "TrvPfp",
+        "title": "Jorge Buxadé, el exfalangista en el centro de la investigación a Vox",
+        "url": "https://www.lavozdegalicia.es/noticia/espana/2026/12/18/exfalangista-centro-investigacion/0003_202612G18P2994.htm",
+        "newspaper": "La Voz De Galicia",
+        "date": "2026-12-18T06:56:52.184Z"
+      },
+      {
+        "id": "UtwORr",
+        "title": "Del revisionista del Holocausto al fotógrafo de Abascal: los asistentes de Vox por los que la Fiscalía investiga a Buxadé",
+        "url": "https://www.elespanol.com/reportajes/20261218/revisionista-holocausto-fotografos-abascal-asistentes-vox-fiscalia-investiga-buxade/1003744498938_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-18T06:56:14.435Z"
+      },
+      {
+        "id": "60zxBQ",
+        "title": "Fraude, malversación y siete asistentes locales: lo que se sabe (y lo que no) de la investigación europea a Buxadé",
+        "url": "https://www.publico.es/politica/fraude-malversacion-siete-asistentes-locales-sabe-investigacion-europea-buxade.html",
+        "newspaper": "Público",
+        "date": "2026-12-18T06:55:56.642Z"
+      },
+      {
+        "id": "6GeYEo",
+        "title": "Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido",
+        "url": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html",
+        "newspaper": "El País",
+        "date": "2026-12-18T06:52:32.406Z"
+      },
+      {
+        "id": "uH4upy",
+        "title": "La UDEF registra la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por los contratos de sus asistentes",
+        "url": "https://www.elespanol.com/espana/politica/20261217/udef-entra-sede-vox-pedir-fiscalia-europea-investigar-buxade-contratos-asistentes/1003744497945_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-17T21:26:37.511Z"
+      },
+      {
+        "id": "zyb9KV",
+        "title": "La UDEF registra Bambú en pos de los pagos a los asesores de Buxadé y Vox lo ve como el \"coletazo final del sanchismo\"",
+        "url": "https://www.elespanol.com/espana/politica/20261217/udef-registra-bambu-pos-pagos-asesores-buxade-vox-ve-coletazo-final-sanchismo/1003744499194_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-17T21:26:31.991Z"
+      },
+      {
+        "id": "U6l5Gy",
+        "title": "La UDEF abandona la sede de Vox tras diez horas de diligencias por la investigación sobre Jorge Buxadé",
+        "url": "https://www.20minutos.es/nacional/udef-abandona-sede-vox-tras-diez-horas-diligencias-por-investigacion-sobre-jorge-buxade_7075040_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:17.379Z"
+      },
+      {
+        "id": "T1YBl5",
+        "title": "Jorge Buxadé niega que haya habido un registro en la sede de Vox: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\"",
+        "url": "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:14.042Z"
+      },
+      {
+        "id": "x2jJJR",
+        "title": "Buxadé responde a la investigación: \"Todos los trabajadores contratados como asistentes locales trabajan para Vox en Europa\"",
+        "url": "https://www.elmundo.es/espana/2026/12/17/6b24432de85ece18258b45bb.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-17T21:28:30.809Z"
+      },
+      {
+        "id": "tRviBe",
+        "title": "Última hora política, en directo | Buxadé afirma que la investigación contra él pretende interferir en las negociaciones con el PP para formar gobierno",
+        "url": "https://www.elespanol.com/espana/politica/20261218/ultima-hora-politica-directo-buxade-afirma-investigacion-pretende-interferir-negociaciones-pp-formar-gobierno/1003744499352_10.html",
+        "newspaper": "El Español",
+        "date": "2026-12-18T06:56:26.988Z"
+      },
+      {
+        "id": "nM2MEj",
+        "title": "El 'caso Buxadé', sin precedentes en España y con el espejo del enredo de Puigdemont",
+        "url": "https://www.elmundo.es/espana/2026/12/18/6b244c6b21efa0fd518b45df.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-18T00:59:05.083Z"
+      },
+      {
+        "id": "cP71mt",
+        "title": "La UDEF requisó los correos de Vox para evitar que se eliminen pruebas",
+        "url": "https://www.larazon.es/espana/udef-requisa-correos-vox-evitar-que-eliminen-pruebas_202612186b24d239e379b114e4dfcf5d.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-18T06:55:00.168Z"
+      },
+      {
+        "id": "A9caYK",
+        "title": "La Fiscalía Europea busca documentación en la sede de Vox por el caso de los asistentes de Buxadé",
+        "url": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-17T21:22:49.022Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "destacada",
+      "news_id": "buxade-fiscalia-europea",
+      "news_title": "La Fiscalía Europea acorrala a Buxadé y registra la sede de Vox por el uso de fondos comunitarios",
+      "news_url": "https://www.20minutos.es/internacional/precedente-le-pen-rol-los-asesores-un-posible-fraude-con-fondos-ue-las-claves-caso-que-salpica-vox-bruselas_7074618_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-fiscalia-europea-acorrala-a-buxade-y-registra-la-sede-de-vox-por-el-uso-de-fondos-comunitarios/"
+    },
+    "id": "c0a5725551ef99ad1b4eea64c12dc27b",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AOqafMAAoCN2gOhDrN0Kl7s'}}",
+      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2025/06/19/buxade.jpeg",
+      "fecha_intento": "2026-12-18T07:47:35.240007+00:00"
+    }
+  },
+  {
+    "tema": "PP y Vox aceleran la negociación de Gobierno mientras el traspaso en Moncloa arranca con reproches",
+    "fecha_analisis": "2026-12-18T08:42:13.415184",
+    "secciones": {
+      "contexto": "El Partido Popular (PP) y Vox iniciaron negociaciones para formar un Gobierno de derechas tras la victoria electoral, con el objetivo de lograr estabilidad institucional. La primera reunión de traspaso de poderes en La Moncloa, celebrada el jueves, reunió a representantes del PP, Vox y del Gobierno en funciones, encabezado por el ministro Félix Bolaños. En este encuentro surgieron tensiones por la falta de entrega de documentación prometida por el presidente Pedro Sánchez y por la ausencia de una posición clara respecto al posible indulto al ex fiscal general del Estado, Álvaro García Ortiz.",
+      "desarrollo": "Durante aproximadamente ochenta‑y‑cinco minutos, los delegados del PP y Vox expresaron su descontento por la ausencia de papeles y la falta de información sobre los ministerios, acusando al Ejecutivo de “salir de Moncloa sin un solo papel”. Reiteraron su petición de que el Consejo de Ministros, previsto para el lunes siguiente, no conceda el indulto a García Ortiz, solicitud que el ministro Bolaños no confirmó ni descartó, limitándose a recordar que indultos anteriores fueron aprobados por gobiernos de Aznar y Rajoy. La documentación solicitada, que incluía datos sobre la política exterior y la economía, fue pospuesta para entregarse el martes, día previo a la constitución de las Cortes.\n\nParalelamente, fuentes internas de ambos partidos indicaron que el 95 % de las medidas programáticas del futuro Gobierno ya están consensuadas, aunque persisten diferencias en puntos sensibles como la “remigración” y la “prioridad nacional”. Los equipos negociadores, de carácter reducido, continúan afinando los flecos de la agenda, mientras se mantiene la sintonía en los bloques principales. La presión de Vox se ha intensificado tras reproches internos sobre alianzas en Bruselas y disputas entre dirigentes regionales, pero ambos partidos emitieron un comunicado conjunto para disipar rumores de un posible estancamiento.\n\nEn el mismo día, la Unidad de Delincuencia Económica y Fiscal (UDEF) realizó una inspección en la sede de Vox para recabar documentación vinculada al caso Buxadé, una investigación sobre presunto uso irregular de fondos europeos. Esta acción se dio antes de la participación de Vox en la reunión de traspaso, subrayando la coexistencia de procesos judiciales con las negociaciones de gobierno.",
+      "cronologia": "- Jueves (fecha no especificada): Primera reunión de traspaso en La Moncloa; PP y Vox solicitan información y el indulto a García Ortiz; Bolaños evita comprometerse.\n- Lunes anterior: Pedro Sánchez prometió entregar documentación al PP; entrega pospuesta.\n- Martes siguiente: Se programó la entrega de la documentación pendiente, coincidiendo con la constitución de las Cortes.\n- Días previos: Reunión presencial entre Alberto Núñez Feijóo y Santiago Abascal para iniciar negociaciones; comunicado conjunto anunciando el inicio del proceso.\n- Simultáneamente: Operativo de la UDEF en la sede de Vox por el caso Buxadé.",
+      "situacion_actual": "El proceso de negociación avanza, con la mayor parte del programa acordado y los equipos trabajando en los detalles restantes. La documentación requerida por el PP será entregada el martes, aunque la posición del Gobierno sobre el indulto a García Ortiz sigue sin resolverse. Las tensiones entre Vox y el PP persisten en torno a la gestión de la política exterior y la “remigración”, pero ambos partidos mantienen una fachada de unidad para evitar la percepción de un estancamiento. La investigación del caso Buxadé continúa sin afectar directamente las conversaciones de investidura.",
+      "perspectivas_informativas": "Los analistas del Real Instituto Elcano anticipan que la política exterior del futuro Gobierno no experimentará rupturas significativas, aunque se esperan desafíos en la relación con Marruecos y la gestión de la polarización interna. La rapidez en la entrega de la documentación y la claridad sobre el indulto podrían influir en la percepción de transparencia y en la solidez del acuerdo. La continuidad de la investigación Buxadé podría generar presión adicional sobre Vox, pero hasta el momento no ha alterado la dinámica negociadora.",
+      "cuestiones_pendientes": "- Confirmación definitiva del Gobierno sobre la concesión o no del indulto a Álvaro García Ortiz.\n- Entrega completa y detallada de la documentación prometida sobre economía y política exterior.\n- Resolución de los puntos sensibles del programa, especialmente los relativos a la “remigración” y la política internacional.\n- Impacto de la investigación Buxadé en la posición de Vox dentro del posible pacto.\n- Definición del calendario exacto para la investidura y la toma de posesión del nuevo Ejecutivo."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 2,
+        "urls": [
+          "https://www.20minutos.es/nacional/las-primeras-imagenes-reunion-para-traspaso-poderes-que-se-celebra-moncloa_7074937_0.html",
+          "https://www.20minutos.es/nacional/real-instituto-elcano-no-preve-grandes-rupturas-politica-exterior-feijoo-le-recomienda-viajar-primero-ucrania_7074866_0.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/politica/pp-vox-ignoran-sentencia-cloacas-siguen-negociacion-investidura_1_13741280.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/espana/politica/20261218/reino-espana-va-vendido-consejo-europeo-equipo-feijoo-indignado-salir-moncloa-sin-solo-papel/1003744499136_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 3,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/17/6b244556fdddff0d728b45aa.html",
+          "https://www.elmundo.es/espana/2026/12/17/6b24517ee9cf4ade3b8b458c.html",
+          "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/espana/2026-12-18/el-pp-aisla-su-negociacion-con-vox-de-la-investigacion-del-caso-buxade.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 6,
+        "urls": [
+          "https://www.larazon.es/espana/feijoo-abascal-reunen-madrid-ponen-marcha-negociacion-formar-gobierno_202612036b11421a3ff32874f90aa167.html",
+          "https://www.larazon.es/espana/feijoo-abascal-negocian-secreto-cerrar-pacto-gobierno-navidad_202612046b1228881a01822aa0b5abfc.html",
+          "https://www.larazon.es/espana/feijoo-pone-marcha-demolicion-sanchismo-promete-gobierno-estable-perder-memoria-ocurrido_202612016b0ec56b5cb1082f89b98ca1.html",
+          "https://www.larazon.es/espana/feijoo-pone-rumbo-moncloa-revancha-olvido-levantar-alfombras_202612026b0f700d5cb1082f89b9f22b.html",
+          "https://www.larazon.es/espana/barones-posicionan-favor-que-vox-gobierno_202612026b0f7bc35cb1082f89b9f6bf.html",
+          "https://www.larazon.es/espana/feijoo-blinda-politica-exterior-pulso-abascal_202612116b1b673fecb81f0eaee8cf4a.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 14,
+      "total_medios": 6
+    },
+    "ids_noticias": [
+      "BakISt",
+      "XusIgt",
+      "aACL3q",
+      "3WFfKg",
+      "0BpYZS",
+      "54LIwl",
+      "UDrRcB",
+      "LbZpWD",
+      "wI7OGC",
+      "pdhk4O",
+      "ugqG0L",
+      "SVNSsh",
+      "jbUjX4",
+      "R7baS0"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "BakISt",
+        "title": "La reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz",
+        "url": "https://www.20minutos.es/nacional/las-primeras-imagenes-reunion-para-traspaso-poderes-que-se-celebra-moncloa_7074937_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:18.219Z"
+      },
+      {
+        "id": "XusIgt",
+        "title": "\"El Reino de España va vendido al Consejo Europeo\": el equipo de Feijóo, indignado por salir de Moncloa \"sin un solo papel\"",
+        "url": "https://www.elespanol.com/espana/politica/20261218/reino-espana-va-vendido-consejo-europeo-equipo-feijoo-indignado-salir-moncloa-sin-solo-papel/1003744499136_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-18T06:56:28.752Z"
+      },
+      {
+        "id": "aACL3q",
+        "title": "La negociación de PP y Vox avanza con \"remigración\" y \"prioridad nacional\" antes de la encrucijada de los ministerios",
+        "url": "https://www.elmundo.es/espana/2026/12/17/6b244556fdddff0d728b45aa.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-18T00:59:05.087Z"
+      },
+      {
+        "id": "3WFfKg",
+        "title": "Así fueron los 80 minutos de Vox en Moncloa: \"Ni una palabra\" en medio de bromas sobre Martín Lutero",
+        "url": "https://www.elmundo.es/espana/2026/12/17/6b24517ee9cf4ade3b8b458c.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-18T00:59:05.087Z"
+      },
+      {
+        "id": "0BpYZS",
+        "title": "El PP no plantará al Gobierno aunque indulte a García Ortiz: \"No renunciaremos a la información aunque el sanchismo dé sus últimos coletazos\"",
+        "url": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-18T00:59:05.086Z"
+      },
+      {
+        "id": "54LIwl",
+        "title": "Feijóo y Abascal se reunieron ayer en Madrid para iniciar las negociaciones y dar a España un \"Gobierno estable\"",
+        "url": "https://www.larazon.es/espana/feijoo-abascal-reunen-madrid-ponen-marcha-negociacion-formar-gobierno_202612036b11421a3ff32874f90aa167.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-18T06:55:18.638Z"
+      },
+      {
+        "id": "UDrRcB",
+        "title": "Feijóo y Abascal negocian en secreto para cerrar el pacto de Gobierno en Navidad",
+        "url": "https://www.larazon.es/espana/feijoo-abascal-negocian-secreto-cerrar-pacto-gobierno-navidad_202612046b1228881a01822aa0b5abfc.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-18T06:55:17.983Z"
+      },
+      {
+        "id": "LbZpWD",
+        "title": "Feijóo inicia la demolición del sanchismo: promete liderar un \"gobierno estable\" y pasar página sin \"perder la memoria\"",
+        "url": "https://www.larazon.es/espana/feijoo-pone-marcha-demolicion-sanchismo-promete-gobierno-estable-perder-memoria-ocurrido_202612016b0ec56b5cb1082f89b98ca1.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-18T06:55:20.050Z"
+      },
+      {
+        "id": "wI7OGC",
+        "title": "Feijóo pone rumbo a la Moncloa sin revancha ni olvido: «Va a levantar las alfombras»",
+        "url": "https://www.larazon.es/espana/feijoo-pone-rumbo-moncloa-revancha-olvido-levantar-alfombras_202612026b0f700d5cb1082f89b9f22b.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-18T06:55:19.726Z"
+      },
+      {
+        "id": "pdhk4O",
+        "title": "Los barones del PP se posicionan a favor de que Vox entre en el Gobierno",
+        "url": "https://www.larazon.es/espana/barones-posicionan-favor-que-vox-gobierno_202612026b0f7bc35cb1082f89b9f6bf.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-18T06:55:19.154Z"
+      },
+      {
+        "id": "ugqG0L",
+        "title": "Feijóo blinda la política exterior ante el pulso de Abascal",
+        "url": "https://www.larazon.es/espana/feijoo-blinda-politica-exterior-pulso-abascal_202612116b1b673fecb81f0eaee8cf4a.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-18T06:55:15.351Z"
+      },
+      {
+        "id": "SVNSsh",
+        "title": "El Real Instituto Elcano no prevé \"grandes rupturas\" en la política exterior de Feijóo y le recomienda viajar primero a Ucrania",
+        "url": "https://www.20minutos.es/nacional/real-instituto-elcano-no-preve-grandes-rupturas-politica-exterior-feijoo-le-recomienda-viajar-primero-ucrania_7074866_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:23.144Z"
+      },
+      {
+        "id": "jbUjX4",
+        "title": "El PP aísla su negociación con Vox de la investigación del ‘caso Buxadé’",
+        "url": "https://elpais.com/espana/2026-12-18/el-pp-aisla-su-negociacion-con-vox-de-la-investigacion-del-caso-buxade.html",
+        "newspaper": "El País",
+        "date": "2026-12-18T06:52:33.408Z"
+      },
+      {
+        "id": "R7baS0",
+        "title": "PP y Vox ignoran la sentencia por las cloacas y siguen con la negociación para la investidura",
+        "url": "https://www.eldiario.es/politica/pp-vox-ignoran-sentencia-cloacas-siguen-negociacion-investidura_1_13741280.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-18T06:52:12.911Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "pp-vox-traspaso-moncloa",
+      "news_title": "PP y Vox aceleran la negociación de Gobierno mientras el traspaso en Moncloa arranca con reproches",
+      "news_url": "https://www.20minutos.es/nacional/las-primeras-imagenes-reunion-para-traspaso-poderes-que-se-celebra-moncloa_7074937_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/pp-y-vox-aceleran-la-negociacion-de-gobierno-mientras-el-traspaso-en-moncloa-arranca-con-reproches/"
+    },
+    "id": "94a7a68c1c4edae58ef109fea6bc4330",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Axqvz-QmnCrH3ypKKJC2tM6'}}",
+      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/17/6b240ebb6ac663-12436368.jpeg",
+      "fecha_intento": "2026-12-18T07:47:24.674693+00:00"
+    }
+  },
+  {
+    "tema": "La sentencia de Kitchen mantiene viva la presión sobre Rajoy y deja en evidencia lagunas legales",
+    "fecha_analisis": "2026-12-18T08:41:10.535352",
+    "secciones": {
+      "contexto": "La sentencia de la Operación Kitchen, dictada por el Tribunal Supremo, confirma que la cúpula del Ministerio del Interior del primer gobierno de Mariano Rajoy orquestó una acción policial destinada a obstaculizar la investigación judicial del caso Gürtel. El fallo reconoce la existencia de un espionaje sistemático contra el extesorero del PP, Luis Bárcenas, y su familia, y condena a varios altos mandos de la Policía Nacional a penas de prisión. Al mismo tiempo, la decisión abre la puerta a una posible investigación penal contra el expresidente por falso testimonio, al desarticular su declaración exculpatoria como testigo en el proceso. La sentencia también revela lagunas legales, como la imposibilidad de retirar condecoraciones a los condenados por una norma franquista de 1964, y se inscribe en un contexto político en el que el Partido Popular intenta mitigar el impacto electoral de los escándalos de corrupción.",
+      "desarrollo": "El tribunal estableció que la “operación parapolicial” conocida como Kitchen consistió en la interceptación y el robo de documentos que evidenciaban la financiación ilícita del PP, con el objetivo de desviar la atención de la investigación de la caja B. Entre los responsables condenados se encuentran los comisarios Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo, todos ya jubilados, a quienes se les impusieron penas de prisión y multas. La sentencia también confirmó la condena a 12 años de cárcel del exministro del Interior Jorge Fernández Díaz, basándose en cuatro mensajes de texto que demostraron su implicación directa.\n\nEn el fallo se señala que la declaración de Rajoy, según la cual la operación policial buscaba investigar el dinero oculto de Bárcenas, resulta incompatible con los hechos probados. Expertos jurídicos indican que, para que se configure el delito de falso testimonio, debe demostrarse que Rajoy mintió “a conciencia” y que la información falsa fue relevante para el proceso. La penalista Cugat y el jurista Nieva subrayan la necesidad de acreditar ambos requisitos, mientras que el catedrático González Cussac considera que la investigación “podría tener recorrido”. \n\nParalelamente, la sentencia pone de manifiesto la vigencia de una ley de 1964 que impide la retirada de medallas y gratificaciones vitalicias otorgadas a los condenados, lo que ha generado un proyecto legislativo del Ministerio del Interior, incorporado al programa electoral del PSOE para 2019, con el objetivo de modificar esa normativa. \n\nLos audios inéditos de Villarejo, obtenidos por el empresario Javier Pérez Dolset, aportan testimonios de primera mano sobre las reuniones en las que se planificaron los actos de espionaje y la supresión de documentos que podrían demostrar que Rajoy percibía un sueldo mensual irregular. Estos registros han sido incorporados al sumario del caso Tándem, ampliando el alcance de la investigación. \n\nEn el plano político, el PP mostró alivio al pensar que la sentencia se publicaría después de las elecciones de noviembre, aunque la demora se explicó oficialmente por la enfermedad de la ponente del fallo. Mientras tanto, Rajoy ha manifestado que las responsabilidades políticas del caso Kitchen “ya se han sustanciado” y ha minimizado su implicación, argumentando que su salida del gobierno se debió a la moción de censura vinculada al caso Gürtel, no a Kitchen.",
+      "cronologia": "- 2009‑2011: Se lleva a cabo la Operación Kitchen, con espionaje a Bárcenas y su familia.  \n- 2013‑2017: Se desarrollan investigaciones judiciales paralelas (Gürtel, Tándem).  \n- 2018: Inicio del proceso judicial de Kitchen; se presentan pruebas, incluidos los audios de Villarejo.  \n- Julio 2019 (fecha prevista): Se esperaba la sentencia, pero se pospone por enfermedad de la ponente.  \n- Marzo 2020 (martes): El Tribunal Supremo dicta la sentencia, condenando a los tres comisarios y a Fernández Díaz, y reconociendo la existencia de la operación para torpedear la investigación de Gürtel.  \n- Posterior a la sentencia: Se abre la posibilidad de investigar a Rajoy por falso testimonio; se plantea la reforma de la ley de 1964 para retirar condecoraciones.",
+      "situacion_actual": "La sentencia es firme y mantiene las condenas a los altos mandos policiales, quienes conservan sus medallas y gratificaciones vitalicias por la normativa vigente. El proyecto de reforma legislativa para su retirada avanza en el Congreso, aunque aún no ha sido aprobado. La Fiscalía ha indicado que evaluará la apertura de una causa contra Rajoy, pero deberá probar la conciencia de falsedad y la relevancia del testimonio. Los audios de Villarejo continúan siendo analizados dentro del caso Tándem, y la opinión pública sigue dividida entre la exigencia de mayor rendición de cuentas y la defensa de la figura del expresidente por parte del PP.",
+      "perspectivas_informativas": "Se anticipa una posible investigación penal contra Rajoy, siempre que la Fiscalía logre reunir pruebas que cumplan los requisitos del delito de falso testimonio. La reforma de la ley de 1964 podría permitir la retirada de condecoraciones y la eliminación de gratificaciones, lo que constituiría un precedente en la depuración de honores públicos. Asimismo, los audios de Villarejo podrían generar nuevas diligencias sobre la cadena de mando y la implicación de otros funcionarios del interior del gobierno de 2011‑2016. En el ámbito político, el PP podría enfrentar presiones internas y externas para clarificar su posición respecto a los hechos probados y a la responsabilidad colectiva del partido.",
+      "cuestiones_pendientes": "- Aún no se ha demostrado que Rajoy mintió a conciencia ni que su testimonio fue relevante para el proceso, requisitos esenciales para el delito de falso testimonio.  \n- La legislación de 1964 sigue impidiendo la retirada de medallas a los condenados; su reforma depende de la aprobación parlamentaria.  \n- La totalidad de los documentos supuestamente destruidos o ocultos por la operación Kitchen no ha sido recuperada, lo que limita la reconstrucción completa de los hechos.  \n- La influencia de los audios de Villarejo en el caso Tándem y su posible extensión a otras investigaciones permanece por determinar.  \n- El impacto electoral y la respuesta institucional del PP ante la sentencia siguen sin resolverse de manera definitiva."
+    },
+    "medios": {
+      "El Diario": {
+        "articulos": 3,
+        "urls": [
+          "https://www.eldiario.es/politica/incognitas-hechos-sentencia-kitchen-falso-cura-inspector-morocho_1_13741926.html",
+          "https://www.eldiario.es/politica/audios-ineditos-villarejo-piden-pierdan-papeles-demuestra-rajoy-cobraba-mes-sueldo_1_13740101.html",
+          "https://www.eldiario.es/politica/regeneracion-democratica-prometia-feijoo-estrella-muro-rajoy_129_13744458.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/17/6b2430ea21efa0e90c8b459d.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/espana/2026-12-18/una-ley-franquista-impide-retirar-las-condecoraciones-a-los-tres-mandos-de-la-policia-condenados-por-kitchen.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/politica/tribunales/sentencia-kitchen-deja-abierta-posibilidad-investigar-rajoy-falso-testimonio.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 6,
+      "total_medios": 4
+    },
+    "ids_noticias": [
+      "6LzdCD",
+      "q14ZjY",
+      "NJ64Hj",
+      "Bygim8",
+      "KhNF48",
+      "hZ5Yi4"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "6LzdCD",
+        "title": "La sentencia de 'Kitchen' deja abierta la posibilidad de investigar a Rajoy por falso testimonio",
+        "url": "https://www.publico.es/politica/tribunales/sentencia-kitchen-deja-abierta-posibilidad-investigar-rajoy-falso-testimonio.html",
+        "newspaper": "Público",
+        "date": "2026-12-18T06:55:57.771Z"
+      },
+      {
+        "id": "q14ZjY",
+        "title": "Una ley franquista impide retirar las condecoraciones a los tres mandos de la Policía condenados por Kitchen",
+        "url": "https://elpais.com/espana/2026-12-18/una-ley-franquista-impide-retirar-las-condecoraciones-a-los-tres-mandos-de-la-policia-condenados-por-kitchen.html",
+        "newspaper": "El País",
+        "date": "2026-12-18T06:52:34.318Z"
+      },
+      {
+        "id": "NJ64Hj",
+        "title": "Incógnitas y hechos en la sentencia de Kitchen: del falso cura a la verdad del inspector Morocho",
+        "url": "https://www.eldiario.es/politica/incognitas-hechos-sentencia-kitchen-falso-cura-inspector-morocho_1_13741926.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-18T06:52:11.759Z"
+      },
+      {
+        "id": "Bygim8",
+        "title": "Los audios inéditos de Villarejo: “Me piden que se pierdan los papeles donde se demuestra que Rajoy cobraba cada mes un sueldo”",
+        "url": "https://www.eldiario.es/politica/audios-ineditos-villarejo-piden-pierdan-papeles-demuestra-rajoy-cobraba-mes-sueldo_1_13740101.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-18T06:52:12.344Z"
+      },
+      {
+        "id": "KhNF48",
+        "title": "La regeneración democrática que prometía Feijóo se estrella contra el muro de Rajoy",
+        "url": "https://www.eldiario.es/politica/regeneracion-democratica-prometia-feijoo-estrella-muro-rajoy_129_13744458.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-18T06:51:49.613Z"
+      },
+      {
+        "id": "hZ5Yi4",
+        "title": "¿Qué hacer con Mariano Rajoy?",
+        "url": "https://www.elmundo.es/espana/2026/12/17/6b2430ea21efa0e90c8b459d.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-18T00:59:05.087Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "sentencia-kitchen-consecuencias",
+      "news_title": "La sentencia de Kitchen mantiene viva la presión sobre Rajoy y deja en evidencia lagunas legales",
+      "news_url": "https://www.publico.es/politica/tribunales/sentencia-kitchen-deja-abierta-posibilidad-investigar-rajoy-falso-testimonio.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-sentencia-de-kitchen-mantiene-viva-la-presion-sobre-rajoy-y-deja-en-evidencia-lagunas-legales/"
+    },
+    "id": "4c316eb20b28fc01facc74fd845f2158",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AN9Oj-M-yQDdDW9gt5SQi3C'}}",
+      "imagen_url": "https://www.publico.es/files/image_horizontal_mobile/uploads/2025/03/05/67c87072d051a.jpeg",
+      "fecha_intento": "2026-12-18T07:47:14.361655+00:00"
+    }
+  },
+  {
+    "tema": "Dolset complica a Moncloa al situar a Antonio Hernando en la reunión clave del caso de las cloacas",
+    "fecha_analisis": "2026-12-18T08:40:06.533575",
+    "secciones": {
+      "contexto": "El caso de las “cloacas” del PSOE ha cobrado una nueva dimensión tras las declaraciones del empresario Javier Pérez Dolset, imputado en el proceso. Dolset asegura haber solicitado una reunión directa con el presidente del Gobierno, Pedro Sánchez, para presentar grabaciones del comisario Villarejo. Según su relato, la cita prevista para el 26 de abril de 2024 en la sede de Ferraz, en el Palacio de la Moncloa, no contó con la presencia del presidente, sino con Antonio Hernando, entonces director adjunto del Gabinete de la Presidencia. La Unidad Central Operativa (UCO) ha señalado esa reunión como el punto de partida de supuestas maniobras para bloquear investigaciones judiciales que involucraban al PSOE. La defensa de Dolset, sin embargo, niega la existencia de cualquier encuentro entre el empresario y Sánchez y cuestiona la interpretación de los mensajes de WhatsApp que la UCO ha presentado como evidencia.",
+      "desarrollo": "Dolset manifestó ante el juez Santiago Pedraz que, tras acudir a Ferraz con la intención de exponer al presidente las grabaciones relacionadas con el caso Villarejo, fue recibido por Hernando, quien habría manifestado desinterés porque ya conocía el contenido del material. El empresario describió su contrariedad por el cambio de interlocutor y señaló que Hernando abandonó la reunión diciendo que se dirigía a Moncloa para informar al presidente. En una entrevista concedida a Cuatro, Dolset reiteró que Hernando se levantó antes de que concluyera la sesión y anunció su intención de acudir a la residencia oficial.  \n\nParalelamente, la defensa de Dolset ha presentado un escrito al mismo juez en el que rechaza los indicios que la UCO utiliza para solicitar la imputación de Sánchez. Según el documento, los mensajes de WhatsApp que aluden a una reunión con el presidente son “expresiones inexactas o coloquiales” y no constituyen prueba de un encuentro real. La defensa ha solicitado al tribunal que requiera a la Presidencia los registros de acceso a Moncloa para demostrar que Sánchez no estuvo presente en la fecha señalada.  \n\nLa UCO, por su parte, sostiene que los mensajes intercambiados por Dolset con terceros, en los que anunciaba su intención de reunirse con el presidente, junto con la supuesta presencia de Hernando, son pruebas suficientes para considerar la reunión del 25‑26 de abril como un intento de influir en la investigación. Además, la unidad ha vinculado a Óscar López, jefe de Hernando, como parte del entramado que habría buscado bloquear los procedimientos judiciales.  \n\nEn enero de 2027, la Audiencia Nacional citó a declarar a Dolset, a Leire Díez y a Santos Cerdán como investigados en el marco de la causa, lo que indica que la investigación sigue activa y que los hechos de abril 2024 continúan bajo escrutinio judicial.",
+      "cronologia": "- 25‑26 abril 2024: Dolset acude a Ferraz con la intención de reunirse con Pedro Sánchez; según su versión, Sánchez no asiste y lo sustituye Antonio Hernando.  \n- Posteriormente a la reunión: Hernando se levanta y afirma que informará al presidente en Moncloa.  \n- Fecha indeterminada (posterior a los hechos): Dolset presenta ante el juez Pedraz su relato y expresa su contrariedad por el cambio de interlocutor.  \n- En el mismo proceso, la UCO presenta mensajes de WhatsApp como evidencia de la supuesta reunión con Sánchez.  \n- Defensa de Dolset entrega escrito al juez solicitando los registros de acceso a Moncloa y negando la existencia de la cita con el presidente.  \n- Enero 2027: Audiencia Nacional cita a declarar a Dolset, Leire Díez y Santos Cerdán.",
+      "situacion_actual": "El procedimiento judicial sigue abierto. El juez Pedraz ha recibido tanto la denuncia de la UCO como la defensa de Dolset, que ha pedido la obtención de los registros de acceso a la residencia oficial para contrastar las versiones. La investigación de la UCO mantiene como foco a Antonio Hernando y a su superior Óscar López, considerándolos potenciales agentes de una estrategia para obstaculizar las pesquisas judiciales. Los citados a declarar en enero 2027 continúan bajo investigación, y la cuestión de la presencia o ausencia de Sánchez en la reunión de abril sigue sin resolverse.",
+      "perspectivas_informativas": "Se espera que el tribunal solicite a la Presidencia los registros de acceso a Moncloa, lo que podría confirmar o desestimar la presencia del presidente en la fecha señalada. Asimismo, la valoración de los mensajes de WhatsApp por parte del juzgado será determinante para validar la hipótesis de la UCO sobre la existencia de la reunión. La posible implicación de Hernando y López podría ampliar el alcance de la investigación a la estructura del Gabinete de la Presidencia, lo que generaría nuevas diligencias y testimonios. La evolución del caso dependerá de la disponibilidad de pruebas documentales y de la decisión del juez sobre la imputación de Sánchez.",
+      "cuestiones_pendientes": "- Verificación de los registros de acceso a Moncloa para confirmar la presencia o ausencia de Pedro Sánchez el 26 de abril 2024.  \n- Autenticidad y contexto exacto de los mensajes de WhatsApp presentados por la UCO.  \n- Determinación del grado de conocimiento y participación de Antonio Hernando en la reunión y de su posterior anuncio de informar al presidente.  \n- Rol de Óscar López en la supuesta estrategia de bloqueo de investigaciones.  \n- Consecuencias legales para el presidente Sánchez en caso de confirmarse su implicación directa o indirecta en la reunión."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 3,
+        "urls": [
+          "https://www.elespanol.com/espana/tribunales/20261218/dolset-revela-juez-pidio-presencia-sanchez-cita-clave-cloaca-asistio-cambio-antonio-hernando/1003744499021_0.html",
+          "https://www.elespanol.com/espana/20261218/dolset-hernando-levanto-reunion-dijo-iba-moncloa-contarselo-presidente/1003744499225_0.html",
+          "https://www.elespanol.com/opinion/editoriales/20261218/revelaciones-dolset-obligan-investigar-antonio-hernando-jefe-oscar-lopez/1003744499111_14.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 4,
+      "total_medios": 2
+    },
+    "ids_noticias": [
+      "00re6P",
+      "eG0NNo",
+      "N3WrdB",
+      "p5LBhO"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "00re6P",
+        "title": "Dolset revela al juez que pidió la presencia de Sánchez en la cita clave de la cloaca y que asistió \"en cambio\" Antonio Hernando",
+        "url": "https://www.elespanol.com/espana/tribunales/20261218/dolset-revela-juez-pidio-presencia-sanchez-cita-clave-cloaca-asistio-cambio-antonio-hernando/1003744499021_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-18T06:56:29.018Z"
+      },
+      {
+        "id": "eG0NNo",
+        "title": "El empresario imputado en el caso cloacas Pérez Dolset niega los encuentros con Pedro Sánchez: \"La reunión en Moncloa no existió\"",
+        "url": "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:24.191Z"
+      },
+      {
+        "id": "N3WrdB",
+        "title": "Dolset, en Cuatro: \"Hernando se levantó durante la reunión y dijo que iba a Moncloa a contárselo al presidente\"",
+        "url": "https://www.elespanol.com/espana/20261218/dolset-hernando-levanto-reunion-dijo-iba-moncloa-contarselo-presidente/1003744499225_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-18T06:56:28.114Z"
+      },
+      {
+        "id": "p5LBhO",
+        "title": "Las revelaciones de Dolset obligan a investigar a Antonio Hernando y a su jefe Óscar López",
+        "url": "https://www.elespanol.com/opinion/editoriales/20261218/revelaciones-dolset-obligan-investigar-antonio-hernando-jefe-oscar-lopez/1003744499111_14.html",
+        "newspaper": "El Español",
+        "date": "2026-12-18T06:56:13.749Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "dolset-cloacas-hernando-moncloa",
+      "news_title": "Dolset complica a Moncloa al situar a Antonio Hernando en la reunión clave del caso de las cloacas",
+      "news_url": "https://www.elespanol.com/espana/tribunales/20261218/dolset-revela-juez-pidio-presencia-sanchez-cita-clave-cloaca-asistio-cambio-antonio-hernando/1003744499021_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/dolset-complica-a-moncloa-al-situar-a-antonio-hernando-en-la-reunion-clave-del-caso-de-las-cloacas/"
+    },
+    "id": "4dada350f861b97a754de61dbf77efb2",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AZVq3iOaRVUqpEMpJnnw63J'}}",
+      "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427555.jpg?p=w:1706/h:960&h=4mhhXXzz",
+      "fecha_intento": "2026-12-18T07:47:03.916638+00:00"
+    }
+  },
+  {
+    "tema": "La juez del caso Ceuta cita a la número dos de Marlaska y la Fiscalía pide seguir el rastro de agentes marroquíes",
+    "fecha_analisis": "2026-12-18T08:39:01.608967",
+    "secciones": {
+      "contexto": "El caso Ceuta se refiere a la masiva entrada de migrantes que tuvo lugar a finales de julio, los días 30 y 31, en la frontera entre Marruecos y la ciudad autónoma española. La investigación judicial, a cargo de la magistrada María Tardón de la Audiencia Nacional, busca determinar la responsabilidad de autoridades españolas y de posibles agentes marroquíes en la falta de respuesta y en la supuesta dinamización de la invasión. La cuestión se inscribe en un contexto político en el que el Ministerio del Interior, encabezado por Fernando Grande‑Marlaska, ha visto a varios de sus altos cargos citados como investigados, incluida la secretaria de Estado de Seguridad, Aina Calvo, considerada la segunda figura del ministro. Paralelamente, la Fiscalía ha solicitado la ampliación de diligencias para esclarecer la actuación de la Guardia Civil y el posible papel de servicios de seguridad marroquíes.",
+      "desarrollo": "La magistrada María Tardón citó a Aina Calvo como investigada tras la declaración del exdelegado del Gobierno en Ceuta, Miguel Ángel Pérez Triano, quien sostuvo que Calvo desoyó alertas previas al asalto masivo. La instrucción judicial pretende averiguar si la omisión de medidas y la falta de medios de respuesta agravaron la entrada de miles de migrantes. En el marco de la investigación, la Fiscalía ha pedido que se investiguen los movimientos de 38 personas vinculadas a organismos de seguridad marroquíes que estuvieron presentes en la frontera durante los hechos. Asimismo, ha solicitado la práctica de trece diligencias destinadas a reconstruir la actuación de la Guardia Civil los días 30 y 31 de julio, con el objetivo de esclarecer tanto la respuesta de las fuerzas de seguridad españolas como la posible colaboración de agentes y gendarmes marroquíes en la dinamización de la invasión.  \n\nEl Ministerio de Defensa, por su parte, ha respondido a la magistrada indicando que 49 informes solicitados sobre la situación en Ceuta entre el 15 de julio y el 7 de agosto están clasificados como materia reservada, y que su entrega requiere los trámites previstos por la Ley de Secretos Oficiales. El jefe del Estado Mayor del Ejército de Tierra ha instado a designar a un responsable con habilitación de seguridad para el tratamiento y custodia de dichos documentos.  \n\nEn el contexto institucional, Fernando Grande‑Marlaska concluye su mandato en el Gobierno de Pedro Sánchez con la cúpula del Ministerio del Interior bajo investigación. Además de Calvo, figuran entre los investigados la directora general de la Guardia Civil, Mercedes González, y el Director Adjunto Operativo, Manuel Llamas, dentro de un listado de 17 personas relacionadas con el caso conocido como “las cloacas del PSOE”.",
+      "cronologia": "- 30‑31 de julio de 2024: Entrada masiva de migrantes en Ceuta desde Marruecos.  \n- 15‑7 de agosto de 2024: Periodo en el que se generaron los 49 informes clasificados solicitados por la magistrada.  \n- 19 de octubre de 2024: Requerimiento de la magistrada María Tardón a la defensa para la entrega de los informes.  \n- 23‑24 de octubre de 2024: La Fiscalía presenta dos escritos a la magistrada; uno solicita la investigación de 38 personas vinculadas a la seguridad marroquí y otro pide trece diligencias para reconstruir la actuación de la Guardia Civil.  \n- 27 de octubre de 2024: La magistrada cita a Aina Calvo como investigada.",
+      "situacion_actual": "La magistrada María Tardón ha formalizado la citación de Aina Calvo y está a la espera de la práctica de las diligencias solicitadas por la Fiscalía. La defensa del Ministerio de Defensa mantiene la reserva de 49 informes, lo que podría retrasar el acceso a información relevante para la investigación. La Fiscalía continúa presionando para ampliar el alcance de la investigación a los presuntos agentes marroquíes y a la actuación de la Guardia Civil. El proceso judicial se mantiene abierto, con la posibilidad de que se incorporen nuevos investigados a medida que se desarrollen las diligencias.",
+      "perspectivas_informativas": "Los próximos pasos dependerán de la respuesta de la defensa a los requerimientos de documentación clasificada y de la ejecución de las trece diligencias solicitadas por la Fiscalía. La ampliación de la investigación a los 38 presuntos agentes marroquíes podría generar nuevas líneas de indagación sobre la cooperación transfronteriza y la posible complicidad de servicios de seguridad extranjeros. Asimismo, la evolución de la citación de Aina Calvo y de otros altos cargos del Ministerio del Interior será determinante para establecer responsabilidades penales o administrativas. La cobertura mediática seguirá centrada en la posible implicación de la cúpula del interior y en la respuesta institucional a la crisis migratoria.",
+      "cuestiones_pendientes": "- Confirmación de la existencia y naturaleza de los contactos entre agentes de seguridad marroquíes y los migrantes durante la invasión.  \n- Acceso a los 49 informes clasificados y su contenido respecto a la gestión de la frontera en el periodo crítico.  \n- Resultado de las trece diligencias que deben reconstruir la actuación de la Guardia Civil los días 30 y 31 de julio.  \n- Determinación de la responsabilidad penal o administrativa de Aina Calvo y de los demás miembros de la cúpula del Ministerio del Interior citados como investigados.  \n- Posibles repercusiones políticas derivadas de la investigación, tanto a nivel nacional como en la relación bilateral con Marruecos."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/nacional/fiscalia-pide-investigar-los-movimientos-espias-agentes-marruecos-presentes-ceuta-durante-entrada-masiva_7074905_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 1,
+        "urls": [
+          "https://www.abc.es/espana/marlaska-deja-ministerio-interior-cupula-investigada-ceuta-20261218012039-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/desalambre/migrantes-lgtbi-agredidos-ceuta-acusados-robo-pactan-pena-evitar-expulsion-victimas-injusticia_1_13744895.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/espana/tribunales/20261218/juez-caso-ceuta-escala-interior-interroga-no-marlaska-alertas-desoyo-invasion/1003744498449_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/17/6b23f14321efa04b4f8b4578.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/espana/defensa-replica-tardon-que-49-informes-que-reclama-ceuta-son-caracter-reservado_202612176b242427a7447d0a78c4eb65.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 6,
+      "total_medios": 6
+    },
+    "ids_noticias": [
+      "xyVms4",
+      "91XBcz",
+      "cJOztp",
+      "IRLV7y",
+      "PR3qXN",
+      "b9CCU9"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "xyVms4",
+        "title": "La juez del 'caso Ceuta' escala en Interior: interroga a la 'nº 2' de Marlaska por las alertas que desoyó poco antes de la invasión",
+        "url": "https://www.elespanol.com/espana/tribunales/20261218/juez-caso-ceuta-escala-interior-interroga-no-marlaska-alertas-desoyo-invasion/1003744498449_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-18T06:56:29.289Z"
+      },
+      {
+        "id": "91XBcz",
+        "title": "La Fiscalía pide investigar los movimientos de espías y agentes de Marruecos presentes en Ceuta durante la entrada masiva",
+        "url": "https://www.20minutos.es/nacional/fiscalia-pide-investigar-los-movimientos-espias-agentes-marruecos-presentes-ceuta-durante-entrada-masiva_7074905_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:21.751Z"
+      },
+      {
+        "id": "cJOztp",
+        "title": "Marlaska deja el Ministerio del Interior con toda su cúpula investigada por Ceuta y las cloacas del PSOE",
+        "url": "https://www.abc.es/espana/marlaska-deja-ministerio-interior-cupula-investigada-ceuta-20261218012039-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-18T00:21:47.000Z"
+      },
+      {
+        "id": "IRLV7y",
+        "title": "La Fiscalía pide investigar los movimientos de 38 personas vinculadas con \"organismos de seguridad marroquíes\" ante la entrada masiva en Ceuta",
+        "url": "https://www.elmundo.es/espana/2026/12/17/6b23f14321efa04b4f8b4578.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-17T16:52:36.532Z"
+      },
+      {
+        "id": "PR3qXN",
+        "title": "Defensa replica a Tardón que 49 informes que le reclama sobre Ceuta son de carácter reservado",
+        "url": "https://www.larazon.es/espana/defensa-replica-tardon-que-49-informes-que-reclama-ceuta-son-caracter-reservado_202612176b242427a7447d0a78c4eb65.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-17T21:24:26.076Z"
+      },
+      {
+        "id": "b9CCU9",
+        "title": "Los migrantes LGTBI agredidos en Ceuta y acusados de robo pactan una condena para evitar su expulsión: “Somos víctimas de una injusticia”",
+        "url": "https://www.eldiario.es/desalambre/migrantes-lgtbi-agredidos-ceuta-acusados-robo-pactan-pena-evitar-expulsion-victimas-injusticia_1_13744895.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-17T21:22:26.694Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "caso-ceuta-marlaska-audiencia-nacional",
+      "news_title": "La juez del caso Ceuta cita a la número dos de Marlaska y la Fiscalía pide seguir el rastro de agentes marroquíes",
+      "news_url": "https://www.elespanol.com/espana/tribunales/20261218/juez-caso-ceuta-escala-interior-interroga-no-marlaska-alertas-desoyo-invasion/1003744498449_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-juez-del-caso-ceuta-cita-a-la-numero-dos-de-marlaska-y-la-fiscalia-pide-seguir-el-rastro-de-agentes-marroquies/"
+    },
+    "id": "c7aa9a1204bc1d783ddd9145e70153cf",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AIyD63OL1ZeUNX7Sh0nGZL5'}}",
+      "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415429.png?p=w:1706/h:960&h=AfsiYrfR",
+      "fecha_intento": "2026-12-18T07:46:54.700500+00:00"
+    }
+  },
+  {
+    "tema": "El Congreso de EEUU tumba el veto de Trump y fuerza la publicación de más archivos del caso Epstein",
+    "fecha_analisis": "2026-12-18T08:37:58.324741",
+    "secciones": {
+      "contexto": "El Congreso de Estados Unidos aprobó una iniciativa legislativa que obliga al Departamento de Justicia a publicar un mayor número de documentos relacionados con la investigación del financiero Jeffrey Epstein, fallecido en 2019 y acusado de delitos sexuales. El proyecto, respaldado por una amplia mayoría bipartidista, buscaba garantizar la transparencia de los archivos que, según legisladores y víctimas, aún permanecen clasificados. El presidente Donald Trump vetó la norma en la madrugada del miércoles, argumentando que era “manifiestamente inconstitucional” y que la administración anterior ya había divulgado millones de páginas. Tras el veto, ambas cámaras del Congreso procedieron a anularlo, convirtiendo la propuesta en ley sin necesidad de la firma presidencial.",
+      "desarrollo": "El proyecto de ley fue aprobado inicialmente por la Cámara de Representantes con 419 votos a favor y 4 en contra, y recibió el respaldo unánime del Senado. La norma incluye un mecanismo que permitiría demandar al Departamento de Justicia si retuviera o censurara documentos sobre Epstein, ampliando así la capacidad de los demandantes para acceder a la información. En respuesta, el presidente Trump emitió su veto a última hora del miércoles, calificando la iniciativa de “manifiestamente inconstitucional” y alegando que la administración anterior ya había publicado aproximadamente 3,5 millones de documentos en enero. Trump también insinuó que los legisladores republicanos temían “el miedo de Epstein” y el posible desgaste electoral que una campaña sobre el tema podría generar.\n\nEl Congreso, sin embargo, anuló el veto en ambas cámaras. La Cámara de Representantes superó la mayoría de dos tercios requerida con 415 votos a favor y 5 en contra, mientras que el Senado registró 98 votos a favor y solo uno en contra. Con la revocación del veto, la ley entró en vigor automáticamente, obligando al Departamento de Justicia a proceder con la publicación de los archivos pendientes. Tras la anulación, Trump declaró que no tenía “nada que esconder” respecto al caso Epstein y reiteró su intención de impugnar la medida “una y otra vez” si fuera necesario. Sus declaraciones subrayan la postura del ejecutivo de considerar la legislación como una interferencia constitucional, mientras que los legisladores, incluidos varios republicanos, mostraron una alineación inusual en contra del veto presidencial.",
+      "cronologia": "- Aproximadamente dos semanas antes del veto: la Cámara de Representantes aprueba la ley (419‑4) y el Senado la respalda unánimemente.  \n- Miércoles, madrugada: Trump firma el veto, argumentando inconstitucionalidad y citando la publicación previa de documentos.  \n- Jueves, mañana: la Cámara de Representantes vota 415‑5 para anular el veto, superando el umbral constitucional.  \n- Jueves, tarde: el Senado vota 98‑1 para revocar el veto, completando el proceso de anulación.  \n- Tras la votación: la ley entra en vigor automáticamente; Trump emite declaraciones públicas afirmando que no oculta información y amenazando con futuros recursos legales.",
+      "situacion_actual": "Con la revocación del veto, la normativa está en vigor y el Departamento de Justicia debe iniciar la divulgación de los documentos restantes sobre el caso Epstein. Hasta la fecha, la administración ha publicado alrededor de 3,5 millones de páginas, pero la nueva ley exige la liberación de los archivos que aún se encuentran clasificados o retenidos. El presidente mantiene su postura de que la medida es inconstitucional y ha manifestado su intención de impugnarla judicialmente, aunque no ha presentado aún una acción formal. Los legisladores que apoyaron la anulación del veto, tanto demócratas como republicanos, han señalado que la medida responde a la demanda de víctimas y a la necesidad de transparencia en investigaciones de alto perfil.",
+      "perspectivas_informativas": "Los analistas anticipan que la publicación de los archivos podría generar nuevas revelaciones sobre la red de contactos de Epstein, potencialmente involucrando a figuras públicas y financieras. La posibilidad de demandas contra el Departamento de Justicia, prevista en la ley, sugiere que grupos de víctimas podrían utilizar el sistema judicial para acelerar la desclasificación. Asimismo, la amenaza de Trump de impugnar la normativa abre la puerta a litigios constitucionales que podrían llegar a los tribunales federales, lo que retrasaría o modificaría el proceso de divulgación. La cobertura mediática continuará centrada en cualquier documento que se haga público y en la respuesta de las instituciones involucradas.",
+      "cuestiones_pendientes": "- La presentación formal de un recurso judicial por parte de la administración Trump para cuestionar la constitucionalidad de la ley.  \n- El calendario y el alcance exacto de la publicación de los documentos por parte del Departamento de Justicia, incluyendo criterios de clasificación y posibles excepciones.  \n- La posible aparición de nuevas demandas civiles por parte de víctimas que busquen acceso a información específica.  \n- El impacto político interno del Partido Republicano, dado el apoyo bipartidista a la anulación del veto y la postura aislada de Trump.  \n- La evaluación de cualquier vínculo adicional que los documentos divulgados puedan revelar entre Epstein y otras figuras públicas, lo que podría desencadenar investigaciones adicionales."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 2,
+        "urls": [
+          "https://www.20minutos.es/internacional/trump-veta-ultima-hora-ley-que-obliga-publicar-mas-archivos-caso-epstein-abre-un-pulso-con-congreso_7074561_0.html",
+          "https://www.20minutos.es/internacional/trump-asegura-que-no-tiene-nada-que-esconder-tras-varapalo-congreso-tumbar-su-veto-ley-epstein_7075051_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 1,
+        "urls": [
+          "https://www.abc.es/internacional/congreso-desafia-trump-anula-veto-ley-transparencia-20261217200528-nt.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/mundo/america/eeuu/20261217/camara-representantes-eeuu-revoca-veto-trump-publicacion-total-archivos-epstein/1003744498764_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 2,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html",
+          "https://www.elmundo.es/internacional/2026/12/17/6b2428b1e85ece18258b45ad.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/internacional/camara-representantes-revoca-veto-trump-archivos-epstein-mayoria-historica_202612176b24244fe379b114e4df844f.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261217/11710669/trump-veta-sobre-bocina-ley-epstein-obligaba-publicar-archivos-censurados.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 9,
+      "total_medios": 7
+    },
+    "ids_noticias": [
+      "1dl5Nl",
+      "SAMdqR",
+      "6RMyfm",
+      "2m3rx8",
+      "7zyvAj",
+      "bdKsgY",
+      "AtGJTr",
+      "sOcQp5",
+      "z1fcVl"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "1dl5Nl",
+        "title": "El Congreso de EEUU anula el veto de Trump a la ley sobre los archivos Epstein y él amenaza con impugnarla \"una y otra vez\"",
+        "url": "https://www.20minutos.es/internacional/trump-veta-ultima-hora-ley-que-obliga-publicar-mas-archivos-caso-epstein-abre-un-pulso-con-congreso_7074561_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:28.117Z"
+      },
+      {
+        "id": "SAMdqR",
+        "title": "Trump asegura que no tiene \"nada que esconder\" tras el varapalo del Congreso al tumbar su veto a la ley Epstein",
+        "url": "https://www.20minutos.es/internacional/trump-asegura-que-no-tiene-nada-que-esconder-tras-varapalo-congreso-tumbar-su-veto-ley-epstein_7075051_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:27.479Z"
+      },
+      {
+        "id": "6RMyfm",
+        "title": "El Congreso de EE.UU. anula el veto de Trump a la ley que obliga a publicar los archivos del caso Epstein",
+        "url": "https://www.lavanguardia.com/internacional/20261217/11710669/trump-veta-sobre-bocina-ley-epstein-obligaba-publicar-archivos-censurados.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-17T21:29:04.753Z"
+      },
+      {
+        "id": "2m3rx8",
+        "title": "El Congreso de EEUU anula el veto de Trump al proyecto de ley de transparencia sobre los archivos Epstein",
+        "url": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-17T21:28:16.196Z"
+      },
+      {
+        "id": "7zyvAj",
+        "title": "El Congreso desafía a Trump y anula su veto a la ley de transparencia sobre el caso Epstein",
+        "url": "https://www.abc.es/internacional/congreso-desafia-trump-anula-veto-ley-transparencia-20261217200528-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-17T21:27:38.767Z"
+      },
+      {
+        "id": "bdKsgY",
+        "title": "El Congreso de EEUU revoca por amplia mayoría el veto de Trump a la publicación total de los archivos de Epstein",
+        "url": "https://www.elespanol.com/mundo/america/eeuu/20261217/camara-representantes-eeuu-revoca-veto-trump-publicacion-total-archivos-epstein/1003744498764_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-17T21:26:50.042Z"
+      },
+      {
+        "id": "AtGJTr",
+        "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+        "url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+        "newspaper": "El País",
+        "date": "2026-12-17T21:23:25.666Z"
+      },
+      {
+        "id": "sOcQp5",
+        "title": "La ley de los archivos de Epstein entra en vigor tras tumbar las Cámaras el veto de Trump",
+        "url": "https://www.larazon.es/internacional/camara-representantes-revoca-veto-trump-archivos-epstein-mayoria-historica_202612176b24244fe379b114e4df844f.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-17T21:25:15.157Z"
+      },
+      {
+        "id": "z1fcVl",
+        "title": "El veto de Trump al caso Epstein abre una brecha insoslayable entre los republicanos",
+        "url": "https://www.elmundo.es/internacional/2026/12/17/6b2428b1e85ece18258b45ad.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-17T21:28:16.197Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "internacional",
+      "news_id": "eeuu-congreso-veto-trump-epstein",
+      "news_title": "El Congreso de EEUU tumba el veto de Trump y fuerza la publicación de más archivos del caso Epstein",
+      "news_url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/el-congreso-de-eeuu-tumba-el-veto-de-trump-y-fuerza-la-publicacion-de-mas-archivos-del-caso-epstein/"
+    },
+    "id": "28e7747fbeb6e61a4ee67f73f84474c8",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Av2z1EfYOoBgz-MzdjHvb81'}}",
+      "imagen_url": "https://imagenes.20minutos.es/files/image_320_180/uploads/imagenes/2026/01/30/697cec9fe4e273-88193555.jpeg",
+      "fecha_intento": "2026-12-18T07:46:45.689075+00:00"
+    }
+  },
+  {
+    "tema": "Maduro reclama inmunidad en Nueva York mientras la CPI ordena detener al coronel Granko Arteaga",
+    "fecha_analisis": "2026-12-18T08:36:55.039176",
+    "secciones": {
+      "contexto": "El expresidente de Venezuela, Nicolás Maduro, y su esposa, Cilia Flores, comparecieron ante la Corte Federal del Distrito Sur de Nueva York para que se resolviera su solicitud de inmunidad soberana, argumento que busca excluirlos del proceso penal en EE. UU. Simultáneamente, la Corte Penal Internacional (CPI) emitió una orden de detención contra el coronel Alexander Enrique Granko Arteaga y su superior, Iván Rafael Hernández Dala, acusados de ser responsables de graves crímenes de tortura. En el mismo día, la Unión Europea prorrogó las sanciones contra la presidenta interina de Venezuela, Delcy Rodríguez, y otros 68 funcionarios del régimen, manteniéndolas vigentes hasta finales de enero de 2027.",
+      "desarrollo": "En la audiencia de Nueva York, la jueza Analisa Torres escuchó los argumentos de la defensa, encabezada por Barry Pollack, quien sostuvo que Maduro sigue siendo el presidente legítimo de Venezuela y que la legislación internacional protege a los jefes de Estado con inmunidad soberana. La Fiscalía, por su parte, subrayó que EE. UU. no reconoce a Maduro como presidente desde 2019 y señaló que el propio gobierno venezolano ha solicitado inmunidad para la actual presidenta interina, Delcy Rodríguez, pero no para Maduro. La magistrada mostró escepticismo ante ambas posiciones, indicó que revisará detenidamente los fundamentos presentados y pospuso su decisión, sin pronunciarse sobre la concesión o rechazo de la inmunidad. De concederse, el caso quedaría cerrado; de rechazarse, el proceso penal continuará, con una audiencia preliminar prevista para el 14 de junio de 2027.\n\nEl mismo jueves 17 de diciembre de 2026, la CPI hizo pública una orden de detención contra el coronel Granko Arteaga y el oficial Hernández Dala, señalando que son los presuntos autores y cómplices del “mayor torturador del chavismo”. La orden se basa en testimonios como el de Leonardo David Chirinos Parra, quien describió torturas infligidas bajo la supervisión de Granko Arteaga, incluyendo golpes, inmovilización con bolsas en la cabeza y privación de aire. La medida representa la primera orden de captura contra altos mandos venezolanos emitida por la CPI.\n\nEn paralelo, la UE, por unanimidad, prorrogó hasta el 31 de enero de 2027 las sanciones contra Delcy Rodríguez y otros funcionarios, incluyendo el embargo de armas y equipos de represión. La decisión se tomó mientras el gobierno español en funciones solicitó posponer la votación sobre las sanciones hasta la instalación de un nuevo ejecutivo, a fin de evitar decisiones que pudieran influir en la política exterior española tras las próximas elecciones.",
+      "cronologia": "- 17 dic 2026: Audiencia en la Corte Federal de Nueva York sobre la inmunidad de Maduro y Flores; la jueza Analisa Torres pospone su decisión.  \n- 17 dic 2026: La CPI publica órdenes de detención contra el coronel Alexander Enrique Granko Arteaga y el oficial Iván Rafael Hernández Dala.  \n- 17 dic 2026: La Unión Europea aprueba la prórroga de sanciones contra Delcy Rodríguez y 68 funcionarios venezolanos hasta el 31 de enero 2027.  \n- 14 jun 2027 (previsto): Audiencia preliminar del caso penal contra Maduro y Flores, si la inmunidad es rechazada.",
+      "situacion_actual": "La decisión judicial sobre la inmunidad de Maduro y Flores sigue pendiente; la jueza Torres ha indicado que la resolverá “a su debido tiempo”. Mientras tanto, la orden de la CPI contra Granko Arteaga y Hernández Dala está vigente y se encuentra en la fase de búsqueda de cooperación internacional para su ejecución. Las sanciones de la UE permanecen activas y vigentes hasta finales de enero, sin que se haya anunciado una revisión posterior.",
+      "perspectivas_informativas": "El futuro del caso de inmunidad dependerá de la valoración de la jueza Torres. Un rechazo abriría la vía a un juicio en EE. UU. que podría culminar en condenas por narcoterrorismo, narcotráfico y tortura, con repercusiones diplomáticas para Venezuela y EE. UU. La ejecución de los mandatos de la CPI requerirá la colaboración de países que alberguen a los acusados o sus bienes; la ausencia de acuerdos de extradición podría limitar su efectividad. En el plano europeo, la prórroga de sanciones sugiere una postura continuada de presión, aunque la decisión final se pospondrá al nuevo Consejo de Asuntos Exteriores de la UE y a la configuración del gobierno español.",
+      "cuestiones_pendientes": "- La resolución definitiva de la jueza Analisa Torres sobre la inmunidad soberana de Maduro y Cilia Flores.  \n- La posibilidad de que la CPI obtenga la cooperación de algún Estado para la detención o extradición de Granko Arteaga y Hernández Dala.  \n- La revisión de las sanciones europeas tras el 31 de enero 2027 y su posible modificación por el próximo Consejo de Asuntos Exteriores de la UE.  \n- El impacto político interno y externo de un eventual juicio contra Maduro, tanto en la política venezolana como en las relaciones bilaterales con EE. UU.  \n- La respuesta del gobierno venezolano ante la orden de la CPI y las sanciones, y si se presentarán recursos legales o diplomáticos para contrarrestar ambas medidas."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/internacional/jueza-caso-nicolas-maduro-se-muestra-esceptica-sobre-su-inmunidad-eeuu-no-reconocerle-como-presidente_7074977_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 2,
+        "urls": [
+          "https://www.abc.es/internacional/maduro-comparece-ante-nueva-jueza-nueva-york-20261217214249-nt.html",
+          "https://www.abc.es/internacional/cpi-emite-orden-detencion-mayor-torturador-chavismo-20261217194734-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/internacional/ue-prorroga-31-enero-sanciones-delcy-rodriguez-pidio-feijoo_1_13740961.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/mundo/europa/20261216/ue-prorroga-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-feijoo/1003744496928_0.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/internacional/nicolas-maduro-mujer-cilia-flores-logran-sellar-inmunidad-jueza_202612176b244543182d56027db3bc0e.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261217/11711265/maduro-defiende-nueva-york-inmunidad-presidencial-evitar-juzgado-ee-uu.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/internacional/jueza-maduro-flores-resuelve-aun-inmunidad-cuestionar-partes.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 9,
+      "total_medios": 8
+    },
+    "ids_noticias": [
+      "1pJh83",
+      "GOIUnc",
+      "fDVYc7",
+      "xW4tri",
+      "prdkNZ",
+      "5KlL4n",
+      "zgEGWY",
+      "W3Qtuh",
+      "96NsNH"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "1pJh83",
+        "title": "La jueza del caso de Nicolás Maduro pospone la decisión sobre su inmunidad en EEUU",
+        "url": "https://www.20minutos.es/internacional/jueza-caso-nicolas-maduro-se-muestra-esceptica-sobre-su-inmunidad-eeuu-no-reconocerle-como-presidente_7074977_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:29.815Z"
+      },
+      {
+        "id": "GOIUnc",
+        "title": "Maduro defiende en Nueva York su inmunidad presidencial para evitar ser juzgado en EE.UU.",
+        "url": "https://www.lavanguardia.com/internacional/20261217/11711265/maduro-defiende-nueva-york-inmunidad-presidencial-evitar-juzgado-ee-uu.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-17T21:29:02.588Z"
+      },
+      {
+        "id": "fDVYc7",
+        "title": "Maduro defiende ante la juez su inmunidad como jefe de Estado",
+        "url": "https://www.abc.es/internacional/maduro-comparece-ante-nueva-jueza-nueva-york-20261217214249-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-17T21:04:55.000Z"
+      },
+      {
+        "id": "xW4tri",
+        "title": "La jueza pospone la decisión sobre la inmunidad de Maduro y Flores tras cuestionar a las partes",
+        "url": "https://www.publico.es/internacional/jueza-maduro-flores-resuelve-aun-inmunidad-cuestionar-partes.html",
+        "newspaper": "Público",
+        "date": "2026-12-17T21:26:01.544Z"
+      },
+      {
+        "id": "prdkNZ",
+        "title": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
+        "url": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
+        "newspaper": "El País",
+        "date": "2026-12-17T21:23:29.665Z"
+      },
+      {
+        "id": "5KlL4n",
+        "title": "Nicolás Maduro y su mujer, Cilia Flores, no logran sellar su inmunidad ante la jueza",
+        "url": "https://www.larazon.es/internacional/nicolas-maduro-mujer-cilia-flores-logran-sellar-inmunidad-jueza_202612176b244543182d56027db3bc0e.html",
+        "newspaper": "La Razón",
+        "date": "2026-12-17T21:25:13.177Z"
+      },
+      {
+        "id": "zgEGWY",
+        "title": "La Corte Penal Internacional ordena detener al 'carnicero de Maduro', el mayor torturador del chavismo",
+        "url": "https://www.abc.es/internacional/cpi-emite-orden-detencion-mayor-torturador-chavismo-20261217194734-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-17T19:51:17.000Z"
+      },
+      {
+        "id": "W3Qtuh",
+        "title": "La UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez a la espera del nuevo Gobierno de Feijóo",
+        "url": "https://www.elespanol.com/mundo/europa/20261216/ue-prorroga-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-feijoo/1003744496928_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-17T21:26:56.895Z"
+      },
+      {
+        "id": "96NsNH",
+        "title": "La UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez a la espera de que gobierne Feijóo",
+        "url": "https://www.eldiario.es/internacional/ue-prorroga-31-enero-sanciones-delcy-rodriguez-pidio-feijoo_1_13740961.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-17T21:23:20.301Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "internacional",
+      "news_id": "maduro-inmunidad-cpi-granko",
+      "news_title": "Maduro reclama inmunidad en Nueva York mientras la CPI ordena detener al coronel Granko Arteaga",
+      "news_url": "https://www.abc.es/internacional/maduro-comparece-ante-nueva-jueza-nueva-york-20261217214249-nt.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/maduro-reclama-inmunidad-en-nueva-york-mientras-la-cpi-ordena-detener-al-coronel-granko-arteaga/"
+    },
+    "id": "01b70758f90a4a9e3d0718986f499c66",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Aoq3H6-izQ3h4JGcythpYOg'}}",
+      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/17/6b2420ed6b5073-36098164.jpeg",
+      "fecha_intento": "2026-12-18T07:46:30.921179+00:00"
+    }
+  },
+  {
+    "tema": "La UE abre la recta final de la adhesión de Ucrania entre misiles sobre Kiev y presión diplomática",
+    "fecha_analisis": "2026-12-18T08:35:51.161629",
+    "secciones": {
+      "contexto": "La Unión Europea avanza en el proceso de adhesión de Ucrania mientras el conflicto con Rusia sigue generando presión militar y diplomática. En medio de intensos ataques con misiles balísticos contra Kiev y de negociaciones de alto nivel sobre sanciones, defensa y canje de prisioneros, los dirigentes ucranianos buscan consolidar su futuro europeo antes de que se cumpla el plazo de 2027. Al mismo tiempo, la comunidad internacional muestra divergencias: mientras la UE y Francia intensifican la cooperación en defensa antimisiles, Estados Unidos bajo la presidencia de Donald Trump mantiene una postura crítica hacia el presidente ucraniano Volodímir Zelenski.",
+      "desarrollo": "Los 27 Estados miembros de la UE acordaron abrir los dos últimos bloques de negociación, denominados clústeres 4 y 5, en el marco del proceso de adhesión de Ucrania. Zelenski, presente en Bruselas, manifestó su intención de cerrar dichos capítulos durante el primer semestre de 2027, señalando la rapidez del avance ucraniano. Paralelamente, la UE aprobó su vigésimo segundo paquete de sanciones contra Rusia, centrado en el control de criptomonedas y la restricción de visados para atletas y personalidades culturales, y extendió la vigencia de sanciones existentes hasta finales de 2029. Estas medidas se produjeron tras la participación de Vladimir Putin en la cumbre del G20 y coincidieron con reuniones entre Zelenski, el presidente francés Emmanuel Macron y la presidenta de la Comisión Europea, Ursula von der Leyen.\n\nEn el ámbito de la defensa, Macron recibió a Zelenski en el Elíseo y reforzó la coalición antibalística, compuesta por países europeos y Canadá, para acelerar el desarrollo de un sistema propio de defensa contra misiles y drones. Esta iniciativa contrasta con la postura de Donald Trump, quien, durante la cumbre del G20 en Miami, se mostró crítico con Zelenski y apoyó la posición de Putin, quien considera ilegítimo al presidente ucraniano y exige elecciones como condición para cualquier proceso de paz.\n\nMientras se intensifican las sanciones y la cooperación defensiva, los combates continúan en territorio ucraniano. Un ataque con misiles balísticos contra Kiev provocó al menos siete muertos y doce heridos, además de cortes de calefacción en varios distritos, según informó el alcalde Vitali Klitschko. El mismo día, en Bielorrusia, se llevó a cabo la segunda fase del canje de prisioneros acordado en Abu Dabi, con la liberación de 3.404 militares, aunque el proceso requirió más tiempo del previsto.",
+      "cronologia": "- 2024‑abril: La UE abre los bloques de negociación 4 y 5 para la adhesión de Ucrania; Zelenski anuncia objetivo de cerrar capítulos en el primer semestre de 2027.  \n- 2024‑abril: La UE aprueba el 22.º paquete de sanciones contra Rusia, enfocándose en criptomonedas y visados, y extiende sanciones hasta 2029.  \n- 2024‑abril: Macron recibe a Zelenski en el Elíseo y refuerza la coalición antibalística para acelerar la defensa antimisiles.  \n- 2024‑abril: Ataque con misiles balísticos contra Kiev deja siete muertos y doce heridos.  \n- 2024‑abril: En Bielorrusia se realiza la segunda fase del canje de prisioneros, liberando 3.404 cautivos.  \n- 2024‑abril: En la cumbre del G20 en Miami, Trump y Putin critican a Zelenski y exigen elecciones en Ucrania como condición para la paz.",
+      "situacion_actual": "Ucrania avanza en su proceso de integración europea mientras enfrenta ataques militares continuos y una presión diplomática que incluye sanciones reforzadas contra Rusia y una defensa antimisiles en desarrollo. La UE mantiene una postura firme con nuevas sanciones y la ampliación de la cooperación defensiva, mientras la relación entre Estados Unidos y Ucrania muestra tensiones bajo la administración de Trump. El canje de prisioneros ha aliviado parcialmente la carga humanitaria, pero la situación en el frente sigue siendo volátil, como lo evidencia el reciente ataque a Kiev.",
+      "perspectivas_informativas": "Se espera que la UE continúe con la apertura de los capítulos restantes del proceso de adhesión, con la meta de cerrar los bloques 4 y 5 en 2027, siempre que la situación de seguridad lo permita. La defensa antimisiles podría beneficiarse de una mayor financiación y coordinación entre los países de la coalición antibalística, aunque dependerá de la disponibilidad de tecnología y de la voluntad política de los estados miembros. Las sanciones contra Rusia probablemente se mantendrán o se ampliarán, dado el enfoque de la UE en limitar los recursos financieros del Kremlin. En el plano diplomático, la postura de Estados Unidos bajo Trump podría seguir generando fricciones con la UE y con Ucrania, afectando la cohesión de la respuesta occidental.",
+      "cuestiones_pendientes": "- ¿ logrará Ucrania cerrar los capítulos 4 y 5 del proceso de adhesión antes del primer semestre de 2027, y bajo qué condiciones políticas y de seguridad?  \n- ¿Cuál será la respuesta de Rusia a la ampliación de sanciones y al desarrollo de sistemas de defensa antimisiles por parte de la UE y sus aliados?  \n- ¿Cómo evolucionará la relación entre Estados Unidos y la UE respecto a la política hacia Ucrania, especialmente en un contexto de críticas estadounidenses a Zelenski?  \n- ¿Qué impacto tendrá el canje de prisioneros en la dinámica del conflicto y en futuras negociaciones de paz?  \n- ¿Se mantendrá la presión internacional para una tregua navideña y, de ser así, qué efectos tendría en la situación humanitaria y militar en Ucrania?"
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/internacional/ue-aprueba-un-nuevo-paquete-sanciones-contra-rusia-cerca-las-criptomonedas-los-visados-para-atletas_7074586_0.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/internacional/rusos-guardan-silencio-cientos-miles-muertos-invasion-ucrania-no_1_13740805.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 3,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/17/6b23fa6dfdddffad738b458f.html",
+          "https://www.elmundo.es/internacional/2026/12/17/6b23fa6dfdddffad738b458f.html?intcmp=masnoticiasportada",
+          "https://www.elmundo.es/internacional/2026/12/16/6b222c7521efa0af718b4585.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 2,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261216/11709828/rusia-y-ucrania-completan-su-mayor-canje-de-prisioneros-de-guerra-con-witkoff-y-kushner-como-testigos.html",
+          "https://www.lavanguardia.com/internacional/20261216/11710120/europa-ucrania-aceleran-proyecto-defensa-misiles-drones.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/internacional/europa/putin-trump-cierran-filas-exigen-elecciones-ucrania-sacar-adelante-proceso-paz.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 8,
+      "total_medios": 5
+    },
+    "ids_noticias": [
+      "gdESai",
+      "nCQofF",
+      "2gaiQv",
+      "ac4f7w",
+      "y1RUIY",
+      "LXQn5I",
+      "z3MsSd",
+      "cH6FyK"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "gdESai",
+        "title": "La UE abre los dos últimos bloques de negociación para la adhesión de Ucrania y Zelenski espera \"cerrar capítulos ya en el primer semestre de 2027\"",
+        "url": "https://www.elmundo.es/internacional/2026/12/17/6b23fa6dfdddffad738b458f.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-17T16:52:21.484Z"
+      },
+      {
+        "id": "nCQofF",
+        "title": "La UE abre los dos últimos bloques de negociación para la adhesión de Ucrania y Zelenski espera \"cerrar capítulos ya en el primer semestre de 2027\"",
+        "url": "https://www.elmundo.es/internacional/2026/12/17/6b23fa6dfdddffad738b458f.html?intcmp=masnoticiasportada",
+        "newspaper": "El Mundo",
+        "date": "2026-12-18T00:58:50.036Z"
+      },
+      {
+        "id": "2gaiQv",
+        "title": "Rusia y Ucrania siguen su mayor canje de prisioneros, con Witkoff y Kushner como testigos",
+        "url": "https://www.lavanguardia.com/internacional/20261216/11709828/rusia-y-ucrania-completan-su-mayor-canje-de-prisioneros-de-guerra-con-witkoff-y-kushner-como-testigos.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-17T21:29:11.600Z"
+      },
+      {
+        "id": "ac4f7w",
+        "title": "Europa y Ucrania aceleran su proyecto de defensa contra misiles y drones",
+        "url": "https://www.lavanguardia.com/internacional/20261216/11710120/europa-ucrania-aceleran-proyecto-defensa-misiles-drones.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-17T21:29:08.840Z"
+      },
+      {
+        "id": "y1RUIY",
+        "title": "La UE aprueba un nuevo paquete de sanciones contra Rusia y cerca las criptomonedas y los visados para atletas",
+        "url": "https://www.20minutos.es/internacional/ue-aprueba-un-nuevo-paquete-sanciones-contra-rusia-cerca-las-criptomonedas-los-visados-para-atletas_7074586_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-17T16:53:37.514Z"
+      },
+      {
+        "id": "LXQn5I",
+        "title": "Siete muertos y 12 heridos en Kiev tras un ataque de Rusia con misiles balísticos",
+        "url": "https://www.elmundo.es/internacional/2026/12/16/6b222c7521efa0af718b4585.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-17T16:52:21.487Z"
+      },
+      {
+        "id": "z3MsSd",
+        "title": "Putin y Trump cierran filas contra Zelenski y le exigen elecciones para sacar adelante el proceso de paz",
+        "url": "https://www.publico.es/internacional/europa/putin-trump-cierran-filas-exigen-elecciones-ucrania-sacar-adelante-proceso-paz.html",
+        "newspaper": "Público",
+        "date": "2026-12-18T06:56:04.667Z"
+      },
+      {
+        "id": "cH6FyK",
+        "title": "Por qué los rusos guardan silencio ante los cientos de miles de muertos en la invasión de Ucrania: “No puedo hacer nada”",
+        "url": "https://www.eldiario.es/internacional/rusos-guardan-silencio-cientos-miles-muertos-invasion-ucrania-no_1_13740805.html",
+        "newspaper": "El Diario",
+        "date": "2026-12-18T06:52:27.438Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "internacional",
+      "news_id": "ucrania-ue-adhesion-kiev",
+      "news_title": "La UE abre la recta final de la adhesión de Ucrania entre misiles sobre Kiev y presión diplomática",
+      "news_url": "https://www.elmundo.es/internacional/2026/12/17/6b23fa6dfdddffad738b458f.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-ue-abre-la-recta-final-de-la-adhesion-de-ucrania-entre-misiles-sobre-kiev-y-presion-diplomatica/"
+    },
+    "id": "e3eb4ba9cfbf540f37c4418495980177",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AQQnycDOC5v_eqEdPHURNl5'}}",
+      "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975200525435.jpg",
+      "fecha_intento": "2026-12-18T07:46:21.627208+00:00"
+    }
+  },
+  {
+    "tema": "Un ataque israelí mata por error a cuatro cascos azules de la ONU en el sur de Siria",
+    "fecha_analisis": "2026-12-18T08:34:48.674094",
+    "secciones": {
+      "contexto": "El incidente se produce en el marco de la operación militar israelí en el sur de Siria, zona donde el Ejército israelí lleva a cabo ataques contra objetivos que considera vinculados a grupos armados hostiles. La zona también alberga a la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF), establecida en 1974 para vigilar el cese de hostilidades entre Israel y Siria. Al mismo tiempo, el nuevo gobierno liderado por Gabi Eisenkot enfrenta su primera crisis diplomática tras aprobar la expansión de asentamientos en Cisjordania, medida que ha generado críticas internas y externas.",
+      "desarrollo": "Durante un operativo de artillería israelí en el sur de Siria, un proyectil impactó una instalación de la ONU, provocando la muerte de cuatro cascos azules, entre los que se encontraban al menos dos soldados de nacionalidad nepalí pertenecientes a la UNDOF. El Ejército israelí describió el suceso como un “accidente” y manifestó su pesar por la pérdida de vidas, anunciando que iniciaría de inmediato una investigación exhaustiva para esclarecer las circunstancias del disparo. En respuesta, Israel suspendió los disparos en la zona mientras se lleva a cabo la averiguación. \n\nEl hecho ha generado exigencias de una investigación independiente por parte de Siria y del gobierno de Nepal, país del que provenían dos de los fallecidos. Organizaciones internacionales y gobiernos han pedido claridad sobre los procedimientos de identificación de objetivos y la coordinación con la presencia de la ONU en la zona. Paralelamente, la decisión del gobierno israelí de ampliar asentamientos en Cisjordania ha intensificado la presión diplomática sobre la administración de Eisenkot, que busca mantener la cohesión de su coalición política.",
+      "cronologia": "- Miércoles (fecha no especificada en los artículos): el Ejército israelí dispara un proyectil de artillería contra una instalación de la UNDOF en el sur de Siria.  \n- Inmediatamente después del impacto: se confirma la muerte de cuatro cascos azules, al menos dos de ellos nepalíes.  \n- Tras el suceso: un portavoz militar israelí declara que el ataque fue involuntario y anuncia la apertura de una investigación inmediata y exhaustiva.  \n- En los días siguientes: Israel suspende los disparos en la zona mientras se esclarecen los hechos.  \n- Simultáneamente, Siria y Nepal solicitan una investigación independiente.  \n- En el contexto político interno, el gobierno de Eisenkot aprueba la expansión de asentamientos en Cisjordania, lo que genera críticas de organizaciones como Peace Now y añade presión diplomática al Ejecutivo.",
+      "situacion_actual": "El Ejército israelí mantiene la suspensión de los disparos en el área afectada y ha puesto en marcha una investigación interna para determinar las causas del error. Las autoridades sirias y nepalíes siguen demandando una investigación independiente que garantice la transparencia del proceso. La comunidad internacional, a través de la ONU, ha expresado su preocupación por la pérdida de personal de paz y ha llamado a una pronta clarificación de los hechos. En el plano interno, el gobierno de Eisenkot continúa bajo escrutinio por la decisión de ampliar los asentamientos, lo que ha generado tensiones dentro de la coalición gobernante.",
+      "perspectivas_informativas": "Los resultados de la investigación israelí podrían influir en la relación entre Israel y la ONU, así como en la percepción internacional del manejo de operaciones militares en zonas donde operan fuerzas de paz. Una investigación independiente, si se lleva a cabo, podría ofrecer una base para posibles medidas de compensación o ajustes operacionales. La presión diplomática de Siria y Nepal, junto con la crítica interna sobre la política de asentamientos, podría obligar al gobierno de Eisenkot a adoptar posturas más conciliadoras o a reforzar la coordinación con la ONU para evitar incidentes similares. La evolución de la crisis de los asentamientos también podría afectar la capacidad del gobierno para gestionar otras controversias, incluido este incidente.",
+      "cuestiones_pendientes": "- Resultado y alcance de la investigación interna israelí sobre el ataque.  \n- Decisión sobre la realización de una investigación independiente solicitada por Siria y Nepal.  \n- Medidas de compensación o reconocimiento a los familiares de los cascos azules fallecidos.  \n- Impacto del incidente en la relación operativa entre el ejército israelí y la UNDOF.  \n- Repercusiones políticas internas en Israel derivadas de la combinación de la crisis diplomática por el ataque y la polémica por la expansión de asentamientos en Cisjordania.  \n- Posibles ajustes en los protocolos de coordinación entre fuerzas militares y misiones de paz en zonas de conflicto."
+    },
+    "medios": {
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/mundo/oriente-proximo/20261218/muerte-cascos-azules-expansion-asentamientos-cisjordania-primeras-crisis-internacionales-eisenkot/1003744498884_0.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261216/11710261/israel-mata-error-dos-cascos-azules-onu-operativo-siria-ocupa.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 2,
+      "total_medios": 2
+    },
+    "ids_noticias": [
+      "chvBdR",
+      "raK8o0"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "chvBdR",
+        "title": "Israel mata “por error” a cuatro cascos azules de la ONU durante un operativo en Siria",
+        "url": "https://www.lavanguardia.com/internacional/20261216/11710261/israel-mata-error-dos-cascos-azules-onu-operativo-siria-ocupa.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-18T06:58:53.273Z"
+      },
+      {
+        "id": "raK8o0",
+        "title": "La muerte de 4 cascos azules y la expansión de asentamientos en Cisjordania, primeras crisis internacionales para Eisenkot",
+        "url": "https://www.elespanol.com/mundo/oriente-proximo/20261218/muerte-cascos-azules-expansion-asentamientos-cisjordania-primeras-crisis-internacionales-eisenkot/1003744498884_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-18T06:56:40.314Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "internacional",
+      "news_id": "israel-cascos-azules-siria",
+      "news_title": "Un ataque israelí mata por error a cuatro cascos azules de la ONU en el sur de Siria",
+      "news_url": "https://www.lavanguardia.com/internacional/20261216/11710261/israel-mata-error-dos-cascos-azules-onu-operativo-siria-ocupa.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/un-ataque-israeli-mata-por-error-a-cuatro-cascos-azules-de-la-onu-en-el-sur-de-siria/"
+    },
+    "id": "4390dce5da5884ccaeb0049ae9a3550e",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AEKyo2Bn6xizt2tIDICrPki'}}",
+      "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/03/22/69c02c5c3851d.r_d.2977-2212.jpeg",
+      "fecha_intento": "2026-12-18T07:46:11.691444+00:00"
+    }
+  },
+  {
+    "tema": "Bruselas retiene 1.555 millones a España y la AIReF afea la falta de una estrategia fiscal creíble",
+    "fecha_analisis": "2026-12-18T08:33:45.684114",
+    "secciones": {
+      "contexto": "Bruselas ha retenido 1.555 millones de euros del último tramo de los fondos de recuperación destinados a España, alegando incumplimientos de la normativa de lobbies y de la compra de pulseras antimaltrato. Paralelamente, la Autoridad Independiente de Responsabilidad Fiscal (AIReF) ha señalado que el Gobierno de Pedro Sánchez carece de una estrategia fiscal de medio plazo creíble y que no ha respetado la regla de gasto nacional, exigiendo la presentación de un Plan Económico‑Financiero para corregir el desfase. Ambas situaciones se enmarcan en la gestión de los recursos públicos y la supervisión de la disciplina fiscal en el contexto de la recuperación económica post‑pandemia.",
+      "desarrollo": "La Comisión Europea ha decidido suspender el pago de 1.554,8 millones de euros del último desembolso de los fondos de recuperación, argumentando que España no ha cumplido siete de los 148 objetivos pactados en el marco del plan. El importe total que el país recibiría, una vez descontado el anticipo inicial, asciende a 21.322 millones de euros, compuestos por 17.192 millones en subvenciones y 4.130 millones en préstamos. La suspensión se fundamenta en la supuesta infracción de la legislación sobre actividades de lobby y en la adquisición de pulseras antimaltrato, consideradas como incumplimientos de los criterios de elegibilidad. El Gobierno español dispone de un plazo de dos meses para remitir a Bruselas la documentación que demuestre el cumplimiento de los compromisos pendientes.\n\nEn el mismo periodo, la AIReF ha emitido un informe crítico respecto a la política fiscal del Ejecutivo. El organismo destaca la ausencia de una estrategia fiscal de medio plazo que sea “verdaderamente creíble y realista”, y denuncia el incumplimiento de la regla de gasto nacional por parte de la Administración Central. La AIReF solicita la elaboración y aprobación de un Plan Económico‑Financiero que permita corregir el desfase fiscal y advierte de los riesgos técnicos y de transparencia que genera la falta de nuevos Presupuestos Generales del Estado. El Ministerio de Hacienda ha rechazado las recomendaciones de la AIReF, argumentando que los planes actuales son suficientes y que la situación se justifica por factores extraordinarios.\n\nAmbas instancias de supervisión –la Comisión Europea y la AIReF– coinciden en señalar deficiencias en la gestión de los compromisos presupuestarios y en la necesidad de documentación o planes que acrediten el cumplimiento de los requisitos establecidos. Sin embargo, mientras la Comisión se centra en el cumplimiento de objetivos específicos vinculados a los fondos de recuperación, la AIReF aborda la sostenibilidad fiscal a medio plazo y la observancia de la regla de gasto, lo que implica un ámbito más amplio de la política económica.",
+      "cronologia": "- Suspensión por parte de la Comisión Europea del pago de 1.554,8 millones de euros, con un plazo de dos meses para que España presente la documentación acreditativa.  \n- Emisión del informe de la AIReF que critica la falta de una estrategia fiscal creíble y el incumplimiento de la regla de gasto, y que solicita la presentación de un Plan Económico‑Financiero.  \n- Rechazo del Ministerio de Hacienda a las recomendaciones de la AIReF, justificando la suficiencia de los planes actuales y la existencia de factores extraordinarios.",
+      "situacion_actual": "España mantiene la retención de 1.555 millones de euros de los fondos de recuperación, mientras el Gobierno elabora la documentación requerida para demostrar el cumplimiento de los objetivos pendientes. En paralelo, la AIReF mantiene su posición de que el Gobierno debe presentar un Plan Económico‑Financiero y aprobar nuevos Presupuestos Generales para garantizar la transparencia y la sostenibilidad fiscal. El Ministerio de Hacienda sigue sin aceptar las recomendaciones de la AIReF, lo que mantiene abierta la discusión sobre la estrategia fiscal del Ejecutivo.",
+      "perspectivas_informativas": "Los próximos pasos dependerán de la capacidad del Gobierno para acreditar el cumplimiento de los objetivos señalados por la Comisión Europea dentro del plazo establecido. La respuesta de Bruselas a la documentación presentada determinará si se desbloquea el pago retenido. En el ámbito fiscal, la presión de la AIReF podría intensificarse si el Ejecutivo no adopta un Plan Económico‑Financiero y no aprueba nuevos presupuestos, lo que podría derivar en nuevas evaluaciones o recomendaciones. La interacción entre ambas supervisiones podría influir en la percepción internacional de la gestión económica española y en la disponibilidad futura de fondos europeos.",
+      "cuestiones_pendientes": "- ¿Qué documentación concreta presentará España para acreditar el cumplimiento de los siete objetivos incumplidos y lograr el desbloqueo de los 1.555 millones de euros?  \n- ¿Cuál será la respuesta de la Comisión Europea a la documentación entregada y en qué plazo se tomará una decisión definitiva?  \n- ¿El Gobierno adoptará un Plan Económico‑Financiero que satisfaga las exigencias de la AIReF y aprobará nuevos Presupuestos Generales del Estado?  \n- ¿Cómo influirá la postura del Ministerio de Hacienda, que rechaza las recomendaciones de la AIReF, en la evolución de la política fiscal y en la relación con la autoridad de supervisión?  \n- ¿Existirán repercusiones adicionales en la asignación de futuros fondos de recuperación si persisten los incumplimientos o la falta de una estrategia fiscal creíble?"
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-suspende-1-555-millones-ultimo-pago-fondos-espana-por-incumplir-ley-lobbies-compra-pulseras-antimaltrato_7074692_0.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/invertia/economia/macroeconomia/20261218/airef-critica-sanchez-no-verdadera-estrategia-fiscal-cumplido-regla-gasto/1003744499027_0.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 2,
+      "total_medios": 2
+    },
+    "ids_noticias": [
+      "BG4F7V",
+      "0yFJHb"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "BG4F7V",
+        "title": "Bruselas suspende 1.555 millones del último pago de fondos a España por incumplir la ley de 'lobbies' y la compra de pulseras antimaltrato",
+        "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-suspende-1-555-millones-ultimo-pago-fondos-espana-por-incumplir-ley-lobbies-compra-pulseras-antimaltrato_7074692_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:12.099Z"
+      },
+      {
+        "id": "0yFJHb",
+        "title": "La AIReF critica que Sánchez no ha tenido una \"verdadera\" estrategia fiscal y que no haya cumplido con la regla de gasto",
+        "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261218/airef-critica-sanchez-no-verdadera-estrategia-fiscal-cumplido-regla-gasto/1003744499027_0.html",
+        "newspaper": "El Español",
+        "date": "2026-12-18T06:56:17.168Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "bruselas-fondos-airef-fiscal",
+      "news_title": "Bruselas retiene 1.555 millones a España y la AIReF afea la falta de una estrategia fiscal creíble",
+      "news_url": "https://www.20minutos.es/nacional/bruselas-suspende-1-555-millones-ultimo-pago-fondos-espana-por-incumplir-ley-lobbies-compra-pulseras-antimaltrato_7074904_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/bruselas-retiene-1-555-millones-a-espana-y-la-airef-afea-la-falta-de-una-estrategia-fiscal-creible/"
+    },
+    "id": "cbc9e7f45a055e6399eb6d02aad4cf18",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Ao2laIeZZwfXwjAxHYLuUjg'}}",
+      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/09/16/6aaa73ddf16929-29555237.jpeg",
+      "fecha_intento": "2026-12-18T07:46:02.260170+00:00"
+    }
+  },
+  {
+    "tema": "Una oleada de ciberataques golpea a la Agencia Tributaria y a grandes plataformas digitales",
+    "fecha_analisis": "2026-12-18T08:32:42.512400",
+    "secciones": {
+      "contexto": "Una serie de ciberataques se ha extendido en los últimos días contra organismos de la Administración pública española y diversas plataformas digitales. Entre los afectados se encuentran la Agencia Tributaria (AEAT), el Ministerio del Interior y la Dirección General de Tráfico (DGT), la empresa pública AENA, la Organización Nacional de Trasplantes (ONT), las compañías ferroviarias Adif y Renfe, la plataforma de pagos Redsys, y los servicios de reserva y anuncios online Booking y Milanuncios. Los incidentes se han comunicado de forma gradual y comparten la característica de haber utilizado técnicas de acceso no autorizado a sistemas internos mediante credenciales robadas.",
+      "desarrollo": "La AEAT confirmó que, entre el 4 y el 9 de diciembre, se produjeron consultas masivas no autorizadas de nombres y apellidos de contribuyentes a partir del NIF, a través del formulario del modelo 289, que sirve para la declaración informativa anual de cuentas financieras. El acceso a los servicios restringidos de la sede electrónica se realizó mediante credenciales comprometidas, lo que permitió la extracción de datos personales sin que se vieran afectadas las declaraciones tributarias, cuentas bancarias ni contraseñas. La propia agencia precisó que la información obtenida no permite la identificación completa de los contribuyentes ni la realización de trámites en su nombre.\n\nParalelamente, el Ministerio del Interior y la DGT confirmaron haber sido objeto de intrusiones, aunque los detalles específicos de los datos comprometidos no fueron divulgados. La empresa AENA informó de un ataque el martes anterior a la publicación de los informes, mientras que la ONT sufrió una brecha el viernes previo. Adif y Renfe habían sido vulnerados hace más de un mes, según los comunicados oficiales. En el sector privado, la plataforma de pagos Redsys, utilizada por los bancos para transacciones electrónicas, también fue blanco de un ataque, al igual que los portales de reservas Booking y el sitio de anuncios clasificados Milanuncios. Los ataques recientes comparten la utilización de un “agente ofensivo” que, según los informes, se ha empleado en varios de los incidentes, aunque no se ha especificado si se trata de ransomware, malware o técnicas de phishing.",
+      "cronologia": "- 4‑9 de diciembre: consultas masivas no autorizadas en la AEAT mediante el modelo 289, usando credenciales robadas.  \n- Hace más de un mes: incidentes de ciberataques contra Adif y Renfe.  \n- Viernes anterior a la publicación (probablemente 13 de diciembre): ataque a la Organización Nacional de Trasplantes.  \n- Martes anterior a la publicación (probablemente 12 de diciembre): ataque a AENA.  \n- Noche anterior a la publicación (14 de diciembre): confirmación de intrusiones en el Ministerio del Interior y la DGT.  \n- Fechas no precisas: compromisos de Booking, Milanuncios y Redsys dentro de la misma ola de ataques.",
+      "situacion_actual": "La AEAT ha admitido la brecha y ha asegurado que la información extraída no permite la realización de fraudes financieros ni la suplantación de identidad. Las demás entidades afectadas han emitido comunicados que confirman la existencia de los incidentes, pero sin detallar el alcance de los datos comprometidos. Las investigaciones están en curso, tanto por parte de los equipos de seguridad internos como de las autoridades competentes, para identificar a los responsables y evaluar la magnitud de los daños.",
+      "perspectivas_informativas": "Los ataques forman parte de una oleada global de ciberamenazas que ha afectado a múltiples sectores en los últimos meses. La coincidencia de fechas y la utilización de técnicas similares sugieren la posible existencia de un actor o grupo coordinado, aunque no se ha atribuido oficialmente la autoría. Las autoridades podrían intensificar las medidas de ciberseguridad, reforzar la gestión de credenciales y promover la colaboración entre organismos públicos y privados para compartir indicadores de amenaza. La evolución de la investigación y la publicación de informes técnicos determinarán si se implementan cambios regulatorios o se adoptan nuevas políticas de protección de datos a nivel nacional.",
+      "cuestiones_pendientes": "- Identificación del responsable o responsables de los ataques y su posible vinculación con otras brechas internacionales.  \n- Determinación exacta del volumen y la naturaleza de los datos comprometidos en cada entidad, especialmente en Booking, Milanuncios y Redsys.  \n- Evaluación del impacto a largo plazo en la confianza de los usuarios y en la operatividad de los servicios públicos y privados afectados.  \n- Definición de medidas correctivas y preventivas que serán adoptadas por la AEAT y otras instituciones para evitar reincidencias.  \n- Coordinación entre los diferentes organismos afectados para establecer protocolos de respuesta conjunta y compartir información de inteligencia sobre amenazas cibernéticas."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/lainformacion/economia-y-finanzas/hackeo-agencia-tributaria-roban-forma-masiva-nombres-apellidos-contribuyentes_7074979_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/economia/2026/12/17/6b242c54fc6c832a218b45d0.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/economia/20261218/11711358/ola-cibertaques-golpea-agencia-tributaria-booking-milanuncios-afecta-que-buscan-hackers.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 3,
+      "total_medios": 3
+    },
+    "ids_noticias": [
+      "qAV3pF",
+      "smXEdR",
+      "7JQRB2"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "qAV3pF",
+        "title": "La ola de cibertaques golpea a la Agencia Tributaria, Booking y Milanuncios: a quién afecta y qué buscan los hackers",
+        "url": "https://www.lavanguardia.com/economia/20261218/11711358/ola-cibertaques-golpea-agencia-tributaria-booking-milanuncios-afecta-que-buscan-hackers.html",
+        "newspaper": "La Vanguardia",
+        "date": "2026-12-18T06:58:28.777Z"
+      },
+      {
+        "id": "smXEdR",
+        "title": "Interior se suma a la oleada de ciberataques y pone en jaque la seguridad de empresas y Administración",
+        "url": "https://www.elmundo.es/economia/2026/12/17/6b242c54fc6c832a218b45d0.html",
+        "newspaper": "El Mundo",
+        "date": "2026-12-18T06:57:37.873Z"
+      },
+      {
+        "id": "7JQRB2",
+        "title": "'Hackeo' a la Agencia Tributaria: roban de forma \"masiva\" nombres y apellidos de contribuyentes",
+        "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hackeo-agencia-tributaria-roban-forma-masiva-nombres-apellidos-contribuyentes_7074979_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:12.513Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "ciberataques-aeat-plataformas",
+      "news_title": "Una oleada de ciberataques golpea a la Agencia Tributaria y a grandes plataformas digitales",
+      "news_url": "https://www.lavanguardia.com/economia/20261218/11711358/ola-cibertaques-golpea-agencia-tributaria-booking-milanuncios-afecta-que-buscan-hackers.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/una-oleada-de-ciberataques-golpea-a-la-agencia-tributaria-y-a-grandes-plataformas-digitales/"
+    },
+    "id": "087d48c10147acfc6c2d9efd9a761ad5",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Axusinh9d_O34cHpS5t8_QU'}}",
+      "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/03/16/69b7ba416b21f.r_d.3287-2321.jpeg",
+      "fecha_intento": "2026-12-18T07:45:53.210888+00:00"
+    }
+  },
+  {
+    "tema": "La reapertura del AVE Madrid-Sevilla convive con dudas técnicas y un sistema de seguridad de 1992",
+    "fecha_analisis": "2026-12-18T08:31:38.770581",
+    "secciones": {
+      "contexto": "La línea de alta velocidad que une Madrid y Sevilla quedó paralizada tras el accidente de Urda, en Toledo, que provocó la muerte de 69 personas. La suspensión se extendió durante aproximadamente cincuenta días, periodo en el que se llevaron a cabo diversas reuniones entre autoridades del Gobierno, el Ministerio de Transportes y la entidad gestora de la infraestructura ferroviaria, Adif, con el objetivo de garantizar la seguridad antes de reanudar el servicio. La reapertura se produce en un contexto de incertidumbre entre los usuarios y de dudas técnicas sobre el sistema de señalización que controla la circulación de los trenes.",
+      "desarrollo": "Tras el accidente, el vicepresidente del Gobierno y ministro de Transportes, Carlos Cuerpo, manifestó en una reunión telemática celebrada el 14 de diciembre, desde Miami, sus reservas respecto a la puesta en servicio de la línea Madrid‑Sevilla. Según fuentes ministeriales citadas por la prensa, Cuerpo solicitó a los técnicos de Adif una información exhaustiva sobre los procedimientos de seguridad, y se organizaron al menos tres encuentros posteriores para revisar los protocolos antes de autorizar la circulación.  \n\nEl Ministerio de Transportes informó, en una convocatoria de urgencia al consejero andaluz de Fomento, Mario Muñoz‑Atanet, que los trenes que operen en la ruta continuarán utilizando el sistema de seguridad LZB, implantado en 1992, al menos durante un año más. El cambio al sistema europeo ERTMS, previsto inicialmente para finales de 2023 y pospuesto a principios de 2027 tras el accidente, se ha retrasado nuevamente, estimándose ahora su implementación definitiva para finales de 2024 o, en el peor de los casos, a inicios de 2028.  \n\nEl primer AVE que volvió a circular por la ruta, el tren 02080, partió de la estación Almudena Grandes‑Puerta de Atocha a las 08:01, con un minuto de retraso respecto al horario programado, y llegó a la estación Santa Justa en Sevilla tras 470 kilómetros. El tiempo previsto era de dos horas y treinta‑y‑nueve minutos, pero el recorrido se extendió a dos horas y cincuenta‑y‑tres minutos debido a limitaciones de velocidad en varios tramos y a una parada de dieciséis minutos junto a Adamuz, donde el tren esperó catorce minutos en el punto de referencia horaria.  \n\nA nivel de usuarios, persiste una sensación de inseguridad. José Manuel Herrera, de 63 años, que regresaba de Barcelona a Huelva, manifestó su temor al abordar el AVE en Atocha, indicando que “está un poco asustada” y que “no olvida lo que ha ocurrido”. Otros viajeros mostraron mayor tranquilidad, especialmente los que partieron desde Sevilla, lo que evidencia una disparidad en la percepción de riesgo entre los usuarios de los dos extremos de la línea.",
+      "cronologia": "- Accidente de Urda (Toledo): 69 fallecidos (fecha exacta no especificada en los artículos).  \n- Cierre de la línea Madrid‑Sevilla: aproximadamente 50‑51 días.  \n- 14 de diciembre: reunión telemática en la que Carlos Cuerpo expresó dudas y solicitó información a Adif.  \n- Días posteriores: al menos dos reuniones adicionales para revisar la seguridad de la puesta en servicio.  \n- 51 días después del accidente: reanudación del servicio con el AVE 02080, salida a las 08:01 y llegada con 14 minutos de retraso respecto al horario previsto.  \n- 23 de diciembre (fecha de la declaración del Ministerio): confirmación de que el LZB seguirá en uso al menos un año más y que el cambio a ERTMS se pospone hasta finales de 2024 o principios de 2028.",
+      "situacion_actual": "El AVE Madrid‑Sevilla ha vuelto a operar, aunque con el sistema de señalización LZB de 1992, cuya vigencia se ha extendido al menos un año más. Las autoridades han llevado a cabo varias reuniones técnicas para validar la seguridad del servicio, pero persisten dudas entre algunos responsables políticos y entre los pasajeros, que recuerdan el accidente y expresan temor al viajar. El tiempo de viaje se ha alargado ligeramente respecto al planificado, debido a limitaciones de velocidad y a paradas imprevistas en el trayecto.",
+      "perspectivas_informativas": "Se anticipa que la sustitución del LZB por el sistema ERTMS seguirá siendo objeto de seguimiento por parte del Ministerio de Transportes y de la administración autonómica de Andalucía. La fecha de implementación definitiva, ahora estimada entre finales de 2024 y principios de 2028, dependerá de la conclusión de los trabajos de adaptación tecnológica y de la obtención de los certificados de seguridad correspondientes. Asimismo, se espera que se continúen las evaluaciones operativas y que se publiquen informes de seguimiento que puedan influir en la percepción pública y en la toma de decisiones de los responsables.",
+      "cuestiones_pendientes": "- Confirmación del calendario exacto para la sustitución del LZB por ERTMS y los hitos técnicos que deben cumplirse.  \n- Resultados de las auditorías de seguridad realizadas tras la reapertura y su divulgación pública.  \n- Medidas específicas para restaurar la confianza de los pasajeros que aún expresan temor, incluyendo posibles campañas de información o mejoras en la comunicación de protocolos de seguridad.  \n- Evaluación del impacto de las limitaciones de velocidad y de las paradas imprevistas en la puntualidad y en la experiencia del usuario.  \n- Seguimiento de la postura de los responsables políticos, en particular la evolución de las dudas expresadas por el vicepresidente del Gobierno y su posible influencia en futuras decisiones regulatorias."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/nacional/miedo-se-sube-ave-madrid-sevilla-dia-su-reapertura-estoy-un-poco-asustada-no-olvido-que-ha-ocurrido_7074803_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 3,
+        "urls": [
+          "https://www.abc.es/espana/cuerpo-manifesto-dudas-sobre-reapertura-ave-reunion-20261217212946-nt.html",
+          "https://www.abc.es/espana/andalucia/ave-madridsevilla-circulara-sistema-seguridad-1992-ano-20261217200931-nts.html",
+          "https://www.abc.es/economia/recorremos-kilometro-kilometro-primer-ave-madridsevilla-tras-20261217173722-ntrc.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 4,
+      "total_medios": 2
+    },
+    "ids_noticias": [
+      "jW50CQ",
+      "ZyOZKx",
+      "BnmDD6",
+      "VSndGl"
+    ],
+    "articulos_referenciados": [
+      {
+        "id": "jW50CQ",
+        "title": "El miedo se sube al AVE Madrid-Sevilla en el día de su reapertura: \"Estoy un poco asustada, no olvido lo que ha ocurrido\"",
+        "url": "https://www.20minutos.es/nacional/miedo-se-sube-ave-madrid-sevilla-dia-su-reapertura-estoy-un-poco-asustada-no-olvido-que-ha-ocurrido_7074803_0.html",
+        "newspaper": "20 Minutos",
+        "date": "2026-12-18T01:00:20.215Z"
+      },
+      {
+        "id": "ZyOZKx",
+        "title": "Cuerpo manifestó sus dudas sobre la reapertura del AVE en una reunión el pasado lunes",
+        "url": "https://www.abc.es/espana/cuerpo-manifesto-dudas-sobre-reapertura-ave-reunion-20261217212946-nt.html",
+        "newspaper": "ABC",
+        "date": "2026-12-17T21:27:51.933Z"
+      },
+      {
+        "id": "BnmDD6",
+        "title": "El AVE Madrid-Sevilla circulará con el sistema de seguridad de 1992 al menos un año más",
+        "url": "https://www.abc.es/espana/andalucia/ave-madridsevilla-circulara-sistema-seguridad-1992-ano-20261217200931-nts.html",
+        "newspaper": "ABC",
+        "date": "2026-12-17T21:27:25.016Z"
+      },
+      {
+        "id": "VSndGl",
+        "title": "Recorremos, kilómetro a kilómetro, el primer AVE Madrid-Sevilla tras el accidente de Urda",
+        "url": "https://www.abc.es/economia/recorremos-kilometro-kilometro-primer-ave-madridsevilla-tras-20261217173722-ntrc.html",
+        "newspaper": "ABC",
+        "date": "2026-12-17T21:27:25.562Z"
+      }
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-18-08-13.html",
+      "fecha_newsletter": "2026-12-18-08-13",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "ave-madrid-sevilla-reapertura-lzb",
+      "news_title": "La reapertura del AVE Madrid-Sevilla convive con dudas técnicas y un sistema de seguridad de 1992",
+      "news_url": "https://www.abc.es/espana/andalucia/ave-madridsevilla-circulara-sistema-seguridad-1992-ano-20261217200931-nts.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-reapertura-del-ave-madrid-sevilla-convive-con-dudas-tecnicas-y-un-sistema-de-seguridad-de-1992/"
+    },
+    "id": "ad4f8f4a3719cd6b66bf9e5850b2e8bc",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AHyc9IzX5y9MK9-p0NMW6kS'}}",
+      "imagen_url": "https://imagenes.20minutos.es/uploads/imagenes/2026/12/17/6b241078acf217-42020053.gif",
+      "fecha_intento": "2026-12-18T07:45:44.024837+00:00"
+    }
+  },
+  {
     "tema": "La condena del caso Kitchen sacude la transición política en España",
     "fecha_analisis": "2026-12-17T07:45:52.187637",
     "secciones": {
@@ -188,9 +1674,9 @@
     "id": "78e7dca9d191d5bbfd5a676369f1c43a",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AgSUfySlyyv7X94_I3IhRch'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A_I8ofIMm3rt_whSxKG1xdK'}}",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/2CW4QHSXXJBFZHQPGO4VUQCJOQ.jpg?auth=fdafea070934cd2c7312e9206a56bc8253a4f6e05ee4a078603eeaafaf6df7b5&width=414",
-      "fecha_intento": "2026-12-17T06:48:35.718010+00:00"
+      "fecha_intento": "2026-12-18T07:45:30.935154+00:00"
     }
   },
   {
@@ -315,9 +1801,9 @@
     "id": "92e76d134db91d9f5fb79ac18f2a3454",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A_NIONyEa4YnP52RGjmQX_n'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Au597iOgdH6PLwbCmIEi3Pd'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/files/fp/uploads/imagenes/2026/12/14/6b1ff2b730fca2-06348772.r_d.1013-293-4142.jpeg",
-      "fecha_intento": "2026-12-17T06:48:26.604126+00:00"
+      "fecha_intento": "2026-12-18T07:45:21.105739+00:00"
     }
   },
   {
@@ -410,9 +1896,9 @@
     "id": "3745edcc80ee2a7a43ec3dbdd406c555",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AXMARRTi-EEvJklLb_PDvV4'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AeKt6Gw3OFJvhMJEai7vZKl'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426482.jpg?p=c:1728:971:nowe:52:126/w:1706/h:960&h=1HLNvdd-",
-      "fecha_intento": "2026-12-17T06:48:18.105550+00:00"
+      "fecha_intento": "2026-12-18T07:45:09.225259+00:00"
     }
   },
   {
@@ -463,9 +1949,9 @@
     "id": "dda08b442caf378679d9c8cc3fd9ef91",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A92P3ksHz7yXi0vYC45sHaN'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AMJUzT9bHSD8QzUStbssE0D'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11381743.jpg?p=c:505:284:nowe:289:66/w:1024/h:576&h=X8JMybBA",
-      "fecha_intento": "2026-12-17T06:48:09.192468+00:00"
+      "fecha_intento": "2026-12-18T07:45:00.316918+00:00"
     }
   },
   {
@@ -581,9 +2067,9 @@
     "id": "71040c733a1284689bbc6e1d56952673",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A1r9qFHn5YAE8NsvyxMFiPw'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AmdAs6wAebcojAN_zEYwq3g'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10763555.jpg?p=w:1706/h:960&h=Pi6t-l-C",
-      "fecha_intento": "2026-12-17T06:47:55.272189+00:00"
+      "fecha_intento": "2026-12-18T07:44:50.178904+00:00"
     }
   },
   {
@@ -634,9 +2120,9 @@
     "id": "7d57c28e101fe9476e4de355ea84fb3f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AnpS2-ls-qiW6RCIJwI_Lyn'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AOpyixGQEmixfm8OB658Mnb'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/files/fp/uploads/imagenes/2026/09/29/6abb0c6e721c28-40187159.r_d.1493-905-2133.jpeg",
-      "fecha_intento": "2026-12-17T06:47:40.316275+00:00"
+      "fecha_intento": "2026-12-18T07:44:40.899847+00:00"
     }
   },
   {
@@ -756,9 +2242,9 @@
     "id": "07d784b82287f648ae13ce5f40f9eee8",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AhCg13EiFdH3RS4iZcbi_5d'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AC4EnfeVc9vMUOyyT8cL8Qs'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/files/fp/uploads/imagenes/2026/12/16/6b22e1b020f246-72715037.r_d.710-269-3333.jpeg",
-      "fecha_intento": "2026-12-17T06:47:26.390648+00:00"
+      "fecha_intento": "2026-12-18T07:44:32.759544+00:00"
     }
   },
   {
@@ -910,9 +2396,9 @@
     "id": "35006b83df22aa04a5704c0b6c2b8475",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AJYhx6ViunIRWcF3WokL8zU'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AzGuv8jpVyTV1rBSpjCMqU4'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426506.jpg?p=c:4000:2253:nowe:0:164/w:1706/h:960&h=IvJ64whP",
-      "fecha_intento": "2026-12-17T06:47:11.747992+00:00"
+      "fecha_intento": "2026-12-18T07:44:23.126330+00:00"
     }
   },
   {
@@ -986,9 +2472,9 @@
     "id": "311baa643da7aa564967afe740414143",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ABUgTNnuu1i7mMbx7U7irot'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Asu5fOfFc3hewECwImPLckk'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2023/10/20/li_carteles-viviendas-venta-escaparate-inmobiliaria-barrio-almagro-12-marzo-1.jpeg",
-      "fecha_intento": "2026-12-17T06:46:57.868155+00:00"
+      "fecha_intento": "2026-12-18T07:44:12.451471+00:00"
     }
   },
   {
@@ -1039,9 +2525,9 @@
     "id": "30c1574d68ddccbf44c35e1d123265e9",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A4SnQxjiapCtvl0GYaC9SEU'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ANzfTG_G9oEdkL0i94gE4Gu'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426544.jpg?p=g:fp:0.48:0.17/w:1706/h:960&h=22rEQpyU",
-      "fecha_intento": "2026-12-17T06:46:49.422021+00:00"
+      "fecha_intento": "2026-12-18T07:44:03.280095+00:00"
     }
   },
   {
@@ -1090,9 +2576,9 @@
     "id": "a9f8cc576a888f1687046607420779b5",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AE3W5Ra9yAJxoI3X-LRI86O'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Af_m712XLn1rAaA_pjaqMh9'}}",
       "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957979112058.jpg",
-      "fecha_intento": "2026-12-17T06:46:40.410534+00:00"
+      "fecha_intento": "2026-12-18T07:43:55.070575+00:00"
     }
   },
   {
@@ -1212,9 +2698,9 @@
     "id": "86054dab09c5e97b4bec14186d6dd3a8",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A84iavelzsuCIV1NDg7zUQr'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A3N3UnP-2akxTilMJQDUxsh'}}",
       "imagen_url": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/16/1509397860-k78-U40913614615ShE-1200x840@diario_abc.jpg",
-      "fecha_intento": "2026-12-17T06:46:25.152498+00:00"
+      "fecha_intento": "2026-12-18T07:43:42.795601+00:00"
     }
   },
   {
@@ -1265,9 +2751,9 @@
     "id": "f22ab800de7bb20b210e4576c72d454b",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AfAEkoGvNiC4ElX9OjJ3cgi'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AH5cWgAFsLHJmX2jiEklzKN'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2024/11/26/gisele-pelicot.jpeg",
-      "fecha_intento": "2026-12-17T06:46:10.916862+00:00"
+      "fecha_intento": "2026-12-18T07:43:31.999489+00:00"
     }
   },
   {
@@ -5232,9 +6718,9 @@
     "id": "cd75ef6863aadd95d028f71cdf0ca63f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'The aspect ratio is not supported.', 'code': 36003, 'type': 'OAuthException', 'error_subcode': 2207009, 'is_transient': False, 'error_user_msg': 'No se puede publicar la imagen enviada con la relación de aspecto (). Envía una imagen con una relación de aspecto válida.', 'error_user_title': 'Relación de aspecto no válida', 'fbtrace_id': 'AbYUiLdIRXZy_oWIvhYtrLi'}}",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': 'The aspect ratio is not supported.', 'code': 36003, 'type': 'OAuthException', 'error_subcode': 2207009, 'is_transient': False, 'error_user_msg': 'No se puede publicar la imagen enviada con la relación de aspecto (). Envía una imagen con una relación de aspecto válida.', 'error_user_title': 'Relación de aspecto no válida', 'fbtrace_id': 'APNQlZO69l8T8EOkutli6I3'}}",
       "imagen_url": "https://www.20minutos.es/images/Trust-Logo-Horizontal.svg",
-      "fecha_intento": "2026-12-17T06:45:56.891722+00:00"
+      "fecha_intento": "2026-12-18T07:43:21.602520+00:00"
     }
   },
   {
