@@ -61,13 +61,13 @@ class ProcesarNewsletterTests(unittest.TestCase):
 
     def test_ejecutar_genera_por_noticia_y_omite_existentes(self):
         noticias = [
-            {"id": "n1", "title": "N1", "url": "u1", "newspaper": "A", "date": "2026-01-01"},
-            {"id": "a1", "title": "A1", "url": "u2", "newspaper": "B", "date": "2026-01-01"},
-            {"id": "n2", "title": "N2", "url": "u3", "newspaper": "C", "date": "2026-01-01"},
-            {"id": "b1", "title": "B1", "url": "u4", "newspaper": "D", "date": "2026-01-01"},
-            {"id": "n3", "title": "N3", "url": "u5", "newspaper": "E", "date": "2026-01-01"},
-            {"id": "c1", "title": "C1", "url": "u6", "newspaper": "F", "date": "2026-01-01"},
-            {"id": "c2", "title": "C2", "url": "u7", "newspaper": "G", "date": "2026-01-01"},
+            {"id": "n1", "title": "N1", "url": "u1", "newspaper": "A", "date": "2026-01-01", "tags": ["Política", "España", "Rumor"]},
+            {"id": "a1", "title": "A1", "url": "u2", "newspaper": "B", "date": "2026-01-01", "tags": ["política"]},
+            {"id": "n2", "title": "N2", "url": "u3", "newspaper": "C", "date": "2026-01-01", "tags": ["Economía"]},
+            {"id": "b1", "title": "B1", "url": "u4", "newspaper": "D", "date": "2026-01-01", "tags": ["economia"]},
+            {"id": "n3", "title": "N3", "url": "u5", "newspaper": "E", "date": "2026-01-01", "tags": ["Internacional", "Exclusiva"]},
+            {"id": "c1", "title": "C1", "url": "u6", "newspaper": "F", "date": "2026-01-01", "tags": ["UE"]},
+            {"id": "c2", "title": "C2", "url": "u7", "newspaper": "G", "date": "2026-01-01", "tags": ["internacional"]},
         ]
 
         def fake_buscar(tema):
@@ -87,6 +87,7 @@ class ProcesarNewsletterTests(unittest.TestCase):
         with patch.object(pn, "_leer_html", return_value=HTML_EJEMPLO), \
              patch.object(pn, "_escribir_texto_atomico") as escribir_html, \
              patch.object(pn, "cargar_noticias_toon", return_value=noticias), \
+             patch.object(pn, "cargar_tags", return_value=["Economía", "España", "Internacional", "Política", "UE"]), \
              patch.object(pn, "buscar_analisis_por_titulo", side_effect=fake_buscar), \
              patch.object(pn, "generar_analisis_por_ids", side_effect=fake_generar) as gen, \
              patch.object(pn, "guardar_analisis", side_effect=lambda a: (guardados.append(a) or ("añadido", len(guardados)))) as guardar, \
@@ -121,9 +122,13 @@ class ProcesarNewsletterTests(unittest.TestCase):
         self.assertEqual(guardados[0]["newsletter"]["section"], "internacional")
         self.assertEqual(guardados[0]["newsletter"]["elpanoramax_url"], "https://elpanoramax.com/analisis/inter-1/")
         self.assertEqual(guardados[0]["ids_noticias"], ["n3", "c1", "c2"])
+        self.assertEqual(guardados[0]["tags_noticias"], ["Internacional", "UE"])
+        self.assertNotIn("articulos_referenciados", guardados[0])
         self.assertEqual(guardados[1]["newsletter"]["news_id"], "n1")
         self.assertEqual(guardados[1]["newsletter"]["section"], "destacada")
         self.assertEqual(guardados[1]["newsletter"]["elpanoramax_url"], "https://elpanoramax.com/analisis/destacada/")
+        self.assertEqual(guardados[1]["tags_noticias"], ["España", "Política"])
+        self.assertNotIn("articulos_referenciados", guardados[1])
         escribir_html.assert_called_once()
         html_guardado = escribir_html.call_args.args[1]
         self.assertIn('data-elpanoramax-url="https://elpanoramax.com/analisis/destacada/"', html_guardado)

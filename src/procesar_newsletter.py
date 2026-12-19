@@ -21,9 +21,11 @@ from src.instagram import publicar_pendientes_en_instagram
 from src.utils import (
     buscar_analisis_por_titulo,
     cargar_noticias_toon,
+    cargar_tags,
     eliminar_analisis_antiguos,
+    extraer_tags_unicos,
     guardar_analisis,
-    obtener_id_noticia,
+    seleccionar_noticias_por_ids,
     url_noticia_elpanoramax,
 )
 
@@ -292,34 +294,19 @@ def _extraer_items_noticias(html: str) -> List[Dict[str, Any]]:
     return items
 
 
-def _build_referencias(
-    ids: List[str], noticias: List[Dict[str, Any]]
-) -> Tuple[List[str], List[Dict[str, Any]]]:
-    indice: Dict[str, Dict[str, Any]] = {}
-    for n in noticias:
-        if not isinstance(n, dict):
-            continue
-        nid = obtener_id_noticia(n)
-        if nid and nid not in indice:
-            indice[nid] = n
-    faltantes = [i for i in ids if i not in indice]
-    if faltantes:
-        muestra = ", ".join(faltantes[:20])
-        sufijo = "..." if len(faltantes) > 20 else ""
-        raise ValueError(f"IDs no encontrados en el TOON: {muestra}{sufijo}")
-    refs = []
-    for i in ids:
-        n = indice[i]
-        refs.append(
-            {
-                "id": i,
-                "title": n.get("title") or "",
-                "url": n.get("url") or "",
-                "newspaper": n.get("newspaper") or "",
-                "date": n.get("date") or "",
-            }
-        )
-    return ids, refs
+def _seleccionar_y_etiquetar(
+    ids: List[str],
+    noticias: List[Dict[str, Any]],
+    tags_permitidos: Optional[List[str]] = None,
+) -> Tuple[List[str], List[Dict[str, Any]], List[str]]:
+    """Valida IDs contra el corpus y devuelve IDs, noticias seleccionadas y tags."""
+    noticias_seleccionadas = seleccionar_noticias_por_ids(noticias, ids)
+    ids_validos = [str(n.get("id")).strip() for n in noticias_seleccionadas]
+    return (
+        ids_validos,
+        noticias_seleccionadas,
+        extraer_tags_unicos(noticias_seleccionadas, tags_permitidos=tags_permitidos),
+    )
 
 
 def _git(*args: str) -> None:
@@ -390,6 +377,9 @@ def ejecutar(
     print("3) Cargando noticias desde TOON...")
     noticias = cargar_noticias_toon()
     print(f"   Cargadas {len(noticias)} noticias.")
+    print("3b) Cargando catálogo oficial de tags...")
+    tags_permitidos = cargar_tags()
+    print(f"   Tags permitidos: {len(tags_permitidos)}.")
 
     # Procesar de abajo hacia arriba del HTML para que las noticias del inicio
     # (más importantes/destacadas) se analicen al final, queden con fecha más
@@ -418,18 +408,21 @@ def ejecutar(
         if llamadas_realizadas > 0:
             _esperar_entre_llamadas(delay_seconds)
 
-        ids_validos, refs = _build_referencias(ids, noticias)
+        ids_validos, noticias_seleccionadas, tags_noticias = _seleccionar_y_etiquetar(
+            ids, noticias, tags_permitidos=tags_permitidos
+        )
         print(f"4.{idx}/{total}) Generando análisis por noticia ({len(ids_validos)} refs): {tema}")
         analisis = generar_analisis_por_ids(
             ids=ids_validos,
             tema=tema,
             modelo=modelo,
-            noticias=noticias,
+            noticias=noticias_seleccionadas,
+            tags_permitidos=tags_permitidos,
         )
         llamadas_realizadas += 1
 
         analisis["ids_noticias"] = ids_validos
-        analisis["articulos_referenciados"] = refs
+        analisis["tags_noticias"] = tags_noticias
         analisis["newsletter"] = {
             "archivo_html": str(ruta_html.relative_to(REPO_ROOT)) if ruta_html.is_relative_to(REPO_ROOT) else str(ruta_html),
             "fecha_newsletter": newsletter_fecha,

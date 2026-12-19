@@ -273,11 +273,56 @@ def cargar_tags():
 
     return tags
 
-def extraer_tags_unicos(noticias):
-    todos_tags = set()
-    for noticia in noticias:
-        todos_tags.update(noticia.get('tags', []))
-    return sorted(list(todos_tags))
+def extraer_tags_unicos(noticias, tags_permitidos=None):
+    """Extrae la unión deduplicada de tags de una colección de noticias.
+
+    Solo se consideran tags que sean cadenas no vacías. La deduplicación
+    ignora mayúsculas/minúsculas y espacios exteriores, pero conserva la
+    primera forma vista para no perder la grafía original.
+
+    Si ``tags_permitidos`` se proporciona, solo se incluyen tags cuya forma
+    normalizada exista en ese catálogo y se usa el nombre canónico del catálogo.
+    """
+    catalogo = None
+    if tags_permitidos is not None:
+        catalogo = {}
+        for tag_catalogo in tags_permitidos:
+            if not isinstance(tag_catalogo, str):
+                continue
+            tag_catalogo_limpio = tag_catalogo.strip()
+            if not tag_catalogo_limpio:
+                continue
+            clave_catalogo = _normalizar_texto_busqueda(tag_catalogo_limpio) or tag_catalogo_limpio.casefold()
+            # Conserva la primera forma canónica vista en el catálogo.
+            catalogo.setdefault(clave_catalogo, tag_catalogo_limpio)
+
+    tags_unicos = []
+    vistos = set()
+    for noticia in noticias or []:
+        if not isinstance(noticia, dict):
+            continue
+        tags_noticia = noticia.get("tags", [])
+        if isinstance(tags_noticia, str):
+            tags_noticia = [tags_noticia]
+        elif not isinstance(tags_noticia, (list, tuple, set)):
+            continue
+        for tag in tags_noticia:
+            if not isinstance(tag, str):
+                continue
+            tag_limpio = tag.strip()
+            if not tag_limpio:
+                continue
+            clave = _normalizar_texto_busqueda(tag_limpio) or tag_limpio.casefold()
+            if clave in vistos:
+                continue
+            if catalogo is not None:
+                tag_canonico = catalogo.get(clave)
+                if tag_canonico is None:
+                    continue
+                tag_limpio = tag_canonico
+            vistos.add(clave)
+            tags_unicos.append(tag_limpio)
+    return sorted(tags_unicos, key=lambda valor: (_normalizar_texto_busqueda(valor), valor.casefold(), valor))
 
 def _normalizar_texto_busqueda(valor):
     """Normaliza texto para búsquedas sin distinguir mayúsculas, tildes o puntuación."""

@@ -12,7 +12,14 @@ import sys
 
 from src.providers import analizar
 from src.topic import Topic
-from src.utils import cargar_noticias, cargar_noticias_toon, guardar_analisis, seleccionar_noticias_por_ids
+from src.utils import (
+    cargar_noticias,
+    cargar_noticias_toon,
+    cargar_tags,
+    extraer_tags_unicos,
+    guardar_analisis,
+    seleccionar_noticias_por_ids,
+)
 
 
 def generar_analisis_por_ids(
@@ -24,11 +31,15 @@ def generar_analisis_por_ids(
     noticias=None,
     callback_progreso=None,
     fuente="json",
+    tags_permitidos=None,
 ):
     """Genera un análisis usando solo noticias cuyos IDs se indican.
 
     El resultado es el mismo diccionario normalizado que produce la interfaz
     gráfica, porque reutiliza `Topic` y la fachada de proveedores.
+
+    `tags_permitidos` limita qué tags de noticias se guardan en `tags_noticias`.
+    Si es None, se carga el catálogo oficial de tags.
     """
     if not isinstance(tema, str) or not tema.strip():
         raise ValueError("Debes indicar un tema no vacío.")
@@ -41,14 +52,22 @@ def generar_analisis_por_ids(
     else:
         noticias_disponibles = noticias
 
+    if tags_permitidos is None:
+        tags_permitidos = cargar_tags()
+
     noticias_seleccionadas = seleccionar_noticias_por_ids(noticias_disponibles, ids)
     topic = Topic.from_selection(tema, tags or [], noticias_seleccionadas)
-    return analizar(
+    analisis = analizar(
         modelo,
         *topic.to_provider_inputs(),
         callback_progreso=callback_progreso,
         contexto_adicional=contexto_adicional,
     )
+    if isinstance(analisis, dict):
+        analisis["tags_noticias"] = extraer_tags_unicos(
+            noticias_seleccionadas, tags_permitidos=tags_permitidos
+        )
+    return analisis
 
 
 def _construir_parser():
