@@ -1,5 +1,954 @@
 [
   {
+    "tema": "Sánchez prevé aprobar un indulto parcial a Álvaro García Ortiz en el último Consejo de Ministros",
+    "fecha_analisis": "2026-12-21T08:33:33.887417",
+    "secciones": {
+      "contexto": "El ex fiscal general del Estado, Álvaro García Ortiz, fue condenado por el Tribunal Supremo a dos años de inhabilitación especial y una multa de 7 200 euros por la revelación de datos reservados vinculados a la filtración de correos entre el abogado del empresario Alberto González Amador, entonces pareja de la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, y el propio fiscal. La sentencia, con dos votos disidentes, se dictó en diciembre de 2025. Desde entonces, el caso ha sido citado por el presidente del Gobierno en funciones, Pedro Sánchez, como ejemplo de “lawfare” y de la supuesta “condescendencia” del poder judicial, argumentando que la causa es ficticia. En el contexto de la transición tras las elecciones del 29‑N de 2026, el Consejo de Ministros, presidido por Sánchez, incluyó en su orden del día la propuesta de un indulto parcial a García Ortiz, reduciendo a un mes la pena de inhabilitación que le quedaba por cumplir.",
+      "desarrollo": "La medida de gracia, presentada por el Ministerio de Justicia bajo la dirección de Félix Bolaños, cuenta con un informe favorable del ministro, pese a que el propio Tribunal Supremo había emitido un informe contrario al indulto. La propuesta, anunciada por RTVE el domingo previo a la reunión, consiste en eliminar la pena de inhabilitación especial, manteniéndose la multa y la indemnización a la víctima. La decisión se tomó en la última sesión del Consejo de Ministros del Gobierno en funciones, descrita como el “último acto de la era Sánchez”. Diversos medios señalaron que el indulto constituye el primer caso en la democracia española en el que un Ejecutivo en funciones concede un indulto a un alto cargo nombrado por él mismo. Históricamente, desde 1977 se han aprobado 494 indultos, pero ninguno a un fiscal general del Estado.\n\nEl anuncio generó una fuerte reacción política. El Partido Popular calificó la medida de “vergonzosa” y de “condescendencia enfermiza” con el delito, mientras que Vox la describió como una “traición a España”. Manos Limpias, a través de su abogado Víctor Soriano, anunció la intención de interponer un recurso ante el Tribunal Supremo para que el futuro Gobierno de Alberto Núñez Feijóo pueda solicitar la anulación del indulto, pese a que la Ley de Indulto establece su carácter irrevocable para el Ejecutivo que lo concede. Asimismo, se ha señalado que la medida podría ser objeto de revisión judicial, ya que el indulto no borra la condena, sino que perdona la pena de inhabilitación.",
+      "cronologia": "- Diciembre 2025: Sentencia del Tribunal Supremo que condena a García Ortiz a dos años de inhabilitación especial y multa.  \n- Meses posteriores: El Ministerio de Justicia remite los informes preceptivos del Ministerio Fiscal y del Tribunal a la cartera de Félix Bolaños, sin que se adopte una decisión inmediata.  \n- Domingo 20 de diciembre 2026: RTVE adelanta que el Consejo de Ministros incluirá la propuesta de indulto parcial en su orden del día.  \n- Lunes 21 de diciembre 2026: El Consejo de Ministros, presidido por Pedro Sánchez, aprueba el indulto parcial, reduciendo la pena de inhabilitación a un mes.  \n- Inmediatamente después: Manos Limpias comunica su intención de recurrir la medida ante el Tribunal Supremo; el PP y Vox emiten críticas públicas y solicitan explicaciones al Ejecutivo.",
+      "situacion_actual": "El indulto ha sido formalmente aprobado y comunicado por fuentes de Moncloa y por Europa Press. La medida queda registrada como la última decisión del Gobierno en funciones antes de la entrega de poderes al nuevo Ejecutivo, previsto para enero de 2027. La víctima, Alberto González Amador, y el Ministerio Fiscal han expresado su desacuerdo con la medida, aunque la indemnización y la multa permanecen vigentes. El recurso de Manos Limpias está en trámite, y la posibilidad de que el próximo Gobierno solicite la anulación del indulto depende de la interpretación del artículo 18 de la Ley de Indulto y de la jurisprudencia sobre la revocabilidad de actos de gracia concedidos en funciones.",
+      "perspectivas_informativas": "El caso plantea varias líneas de análisis. Jurídicamente, se debatirá la legitimidad de un indulto concedido por un Ejecutivo en funciones a un alto cargo nombrado por él mismo, a la luz de la Constitución y de la jurisprudencia existente. La posible anulación del indulto por el Tribunal Supremo, si se admite el recurso de Manos Limpias, abrirá una nueva frontera sobre la irrevocabilidad de los indultos. Políticamente, la medida refuerza la narrativa de Sánchez sobre la “falsedad” de ciertos procesos judiciales, pero también alimenta la acusación de “indultismo político” que el PP y Vox utilizan para criticar la gestión del Gobierno saliente. La reacción de la opinión pública y la cobertura mediática podrían influir en la percepción del nuevo Gobierno respecto a la continuidad o reforma del régimen de indultos.",
+      "cuestiones_pendientes": "- La resolución definitiva del recurso interpuesto por Manos Limpias y la posible anulación del indulto por el Tribunal Supremo.  \n- La interpretación de la normativa de indultos en el contexto de un Gobierno en funciones y su alcance frente a decisiones de última hora.  \n- El impacto de la medida en la relación entre el Poder Ejecutivo y el Poder Judicial, particularmente en la percepción de independencia judicial.  \n- La respuesta del próximo Gobierno de Alberto Núñez Feijóo ante la presión de los partidos de oposición y la sociedad civil para revisar o mantener la medida.  \n- La posible revisión legislativa del régimen de indultos, impulsada por la polémica generada alrededor del caso García Ortiz."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 5,
+        "urls": [
+          "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html",
+          "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
+          "https://www.20minutos.es/nacional/los-indultos-ultimo-minuto-vergueenza_7075940_3.html",
+          "https://www.20minutos.es/nacional/manos-limpias-asegura-que-gobierno-feijoo-puede-anular-indulto-garcia-ortiz_7075963_0.html",
+          "https://www.20minutos.es/nacional/pp-califica-vergonzosa-decision-indultar-ex-fiscal-general-estado_7075952_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 2,
+        "urls": [
+          "https://www.abc.es/espana/sanchez-indultara-garcia-ortiz-ultimo-consejo-ministros-20261221222702-nt.html",
+          "https://www.abc.es/opinion/editorial-infamia-final-sanchismo-20261220001252-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/politica/pp-acusa-sanchez-condescendencia-delito-indulto-garcia-ortiz-enfermiza_1_13749969.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 2,
+        "urls": [
+          "https://www.elespanol.com/espana/politica/20261220/sanchez-convierte-primer-presidente-indulta-alto-cargo-nombrado-mismo-ademas-funciones/1003744500208_0.html",
+          "https://www.elespanol.com/espana/politica/20261221/pp-declara-enganado-traspaso-no-incluido-gobierno-indulto-decisiones-iba-adoptar/1003744501635_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 3,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
+          "https://www.elmundo.es/espana/2026/12/20/6b2804dfe9cf4aa5258b4571.html",
+          "https://www.elmundo.es/espana/2026/12/21/6b27d386e4d4d8a7188b4570.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/opinion/2026-12-21/indulto-y-traspaso-de-poderes-una-relacion-juridicamente-pacifica.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 2,
+        "urls": [
+          "https://www.larazon.es/espana/ultima-coz-sanchez_202612216b288832e379b114e4e16a3e.html",
+          "https://www.larazon.es/espana/indulto-garcia-ortiz-llevara-vuelta-supremo_202612216b2846f6182d56027db589c4.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 2,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html",
+          "https://www.lavanguardia.com/politica/20261220/11713505/pp-califica-vergonzoso-indulto-ex-fiscal-general-alvaro-garcia-ortiz.html"
+        ]
+      },
+      "Público": {
+        "articulos": 2,
+        "urls": [
+          "https://www.publico.es/opinion/columnas/fiscal-general-le-ampare.html",
+          "https://www.publico.es/politica/partidos/pp-tacha-extraordinaria-gravedad-gobierno-le-comunique-decision-sobre-posible-indulto-exfiscal-general.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 20,
+      "total_medios": 9
+    },
+    "tags_noticias": [
+      "Alberto González Amador",
+      "Alberto Núñez Feijóo",
+      "Alma Ezcurra",
+      "Álvaro García",
+      "Alvaro García Ortiz",
+      "Ayudas sociales",
+      "Breaking News",
+      "Consejo de Ministros",
+      "Corrupción",
+      "El Mentidero de las Salesas.",
+      "Elecciones Generales",
+      "En directo",
+      "Félix Bolaños",
+      "Fiscal General del Estado",
+      "Fiscalía General Estado",
+      "Gestora del PSOE",
+      "Indulto",
+      "Isabel Díaz Ayuso",
+      "Jesús Morales",
+      "Jurisprudencia",
+      "Justicia",
+      "Lawfare",
+      "Legislación",
+      "Manos Limpias",
+      "Marta Varela",
+      "Opinión",
+      "Partido Popular",
+      "Pedro Sánchez",
+      "Poder judicial",
+      "Política.",
+      "PSOE",
+      "Tribunal Supremo",
+      "Últimas noticias",
+      "Vox"
+    ],
+    "ids_noticias": [
+      "9QO37G",
+      "ZicGEu",
+      "KdH0rC",
+      "LJGUmQ",
+      "3snF2g",
+      "I4Tc0H",
+      "0lTbdZ",
+      "4h7IyC",
+      "pPnheI",
+      "vWsAWm",
+      "xycN1y",
+      "TXqGr5",
+      "07ZrsE",
+      "SEzKkv",
+      "kUqytw",
+      "lDccIj",
+      "2rntCj",
+      "viewPu",
+      "lXO6RB",
+      "Zd73gf"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "destacada",
+      "news_id": "9QO37G",
+      "news_title": "Sánchez prevé aprobar un indulto parcial a Álvaro García Ortiz en el último Consejo de Ministros",
+      "news_url": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/sanchez-preve-aprobar-un-indulto-parcial-a-alvaro-garcia-ortiz-en-el-ultimo-consejo-de-ministros/"
+    },
+    "id": "2d7f5a7ea6ac065f7f9cf5a9acf927ac",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AoFO8_jQ4h72mSkujreeA4r'}}",
+      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/files/fp/uploads/imagenes/2025/09/25/68d50eb162bf3.r_d.265-70-11490.jpeg",
+      "fecha_intento": "2026-12-21T07:46:25.912714+00:00"
+    }
+  },
+  {
+    "tema": "PP y Vox apuran la negociación de la Mesa del Congreso mientras se agrava el choque por el traspaso de poderes",
+    "fecha_analisis": "2026-12-21T08:32:30.603409",
+    "secciones": {
+      "contexto": "El 29 de noviembre se celebraron elecciones generales que dejaron al Partido Popular (PP) como la fuerza más votada, seguido de Vox y el PSOE. Para poder gobernar, el PP necesita pactar con Vox una mayoría que le permita controlar los órganos de gobierno de ambas cámaras, la Mesa del Congreso y la del Senado, y así aprobar la agenda legislativa prevista para la nueva legislatura. Paralelamente, el proceso de traspaso de poderes entre el Gobierno en funciones y la futura administración se ha convertido en un punto de fricción, con el PP y Vox acusando a la administración saliente de opacidad y reclamando información detallada para preparar el Consejo Europeo de enero y los presupuestos de 2027.",
+      "desarrollo": "Tras la constitución de las Cortes, prevista para el miércoles siguiente a la elección, PP y Vox intensifican la negociación para lograr la mayoría en la Mesa del Congreso (cinco de los nueve puestos) y en la del Senado, mientras el PSOE aspira a los cuatro restantes y Frente Amplio busca una vacante. Las conversaciones se describen como “complicadas” y con varios escenarios abiertos hasta el día de la constitución. El líder del PP, Alberto Núñez Feijóo, mantiene en reserva los nombres de los equipos negociadores, aunque se sabe que Alma Ezcurra y Marta Varela forman parte del grupo que gestiona el traspaso de poderes. Por su parte, Vox envía a Montserrat Lluis, figura cercana a Santiago Abascal, e Ignacio Garriga a las mesas de negociación.\n\nEl objetivo declarado del PP‑Vox es cerrar un pacto programático antes del 23 de diciembre, fecha que Feijóo había señalado como límite para presentar el documento conjunto. Sin embargo, la posición de Vox, expresada por su número dos, Ignacio Garriga, indica que el acuerdo no revertirá “todo el caos” generado por el anterior gobierno, lo que ha templado las expectativas y retrasado la concreción del pacto. En paralelo, el traspaso de poderes avanza con una reunión presencial en la Moncloa entre los equipos de Feijóo y Pedro Sánchez, con la participación de Vox, en la que se intercambian documentos. El Gobierno en funciones entregó al PP y a Vox 28 documentos que suman más de 2 200 páginas; el PP los califica de insuficientes, reduciéndolos a “24 páginas y un Excel”, y denuncia que la mayor parte del material ya está disponible públicamente.\n\nA nivel interno, el PP ha elaborado una “quiniela” para los cargos de presidencia del Congreso y del Senado, con nombres como Gamarra y Rollán como favoritos, aunque Feijóo no ha hecho anuncios oficiales y mantiene el silencio sobre la convocatoria a la tradicional reunión de grupos. Mientras tanto, el PSOE prepara su último Consejo de Ministros, que aprobará medidas socioeconómicas de cierre de la legislatura, heredando al futuro ejecutivo de Feijóo una serie de decretos‑leyes que reforzan la protección social y empresarial.",
+      "cronologia": "- 29 noviembre: elecciones generales.  \n- 4 diciembre (miércoles): constitución de las Cortes y primera prueba de la capacidad estratégica de los partidos en la elección de la Mesa.  \n- 13 diciembre: Feijóo había anunciado la intención de cerrar el pacto programático antes del 23 de diciembre.  \n- 14 diciembre (jueves): primera toma de contacto en Moncloa entre equipos de PP, Vox y Gobierno en funciones para iniciar el traspaso de poderes.  \n- 17 diciembre (lunes): Feijóo solicita a Sánchez la designación formal de un equipo negociador para el traspaso de poderes.  \n- 20 diciembre (domingo): el PP denuncia la insuficiencia de la documentación entregada por el Gobierno y reduce su contenido a “24 páginas y un Excel”.  \n- 21 diciembre: el Consejo de Ministros de Sánchez, último de su mandato, aprueba medidas de cierre que constituirán la herencia que recibirá Feijóo.",
+      "situacion_actual": "A la fecha de los últimos informes, PP y Vox continúan negociando la composición de la Mesa del Congreso y del Senado, sin haber alcanzado un acuerdo definitivo. El proceso de traspaso de poderes sigue siendo objeto de disputa: el PP considera que la información recibida es escasa y parcialmente pública, mientras que el Gobierno en funciones sostiene que ha respondido a todas las solicitudes. La reunión entre Feijóo y Sánchez con la participación de Vox ha permitido el intercambio de documentación, pero persisten diferencias sobre la amplitud y la utilidad de los datos entregados. El pacto programático entre PP y Vox no se ha formalizado antes del inicio de la legislatura, lo que genera incertidumbre sobre la estabilidad de la futura mayoría.",
+      "perspectivas_informativas": "Si PP y Vox logran consolidar la mayoría en ambas mesas, podrán impulsar su agenda legislativa y avanzar en la formación de un gobierno de coalición, aunque la falta de un pacto programático completo podría retrasar la designación de ministros y la puesta en marcha de políticas clave. La oposición del PSOE y la posible intervención de Frente Amplio en la Mesa del Congreso podrían complicar la consecución de la mayoría absoluta del bloque PP‑Vox. Además, la calidad del traspaso de poderes influirá en la capacidad del nuevo gobierno para preparar la reunión del Consejo Europeo y los presupuestos de 2027. La presión internacional y la necesidad de una respuesta coordinada a desafíos externos (por ejemplo, la situación en Ucrania) podrían acelerar la búsqueda de acuerdos.",
+      "cuestiones_pendientes": "- Definición final del pacto programático entre PP y Vox y su fecha de formalización.  \n- Selección de los presidentes y vicepresidentes de la Mesa del Congreso y del Senado, incluidos los candidatos preferidos por el PP (Gamarra, Rollán) y la posición de Vox al respecto.  \n- Compleción del traspaso de poderes: entrega de documentación completa y acceso a información no pública.  \n- Determinación del papel de Vox en la futura coalición de gobierno y en la distribución de carteras ministeriales.  \n- Impacto de las medidas de cierre aprobadas por el último Consejo de Ministros de Sánchez en la agenda del nuevo ejecutivo.  \n- Cronograma definitivo para la investidura de Feijóo y la posible necesidad de prórrogas legislativas si los acuerdos no se alcanzan antes del inicio de la legislatura."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/nacional/eleccion-mesa-congreso-pone-prueba-juego-estrategias-los-partidos-primer-examen-nueva-legislatura_7075317_0.html"
+        ]
+      },
+      "ABC": {
+        "articulos": 1,
+        "urls": [
+          "https://www.abc.es/espana/pp-vox-afrontan-horas-cruciales-negociacion-mirando-20261221022643-nt.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 2,
+        "urls": [
+          "https://www.elmundo.es/espana/2026/12/21/6b2843d4e85ecea0368b4575.html",
+          "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/espana/2026-12-21/sanchez-ultima-la-herencia-a-feijoo.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 5,
+        "urls": [
+          "https://www.larazon.es/espana/quiniela-cortes-gamarra-rollan-preferidos-presidir-congreso-senado_202612216b288f09182d56027db5a28e.html",
+          "https://www.larazon.es/espana/vox-apuestan-estirar-negociacion-cerrar-pacto-gobierno_202612216b288f33187d0d4959bc542e.html",
+          "https://www.larazon.es/espana/estalla-traspaso-poderes-podemos-vendidos-consejo-europeo_202612216b288f89e379b114e4e16cdb.html",
+          "https://www.larazon.es/politica/feijoo-pedira-sanchez-que-designe-equipo-negociador-traspaso-poderes-desencuentros-bruselas_202612136b1e7a0fa2718e0ca320e622.html",
+          "https://www.larazon.es/espana/equipo-negociador-feijoo-agita-carrera-nuevos-ministerios_202612176b234b85187d0d4959b9c394.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 2,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261221/11713431/pp-vox-apuran-plazo-negociacion-mayoria-mesa-congreso.html",
+          "https://www.lavanguardia.com/politica/20261217/11710473/equipos-feijoo-sanchez-citan-hoy-participacion-vox-traspaso.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 12,
+      "total_medios": 6
+    },
+    "tags_noticias": [
+      "Alberto Núñez Feijóo",
+      "Congreso de los Diputados",
+      "Congreso Diputados",
+      "Consejo de Ministros",
+      "Cuca Gamarra",
+      "Diputación permanente",
+      "España",
+      "Europa",
+      "Frente Amplio",
+      "Pactos electorales",
+      "Palacio de la Moncloa",
+      "Pedro Rollán",
+      "Pedro Sánchez",
+      "Pensiones",
+      "Política.",
+      "PSOE",
+      "Reales Decretos Leyes",
+      "Santiago Abascal",
+      "Senado",
+      "Vox"
+    ],
+    "ids_noticias": [
+      "t3MVdh",
+      "wy5YCK",
+      "DbSnyq",
+      "Npo5j0",
+      "OexAsZ",
+      "W1hDqX",
+      "XqLJcd",
+      "XaU6sT",
+      "uk1siP",
+      "5uok4y",
+      "yi4QPE",
+      "j2IBRk"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "t3MVdh",
+      "news_title": "PP y Vox apuran la negociación de la Mesa del Congreso mientras se agrava el choque por el traspaso de poderes",
+      "news_url": "https://www.lavanguardia.com/politica/20261219/11712712/pp-vox-apuran-plazo-negociacion-acuerdo-mesa-congreso.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/pp-y-vox-apuran-la-negociacion-de-la-mesa-del-congreso-mientras-se-agrava-el-choque-por-el-traspaso-de-poderes/"
+    },
+    "id": "4f1971fa74f502a9b99866e67a8e5c27",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Acf2VkBSq-wNMY4DqsSTuyI'}}",
+      "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/12/20/6b281373022a1.jpeg",
+      "fecha_intento": "2026-12-21T07:46:17.188582+00:00"
+    }
+  },
+  {
+    "tema": "La Policía detiene a tres empresarios en la causa por financiación ilegal del partido de Alvise Pérez",
+    "fecha_analisis": "2026-12-21T08:31:27.014867",
+    "secciones": {
+      "contexto": "La investigación se enmarca en la causa que sigue el Tribunal Supremo contra Alvise Pérez, europarlamentario, por presunta financiación irregular de su partido. La Fiscalía ha señalado que la financiación habría provenido de aportaciones de empresarios que no habrían sido declaradas o habrían superado los límites legales. En este contexto, la Policía Nacional, a través de la Comisaría General de Información, activó un operativo para identificar a los presuntos beneficiarios y a los posibles responsables de los aportes ilícitos.",
+      "desarrollo": "El jueves, la Policía Nacional ejecutó una operación dirigida a la financiación ilegal del partido de Alvise Pérez. En el marco de dicha acción, tres empresarios fueron detenidos: Mariano de Schoendorff y José Manuel Ordovás, ambos en Madrid, y Jorge Gracia, en Alicante. Tras su detención, los tres fueron puestos en libertad a la espera de que el juez del Tribunal Supremo que lleva la causa los cite a comparecer. Un cuarto empresario, identificado como Antonio Sainz M., pasó a considerarse investigado, aunque no fue detenido en el operativo. Alvise Pérez, a quien se le atribuye la coordinación de la supuesta financiación irregular, ha defendido que los imputados “apenas donaron una pequeña cantidad de forma legal y declarada”. Las fuentes cercanas a la investigación, citadas por elDiario.es, confirmaron la existencia del operativo y la liberación de los detenidos, sin aportar detalles adicionales sobre el monto de las supuestas donaciones ni sobre la naturaleza exacta de las irregularidades detectadas.",
+      "cronologia": "- Jueves (fecha exacta no especificada en los artículos): La Comisaría General de Información de la Policía Nacional lanza el operativo contra la financiación del partido de Alvise Pérez.  \n- Durante el operativo: Detención de Mariano de Schoendorff y José Manuel Ordovás en Madrid; detención de Jorge Gracia en Alicante.  \n- Posteriormente al mismo día: Los tres empresarios son puestos en libertad mientras se espera la citación judicial.  \n- En paralelo: Antonio Sainz M. es incluido en la investigación como sospechoso, sin que se le haya privado de la libertad.",
+      "situacion_actual": "Los tres empresarios detenidos permanecen libres, a la espera de ser citados por el juez del Tribunal Supremo que dirige la causa contra Alvise Pérez. La investigación sigue abierta y el cuarto empresario, Antonio Sainz M., continúa bajo investigación sin haber sido detenido. No se ha comunicado públicamente la fecha prevista para la citación ni el avance concreto de la instrucción judicial. Alvise Pérez mantiene su postura defensiva, insistiendo en la legalidad y la mínima cuantía de las supuestas donaciones.",
+      "perspectivas_informativas": "El proceso judicial está en la fase de instrucción, por lo que se anticipa la emisión de citaciones a los empresarios investigados y, potencialmente, a otros presuntos implicados en la financiación del partido. La continuidad del caso dependerá de la valoración que realice el juez del Tribunal Supremo sobre la evidencia recabada por la Policía y la Fiscalía. En caso de que se confirmen irregularidades en los aportes, podrían abrirse procedimientos penales contra los empresarios y contra Alvise Pérez. Asimismo, la prensa seguirá informando sobre cualquier avance, como la presentación de pruebas, la comparecencia de los investigados o la posible apertura de nuevas diligencias.",
+      "cuestiones_pendientes": "- La cuantía exacta y la naturaleza de las donaciones atribuidas a los empresarios investigados.  \n- La fecha y condiciones de la citación judicial a los tres empresarios liberados.  \n- El papel concreto de Alvise Pérez en la supuesta financiación irregular y la existencia de pruebas que demuestren su responsabilidad directa.  \n- El estatus de la investigación sobre Antonio Sainz M., incluido si se le impondrán medidas cautelares o se ampliará la investigación a otros sujetos.  \n- El calendario procesal del Tribunal Supremo para la resolución de la causa y la posible imposición de sanciones."
+    },
+    "medios": {
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 1,
+      "total_medios": 1
+    },
+    "tags_noticias": [
+      "Alvise Pérez",
+      "Financiación ilegal",
+      "Parlamento Europeo",
+      "Policía",
+      "Política.",
+      "SALF - Se Acabó La Fiesta",
+      "Tribunal Supremo"
+    ],
+    "ids_noticias": [
+      "oIZZXd"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "oIZZXd",
+      "news_title": "La Policía detiene a tres empresarios en la causa por financiación ilegal del partido de Alvise Pérez",
+      "news_url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-policia-detiene-a-tres-empresarios-en-la-causa-por-financiacion-ilegal-del-partido-de-alvise-perez/"
+    },
+    "id": "c38507e6d3bbcf66f2f804ccb5d8b166",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AoqpLQQ3Rp3eBjryKUWPG_t'}}",
+      "imagen_url": "https://static.eldiario.es/clip/995e435b-26f5-421f-9f1e-a7a2128783fb_16-9-discover-aspect-ratio_default_0_x957y762.jpg",
+      "fecha_intento": "2026-12-21T07:46:03.568540+00:00"
+    }
+  },
+  {
+    "tema": "La Fiscalía Europea lleva a la UDEF a la sede de Vox por un presunto fraude con fondos comunitarios",
+    "fecha_analisis": "2026-12-21T08:30:24.746187",
+    "secciones": {
+      "contexto": "La Fiscalía Europea está investigando presuntos fraudes al presupuesto de la Unión Europea vinculados a la contratación de asistentes locales por parte de eurodiputados. En este marco, la unidad de delincuencia económica y fiscal (UDEF) de la Policía Nacional ha sido enviada a la sede del partido Vox en España para ejecutar una orden judicial. La investigación, iniciada en 2025 y dirigida por el juez de la Audiencia Nacional Ismael Moreno, se centra en la supuesta utilización irregular de fondos comunitarios en contratos de asistentes locales de la formación parlamentaria.",
+      "desarrollo": "Según fuentes de la investigación citadas por La Vanguardia, la Fiscalía Europea solicitó al Parlamento Europeo que se levante la inmunidad parlamentaria del diputado Buxadé, jefe de la delegación de Vox en la Eurocámara, para que pueda ser investigado por presuntas irregularidades en dos contrataciones de asistentes. La UDEF acudió a la sede de Vox el jueves para cumplir la orden judicial y recabar pruebas relacionadas con estos contratos. Paralelamente, la abogada de Vox, Marta Castro, defendió ante los medios que los asistentes locales pueden operar bajo cualquier forma jurídica admitida en la legislación española, incluyendo contratos o relaciones mercantiles. En una comparecencia, Castro respondió a la pregunta del diputado José María Sánchez, tras la revelación de Cadena Ser de que parte de los fondos destinados a “asistencia parlamentaria” se habría utilizado para pagar a Buxadé por la redacción de informes jurídicos. Vox ha asegurado a elDiario.es que Sánchez mantiene una relación con el grupo de Vox en la Eurocámara, aunque no se han precisado detalles adicionales sobre la naturaleza de dicha relación.",
+      "cronologia": "- 2025: La Fiscalía Europea abre la investigación sobre el uso fraudulento de fondos de la UE, bajo la dirección del juez Ismael Moreno.  \n- 2025‑2026: Se realizan denuncias y se solicita al Parlamento Europeo el levantamiento de la inmunidad de Buxadé.  \n- Jueves (fecha exacta no especificada): La UDEF se presenta en la sede de Vox para ejecutar la orden judicial.  \n- Viernes posterior: Marta Castro, abogada de Vox, comparece ante los medios y defiende la legalidad de los contratos de los asistentes locales.",
+      "situacion_actual": "La UDEF ha completado su visita a la sede de Vox y continúa la fase de recopilación de pruebas. La solicitud de la Fiscalía Europea para levantar la inmunidad de Buxadé sigue pendiente de decisión por parte del Parlamento Europeo. Vox mantiene su postura defensiva, argumentando que los contratos de los asistentes locales están dentro del marco legal español.",
+      "perspectivas_informativas": "Se espera que el Parlamento Europeo emita una resolución sobre la inmunidad de Buxadé en los próximos días, lo que determinará si el diputado será objeto de investigación penal. La Fiscalía Europea podría ampliar la investigación a otros eurodiputados o partidos si se confirman irregularidades en los contratos de asistencia parlamentaria. Asimismo, la defensa de Vox sobre la legalidad de los contratos podría ser objeto de escrutinio judicial si se presentan pruebas de uso indebido de fondos comunitarios.",
+      "cuestiones_pendientes": "- Decisión del Parlamento Europeo sobre el levantamiento de la inmunidad de Buxadé.  \n- Resultados definitivos de la inspección de la UDEF y la posible presentación de cargos.  \n- Clarificación de la naturaleza y alcance de los contratos de los asistentes locales y su conformidad con la normativa de la UE.  \n- Identificación de otros posibles beneficiarios de fondos de asistencia parlamentaria que pudieran estar involucrados en prácticas similares."
+    },
+    "medios": {
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/politica/vox-defiende-diputado-buxade-contrato-dinero-parlamento-europeo-informes_1_13747116.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 2,
+      "total_medios": 2
+    },
+    "tags_noticias": [
+      "Congreso de los Diputados",
+      "Parlamento Europeo",
+      "Política.",
+      "UDEF",
+      "Vox"
+    ],
+    "ids_noticias": [
+      "d4eyAn",
+      "0sTloz"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "d4eyAn",
+      "news_title": "La Fiscalía Europea lleva a la UDEF a la sede de Vox por un presunto fraude con fondos comunitarios",
+      "news_url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-fiscalia-europea-lleva-a-la-udef-a-la-sede-de-vox-por-un-presunto-fraude-con-fondos-comunitarios/"
+    },
+    "id": "1560d3585c641961c8ad3fbedc4babe3",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AXAokfAfJZBgleXFPpt1QI9'}}",
+      "imagen_url": "https://cdn.jwplayer.com/v2/media/BeaH19gp/poster.jpg?width=1280",
+      "fecha_intento": "2026-12-21T07:45:55.073612+00:00"
+    }
+  },
+  {
+    "tema": "La borrasca Diane deja un muerto, un desaparecido y cientos de incidencias en el norte peninsular",
+    "fecha_analisis": "2026-12-21T08:29:23.076447",
+    "secciones": {
+      "contexto": "La borrasca Diane, un sistema de baja presión de origen atlántico, llegó a la península ibérica a finales de octubre, generando un temporal costero extraordinario. La Agencia Estatal de Meteorología (AEMET) emitió un aviso especial el jueves, anticipando vientos superiores a los 90 km/h, precipitaciones intensas y olas de ocho a diez metros en los litorales cantábrico y atlántico. La alerta se extendió a 16 comunidades autónomas y a la ciudad de Melilla, con avisos rojos en Asturias, Cantabria, Galicia y País Vasco, y avisos naranjas en Canarias, Cataluña, Baleares y en la zona pirenaica por nieve. El fenómeno se manifestó con vientos de más de 150 km/h, lluvias torrenciales, nevadas por encima de los 1 000 m y oleaje de hasta 12 m, provocando cientos de incidencias en el norte peninsular.",
+      "desarrollo": "Durante el fin de semana, Diane produjo una serie de efectos en cadena. En la costa cantábrica, el oleaje rompió un dique de hormigón en el puerto de Gijón, desencadenando un incendio que afectó a más de 300 vehículos eléctricos. En el interior, la combinación de viento y lluvia provocó la caída de árboles y el corte de carreteras en Galicia, Asturias, Cantabria y el País Vasco, generando interrupciones en el tráfico y en la red ferroviaria. Adif, a partir de la información proporcionada por AEMET, identificó el tramo León‑Gijón de Cercanías como el único en zona roja por riesgo meteorológico, lo que motivó la suspensión de servicios y la cancelación de una jornada de huelga previamente prevista.\n\nEn la comunidad de Madrid, el fuerte viento causó la muerte de Juan Molina Sebastián, periodista en prácticas de El País, quien se precipitó varios metros en la zona de El Yelmo, en La Pedriza. Los servicios de emergencias 112 y el Grupo Especial de Rescate en Altura (GERA) confirmaron el fallecimiento y señalaron que las condiciones meteorológicas dificultaron el acceso aéreo al lugar. Paralelamente, se registró un desaparecido en San Sebastián (Guipúzcoa), cuya búsqueda se mantiene en curso.\n\nEn total, el temporal dejó una cifra oficial de 13 heridos, una persona fallecida, un desaparecido y cientos de incidencias que incluyen incendios, cortes de suministro eléctrico y daños a infraestructuras portuarias y ferroviarias. Las autoridades locales y la propia AEMET mantuvieron los avisos rojos en la zona cantábrica y atlántica, mientras que los avisos naranjas persistieron en otras regiones.",
+      "cronologia": "- Jueves: AEMET emite aviso especial por la llegada de Diane, con previsión de vientos > 90 km/h, lluvias y olas de 8‑10 m.  \n- Viernes: Un frente atlántico avanza de oeste a este, intensificando el descenso de temperaturas y la cota de nieve.  \n- Sábado: Se desatan los vientos más fuertes (≈ 150 km/h) y las lluvias intensas; se activan los avisos rojos en Asturias, Cantabria, Galicia y País Vasco.  \n- Domingo: Se registran los incidentes más graves: incendio en el puerto de Gijón, muerte del montañero en La Pedriza, desaparición en San Sebastián y publicación por parte de Adif del tramo ferroviario en zona roja.",
+      "situacion_actual": "Al cierre del domingo, la AEMET mantiene los avisos rojos en el Cantábrico y el Atlántico y los naranjas en Cataluña, Baleares y Canarias. Las autoridades continúan evaluando los daños en infraestructuras críticas, como el dique del puerto de Gijón y la red ferroviaria de León‑Gijón. Los servicios de emergencia siguen la búsqueda del desaparecido en San Sebastián y atienden a los heridos en los hospitales de la zona. Las condiciones meteorológicas han mejorado ligeramente, pero persisten vientos fuertes y precipitaciones en áreas de montaña, lo que mantiene la restricción de accesos a zonas de riesgo.",
+      "perspectivas_informativas": "Los pronósticos de AEMET indican una disminución progresiva de la intensidad de Diane en los próximos días, aunque advierten la posibilidad de episodios aislados de viento y lluvia en la zona norte. Se espera la publicación de informes técnicos por parte de Adif y de la Dirección General de la Policía sobre la gestión de los riesgos ferroviarios y la seguridad portuaria. Asimismo, los organismos de protección civil planifican una evaluación post‑evento para cuantificar los daños materiales y humanos, y para revisar la eficacia de los protocolos de alerta y respuesta.",
+      "cuestiones_pendientes": "- Estado de la búsqueda del desaparecido en San Sebastián y posibles indicios de su paradero.  \n- Resultados de las investigaciones sobre el incendio en el puerto de Gijón, en particular la causa del fallo del dique y la propagación al parque de vehículos eléctricos.  \n- Evaluación detallada de los daños en la infraestructura ferroviaria, especialmente en el tramo León‑Gijón, y las medidas correctivas a implementar.  \n- Análisis de la coordinación entre los diferentes servicios de emergencia y la efectividad de los avisos rojos y naranjas emitidos por AEMET.  \n- Revisión de los protocolos de acceso aéreo en zonas de montaña bajo condiciones meteorológicas adversas, a raíz del accidente del periodista en La Pedriza."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 3,
+        "urls": [
+          "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+          "https://www.20minutos.es/nacional/aemet-alerta-un-temporal-por-borrasca-diane-olas-diez-metros-fuertes-vientos-nieve-desde-los-1-000-metros_7075019_0.html",
+          "https://www.20minutos.es/nacional/adif-empieza-publicar-informacion-concreta-aemet-tramos-via-con-mayor-riesgo-por-motivos-meteorologicos_7075921_0.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/espana/20261220/borrasca-diane-deja-cientos-incidencias-cantabrico-atlantico-danos-coches-electricos-olas-metros/1003744501442_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/madrid/2026/12/20/6b282804fc6c83be538b4570.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/local/madrid/20261220/11713472/montanero-27-anos-fallece-sierra-madrilena-despenarse-fuerte-viento.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 6,
+      "total_medios": 4
+    },
+    "tags_noticias": [
+      "Adif",
+      "Borrasca",
+      "El tiempo",
+      "En directo",
+      "España",
+      "Huelga trenes",
+      "Lluvia",
+      "Madrid",
+      "Meteorología",
+      "Nieve",
+      "Política.",
+      "Temporal",
+      "Temporales",
+      "Transportes",
+      "Trenes",
+      "Viento"
+    ],
+    "ids_noticias": [
+      "VWrDQA",
+      "TPCAtB",
+      "DESCM1",
+      "w0tRr7",
+      "dIulqr",
+      "8AVexp"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "VWrDQA",
+      "news_title": "La borrasca Diane deja un muerto, un desaparecido y cientos de incidencias en el norte peninsular",
+      "news_url": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-borrasca-diane-deja-un-muerto-un-desaparecido-y-cientos-de-incidencias-en-el-norte-peninsular/"
+    },
+    "id": "c6fd3b67004d30a2544c59a9d9ccc8f6",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AhyJmoU4tj4mPPSNIv2Jz13'}}",
+      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/19/6b26e7baeb25a4-20011080.jpeg",
+      "fecha_intento": "2026-12-21T07:45:46.362973+00:00"
+    }
+  },
+  {
+    "tema": "Una narcolancha volcada en Burela deja un muerto y un desaparecido tras huir de la Guardia Civil",
+    "fecha_analisis": "2026-12-21T08:28:20.585220",
+    "secciones": {
+      "contexto": "El litoral gallego ha sido históricamente una vía de tránsito para las redes de narcotráfico que utilizan embarcaciones rápidas, conocidas como “narcolancha”, para trasladar alijos de droga. En los últimos años la atención de las fuerzas de seguridad se ha centrado en la costa de Cádiz, donde se registra una mayor actividad de estas embarcaciones. No obstante, el suceso ocurrido en la costa de Burela, en la provincia de Lugo, vuelve a situar a Galicia en el foco de las operaciones contra el tráfico marítimo de estupefacientes, al evidenciar una persecución policial que terminó con el vuelco de una planeadora y la muerte de uno de sus ocupantes.",
+      "desarrollo": "En la mañana del domingo, durante el temporal marítimo provocado por la borrasca Diane, la Guardia Civil detectó una planeadora que se desplazaba en la zona del puerto industrial de San Cibrao, en el municipio de Cervo. La detección se realizó a través de los sistemas de vigilancia y, tras la orden de intervención, la embarcación encendió sus motores y emprendió la huida con dos personas a bordo. La persecución se prolongó hasta la zona costera de Burela, donde la planeadora, bajo la presión de la maniobra evasiva y las condiciones meteorológicas adversas, volcó frente a la playa de A Marosa.  \n\nEl helicóptero de la Guardia Civil, identificado como Pesca 2, localizó la lancha volcada y recuperó el cuerpo sin vida de uno de los tripulantes, que fue trasladado al Hospital de Burela. El segundo ocupante no fue localizado en el momento del hallazgo; la embarcación quedó sin tripulantes y fue remolcada por la tarde. Un operativo conjunto que incluye a la Guardia Civil, Salvamento Marítimo y la Vigilancia Aduanera continúa la búsqueda del desaparecido. Las fuentes consultadas indican que la persecución y el accidente se produjeron alrededor de las 10:10 h, hora en la que el instituto armado solicitó la intervención de los servicios de emergencia para aproximarse a la embarcación situada inicialmente en una boya cercana al puerto industrial de Alcoa.",
+      "cronologia": "- Aproximadamente 09:30 h: Detección de la planeadora en el puerto industrial de San Cibrao/Cervo por parte de la Guardia Civil.  \n- 09:45 h: La embarcación enciende motores y huye con dos ocupantes a bordo.  \n- 10:10 h: Intervención del instituto armado y solicitud de apoyo a Salvamento Marítimo; la planeadora se dirige hacia la zona de Burela.  \n- 10:30 h: La Guardia Civil despliega el helicóptero Pesca 2 y localiza la lancha volcada cerca de la playa de A Marosa.  \n- 10:45 h: Recuperación del cuerpo sin vida del ocupante fallecido; traslado al Hospital de Burela.  \n- 11:00 h en adelante: Remolque de la embarcación y comienzo de la búsqueda del segundo ocupante mediante unidades de la Guardia Civil, Salvamento Marítimo y Vigilancia Aduanera.",
+      "situacion_actual": "El cuerpo del tripulante fallecido ha sido entregado a las autoridades sanitarias y se encuentra bajo los cauces legales correspondientes. El segundo ocupante sigue desaparecido; la búsqueda se mantiene activa y se ha ampliado a la zona costera adyacente. La planeadora, recuperada y remolcada, está bajo custodia de la Guardia Civil para su posterior análisis forense y posible incautación de pruebas relacionadas con actividades ilícitas. No se ha confirmado la existencia de carga de droga a bordo, aunque la naturaleza de la persecución sugiere la posible vinculación con el tráfico de estupefacientes.",
+      "perspectivas_informativas": "El incidente refuerza la percepción de que la costa gallega sigue siendo una ruta estratégica para el narcotráfico, pese a la mayor concentración de operaciones en la costa de Cádiz. Las autoridades podrían intensificar la vigilancia marítima en la zona de Galicia y reforzar la coordinación entre la Guardia Civil, Salvamento Marítimo y la Vigilancia Aduanera. Asimismo, el caso podría servir como precedente para la adopción de medidas preventivas durante condiciones meteorológicas adversas, que dificultan la intervención y aumentan el riesgo de accidentes. La investigación forense de la embarcación podría aportar datos sobre la posible carga y los métodos de operación de la red involucrada.",
+      "cuestiones_pendientes": "- Identidad y procedencia del ocupante desaparecido, así como su estado de salud.  \n- Confirmación de la existencia y naturaleza de cualquier carga ilícita a bordo de la planeadora.  \n- Determinación de la responsabilidad penal de los tripulantes y posibles vínculos con organizaciones de narcotráfico.  \n- Evaluación de la efectividad de los protocolos de persecución y rescate en condiciones de temporal marítimo, para prevenir futuros incidentes con consecuencias mortales.  \n- Impacto del suceso en la planificación estratégica de la lucha contra el narcotráfico en la costa gallega y la posible redistribución de recursos policiales."
+    },
+    "medios": {
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/espana/20261220/muerto-desaparecido-volcar-planeadora-costa-lugo-huia-guardia-civil/1003744501480_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 2,
+        "urls": [
+          "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html?intcmp=masnoticiasportada",
+          "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/sucesos/20261220/11713385/muerto-desaparecido-volcar-planeadora-huia-guardia-civil-lugo.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 4,
+      "total_medios": 3
+    },
+    "tags_noticias": [
+      "Galicia",
+      "Guardia Civil",
+      "Lugo",
+      "Sucesos"
+    ],
+    "ids_noticias": [
+      "3NnaBJ",
+      "RZnSCa",
+      "qoOQhX",
+      "OkD2HS"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "espana",
+      "news_id": "3NnaBJ",
+      "news_title": "Una narcolancha volcada en Burela deja un muerto y un desaparecido tras huir de la Guardia Civil",
+      "news_url": "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html?intcmp=masnoticiasportada",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/una-narcolancha-volcada-en-burela-deja-un-muerto-y-un-desaparecido-tras-huir-de-la-guardia-civil/"
+    },
+    "id": "80af6b45b5b4995f2dd2d2904bf3f2ba",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AaVwQVYPUZyEBJHAFa0NhsF'}}",
+      "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977768589370.jpg",
+      "fecha_intento": "2026-12-21T07:45:36.636981+00:00"
+    }
+  },
+  {
+    "tema": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles y corta el tráfico ferroviario",
+    "fecha_analisis": "2026-12-21T08:27:17.671574",
+    "secciones": {
+      "contexto": "El puente que une la Rusia continental con la península de Crimea, anexada por Moscú en 2014, se completó en 2018 y constituye una infraestructura estratégica y simbólica para el presidente ruso Vladimir Putin. Desde su inauguración, el paso ha sido objeto de críticas ucranianas, que lo consideran un “símbolo de la ocupación”. En el marco de la guerra iniciada en 2022, Ucrania ha intensificado ataques contra objetivos de alto valor simbólico y logístico, entre ellos el mencionado puente, con el objetivo de dificultar el suministro de tropas y material a la península.",
+      "desarrollo": "En la madrugada de un domingo, las fuerzas armadas de Ucrania lanzaron un ataque coordinado contra el puente de Crimea utilizando más de 200 drones y misiles, según declaraciones oficiales de la administración de Crimea y del Estado Mayor General de las Fuerzas Armadas ucranianas. El gobernador de la región, Serguéi Aksiónov, informó en la plataforma de mensajería Max que el “enemigo” había disparado esa cantidad de sistemas aéreos, lo que provocó la suspensión temporal del tráfico ferroviario. Los testimonios recogidos en el canal de Telegram Crimean Wind describen la observación de varios impactos sobre el último arco ferroviario que quedaba en pie, indicando daños estructurales cuya magnitud no ha sido precisada.  \n\nEl Ejército ucraniano reportó más de 20 impactos directos en la zona del amortiguador del puente, donde la columna del arco se une a la estructura principal, y la utilización de misiles FP‑5 “Flamingo”. Por su parte, las defensas antiaéreas rusas derribaron 488 drones en seis regiones, incluida Crimea, durante la noche del ataque. La compañía gestora del servicio de trenes de cercanías confirmó la interrupción del tránsito ferroviario, señalando que el tramo ferroviario del puente quedó “inutilizado”. No se ofrecieron detalles sobre el estado de la calzada vehicular, aunque la suspensión del tráfico se mantuvo en ambas vías.",
+      "cronologia": "- 18 de diciembre: primer ataque de la semana al puente, con menor número de drones y misiles; se suspendió el tráfico ferroviario por primera vez en menos de una semana.  \n- Domingo (fecha exacta no especificada en los artículos, pero referida como “la madrugada de este domingo”): segundo ataque en menos de siete días, con más de 200 drones y misiles, que dejó nuevamente sin servicio la vía férrea y generó reportes de daños en el último arco ferroviario.  \n- Durante la noche del ataque, los sistemas de defensa rusos derribaron 488 drones en distintas regiones, incluido el puente, y se registraron más de 20 impactos directos sobre la estructura.",
+      "situacion_actual": "Al cierre de los reportes, el tráfico ferroviario sobre el puente de Crimea permanece suspendido. Las autoridades locales de Crimea indican que los servicios necesarios están trabajando en el lugar, pero no se ha publicado una evaluación oficial del daño estructural total. Las defensas antiaéreas rusas continúan operativas, y el número de drones derribados sugiere una alta actividad aérea en la zona. Rusia ha anunciado que evaluará el alcance de los daños, mientras que Ucrania mantiene su postura de seguir atacando instalaciones estratégicas.",
+      "perspectivas_informativas": "El ataque refuerza la intención declarada por Ucrania de “dejar sin el simbólico puente a Putin”, lo que sugiere que futuros operativos podrían enfocarse en debilitar aún más la infraestructura ferroviaria y vehicular del puente. La utilización masiva de drones y misiles indica una capacidad logística y de producción que permite operaciones de gran escala. Por otro lado, la respuesta rusa en términos de defensa aérea y la rápida suspensión del tráfico evidencian la vulnerabilidad del puente ante ataques coordinados. La continuidad de los ataques podría afectar la logística de suministro a Crimea, aunque la magnitud del impacto dependerá del grado de daño estructural y de la capacidad de reparación rusa.",
+      "cuestiones_pendientes": "- La evaluación precisa del daño estructural del puente, tanto en la vía férrea como en la carretera, sigue sin confirmarse.  \n- No se ha establecido un calendario para la posible reanudación del tráfico ferroviario ni para la reparación de los arcos dañados.  \n- La efectividad de los misiles FP‑5 “Flamingo” y su contribución al daño total del puente requieren verificación independiente.  \n- La respuesta rusa en términos de reforzar la defensa aérea y de posibles represalias no ha sido detallada.  \n- El impacto a largo plazo del corte del puente en la logística militar y civil de Crimea permanece por cuantificar."
+    },
+    "medios": {
+      "El Diario": {
+        "articulos": 2,
+        "urls": [
+          "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html",
+          "https://www.eldiario.es/internacional/ucrania-ataca-nuevo-puente-crimea-asegura-haber-inutilizado-via-ferrea_1_13749747.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/mundo/europa/20261220/ucrania-inutiliza-puente-une-anexionada-crimea-rusia-ataque-drones-misiles/1003744501479_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 5,
+      "total_medios": 4
+    },
+    "tags_noticias": [
+      "Crisis Ucrania",
+      "Drones",
+      "Guerra en Ucrania.",
+      "Guerra Ucrania",
+      "Internacional",
+      "Moscú",
+      "Rusia",
+      "Ucrania",
+      "Vladimir Putin",
+      "Volodímir Zelenski"
+    ],
+    "ids_noticias": [
+      "GcGPEL",
+      "9wSadI",
+      "uoZlgM",
+      "nrxMTJ",
+      "Jf12AM"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "internacional",
+      "news_id": "GcGPEL",
+      "news_title": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles y corta el tráfico ferroviario",
+      "news_url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles-y-corta-el-trafico-ferroviario/"
+    },
+    "id": "96b09e338bbb9b1fcfbd09a392614a41",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A9BiTWmtS-lMYwrdyDkaztW'}}",
+      "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/12/20/6b280409690fc.jpeg",
+      "fecha_intento": "2026-12-21T07:45:27.725970+00:00"
+    }
+  },
+  {
+    "tema": "Alemania abre la puerta a estudiar la ilegalización de la ultraderechista AfD",
+    "fecha_analisis": "2026-12-21T08:26:15.332721",
+    "secciones": {
+      "contexto": "La Alternativa para Alemania (AfD), fundada en 2013 como un partido crítico de las políticas de rescate financiero de la zona euro, ha evolucionado hacia una fuerza política de ultraderecha cuya agenda se centra en la oposición a la inmigración y en la crítica a los partidos tradicionales. En los últimos años ha experimentado un crecimiento electoral significativo, llegando a obtener representación en varios parlamentos regionales y, en diciembre de 2026, a formar su primer gobierno regional en Sajonia‑Anhalt. Este avance ha reavivado el debate sobre la posible prohibición del partido, una medida que, desde la posguerra, solo se había contemplado en casos de extrema gravedad. La discusión se ha trasladado al ámbito institucional del Bundesrat, la cámara alta del Parlamento alemán, donde diez estados federados han impulsado una iniciativa para crear un grupo de trabajo que estudie la viabilidad jurídica de ilegalizar al AfD.",
+      "desarrollo": "El viernes 18 de diciembre de 2026 el Bundesrat aprobó la iniciativa presentada por diez estados –Hamburgo, Baden‑Württemberg, Berlín, Bremen, Mecklemburgo‑Antepomerania, Baja Sajonia, Renania del Norte‑Westfalia, Renania‑Palatinado, Sarre y Schleswig‑Holstein– que propone la constitución de un comité de expertos. El objetivo del grupo es analizar, con la participación de constitucionalistas y servicios de inteligencia, la posibilidad de iniciar un procedimiento de ilegalización del AfD ante el Tribunal Constitucional Federal, así como evaluar la exclusión del partido de la financiación pública y de los derechos laborales de sus representantes. La votación resultó en 12 votos a favor, dos abstenciones y dos votos en contra, emitidos por Baviera y por Sajonia‑Anhalt, este último gobernado recientemente por la propia AfD. El comité deberá presentar sus conclusiones antes del 1 de noviembre de 2027, fecha límite establecida para determinar la posible inconstitucionalidad del partido.\n\nLa iniciativa surge en un contexto de creciente preocupación por la presencia de la ultraderecha en el poder regional y su potencial expansión a nivel nacional. La obtención del gobierno en Sajonia‑Anhalt marcó la primera vez desde el final de la Segunda Guerra Mundial que un partido de extrema derecha accedía a la dirección de un estado federado, lo que intensificó los temores sobre la normalización de discursos radicales y la posible erosión de los principios democráticos consagrados en la Ley Fundamental. Los defensores de la medida argumentan que el AfD ha incurrido en conductas que podrían constituir una amenaza para la democracia, mientras que los opositores sostienen que la prohibición vulneraría la libertad de asociación y el pluralismo político.",
+      "cronologia": "- 2013: Fundación del AfD como partido euroescéptico.  \n- 2015‑2020: Reorientación del programa hacia la ultraderecha y la oposición a la inmigración.  \n- 2022‑2025: Incremento sostenido de la representación del AfD en parlamentos regionales y federales.  \n- 8 de diciembre de 2026: Anuncio de la iniciativa de diez estados para crear un grupo de trabajo sobre la ilegalización del AfD, coincidiendo con la victoria del partido en las elecciones regionales de Sajonia‑Anhalt.  \n- 18 de diciembre de 2026: Aprobación en el Bundesrat de la resolución con 12 votos a favor, dos abstenciones y dos en contra; se establece el mandato del comité de expertos y la fecha límite del 1 de noviembre de 2027 para la entrega de conclusiones.",
+      "situacion_actual": "Tras la votación del Bundesrat, el proceso se encuentra en la fase de constitución del grupo de trabajo. Los estados que apoyaron la iniciativa han comenzado a designar a los expertos constitucionalistas y a los representantes de los servicios de inteligencia que integrarán el comité. El gobierno federal, aunque no forma parte directa del Bundesrat, colaborará en la coordinación del estudio y en la posible presentación de una denuncia ante el Tribunal Constitucional, en caso de que el informe final indique que el AfD vulnera la Constitución. Mientras tanto, el AfD mantiene su presencia en el Bundestag y en varios parlamentos estatales, y continúa su campaña electoral con la intención de ampliar su influencia a nivel nacional.",
+      "perspectivas_informativas": "El comité de expertos tiene un plazo de aproximadamente 22 meses para elaborar su informe, lo que implica un proceso de análisis jurídico exhaustivo y la recopilación de evidencia sobre posibles actos o discursos que puedan ser considerados inconstitucionales. Si el informe concluye que existen fundamentos suficientes, el siguiente paso sería presentar una solicitud de prohibición ante el Tribunal Constitucional Federal, cuya decisión final podría tardar varios meses o años en resolverse. La posible exclusión del AfD de la financiación pública también está contemplada como medida intermedia, lo que podría afectar la capacidad operativa del partido mientras se decide su futuro jurídico. Los actores políticos y la opinión pública seguirán observando de cerca el desarrollo del proceso, ya que cualquier decisión tendrá repercusiones significativas en el panorama democrático alemán.",
+      "cuestiones_pendientes": "- Determinación precisa de los criterios que el comité empleará para evaluar la inconstitucionalidad del AfD, particularmente en relación con la libertad de expresión y asociación frente a posibles incitaciones al odio.  \n- Identificación de los mecanismos de financiación pública que podrían ser suspendidos y el impacto de dicha medida en la operatividad del partido.  \n- Posibles reacciones de los estados que votaron en contra (Baviera y Sajonia‑Anhalt) y de otros actores federales que podrían intentar bloquear o modificar el proceso.  \n- Evaluación de la probabilidad de que el Tribunal Constitucional acepte la solicitud de prohibición y, de ser así, el plazo estimado para una resolución.  \n- Análisis de las consecuencias políticas y sociales de una eventual ilegalización del AfD, incluyendo la posible fragmentación de la ultraderecha y la respuesta de sus votantes."
+    },
+    "medios": {
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-ultraderechista-afd_1_13746330.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/mundo/europa/20261218/camara-alta-parlamento-aleman-aprueba-crear-grupo-trabajo-estudie-ilegalizar-ultras-afd/1003744500047_0.html"
+        ]
+      },
+      "El País": {
+        "articulos": 1,
+        "urls": [
+          "https://elpais.com/internacional/2026-12-19/alemania-frente-al-dilema-de-frenar-a-la-extrema-derecha-de-afd-ya-en-el-poder.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/internacional/camara-alta-alemana-abre-puerta-examinar-posible-prohibicion-partido-ultra-afd.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 4,
+      "total_medios": 4
+    },
+    "tags_noticias": [
+      "Afd",
+      "AFD Alternativa para Alemania",
+      "Alemania",
+      "Berlín",
+      "CDU",
+      "Europa",
+      "Extrema derecha",
+      "Internacional",
+      "Partidos políticos",
+      "Ultraderecha"
+    ],
+    "ids_noticias": [
+      "ArzmZY",
+      "4EpwvA",
+      "dg5dAE",
+      "U2nU0p"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "internacional",
+      "news_id": "ArzmZY",
+      "news_title": "Alemania abre la puerta a estudiar la ilegalización de la ultraderechista AfD",
+      "news_url": "https://www.eldiario.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-ultraderechista-afd_1_13746330.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/alemania-abre-la-puerta-a-estudiar-la-ilegalizacion-de-la-ultraderechista-afd/"
+    },
+    "id": "9ab55961f79f3b2d308ad1787a5bb968",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AxaALXqYqH8hI1Be6KRkvjy'}}",
+      "imagen_url": "https://static.eldiario.es/clip/9f7c44ab-6e0b-4513-a8b0-0ce5aae581ac_16-9-discover-aspect-ratio_default_0_x1555y825.jpg",
+      "fecha_intento": "2026-12-21T07:45:18.920461+00:00"
+    }
+  },
+  {
+    "tema": "Trump eleva la presión sobre Cuba y el Gobierno de Díaz-Canel rechaza una intervención",
+    "fecha_analisis": "2026-12-21T08:25:12.836740",
+    "secciones": {
+      "contexto": "Las relaciones entre Estados Unidos y Cuba se encuentran en un momento de elevada tensión. El expresidente Donald Trump ha reiterado su intención de ejercer presión sobre La Habana, anunciando la posibilidad de una intervención militar y pronosticando que “algo muy dramático y positivo” ocurrirá en la isla en los próximos dos años. En paralelo, la administración estadounidense ha intensificado medidas económicas, como el bloqueo petrolero y sanciones que afectan a empresas chinas y rusas vinculadas al sector energético cubano. Ante estas acciones, el presidente cubano Miguel Díaz‑Canel ha rechazado cualquier fundamento militar o de seguridad que justifique una invasión, calificándola de “crimen de lesa humanidad”.",
+      "desarrollo": "Donald Trump, durante la rueda de prensa de clausura de la cumbre del G20 en Miami, describió a Cuba como un “Estado fallido” y afirmó que en los próximos dos años ocurrirá un hecho “muy positivo” para el pueblo cubano. En declaraciones posteriores en su residencia de Mar‑a‑Lago, reiteró que algo “muy dramático” sucederá antes de ese plazo y que funcionarios cubanos “no tendrán más opción que caer”. Estas declaraciones se acompañan de reportes de la cadena CNN que citan a funcionarios actuales y a un exfuncionario de la administración estadounidense, indicando que el Pentágono está organizando a su ejército al más alto nivel para evaluar una posible operación militar contra la isla, incluyendo la posible utilización de fuerzas especiales.  \n\nEl presidente cubano, en el discurso de clausura de la Asamblea Nacional del Poder Popular, sostuvo que EE. UU. no posee “ningún fundamento de tipo militar, de seguridad o de cualquier índole” que justifique una intervención, y advirtió que cualquier acción de ese tipo sería ilegal y constituiría un crimen de lesa humanidad. Díaz‑Canel también subrayó que Cuba no representa una amenaza para ningún país.  \n\nEn el plano económico, Washington ha incrementado la presión mediante un bloqueo petrolero y la interrupción de suministros provenientes de Venezuela, lo que ha agravado la crisis de abastecimiento en la isla. Además, se han impuesto sanciones a empresas chinas (Albus y Sumai) y a la Empresa Petrolera de Occidente, acusadas de facilitar la importación de paneles solares y la participación rusa en el sector energético cubano. El diario oficial Granma denunció estas medidas como una “coerción” que afecta la capacidad de Cuba para sortear el bloqueo.  \n\nA nivel diplomático, se menciona que Estados Unidos ha mantenido conversaciones discretas con miembros del Ejecutivo cubano, entre ellos el nieto de Raúl Castro, Ral Guillermo Rodríguez Castro, aunque los contenidos de dichos diálogos no se detallan en los informes disponibles.",
+      "cronologia": "- Octubre del año anterior: Trump había planteado por primera vez la posibilidad de una intervención militar contra Cuba (mención en los artículos, sin detalle).  \n- Martes (fecha no especificada) durante la cumbre del G20 en Miami: Trump declara que algo “muy positivo” ocurrirá en Cuba en los próximos dos años.  \n- Viernes (19 de diciembre de 2026) en Mar‑a‑Lago: Trump afirma que un hecho “muy dramático” sucederá antes de los dos años y que funcionarios cubanos “no tendrán más opción que caer”.  \n- Sábado (19 de diciembre de 2026) en la Asamblea Nacional cubana: Díaz‑Canel rechaza cualquier fundamento militar para una intervención y califica cualquier acción como crimen de lesa humanidad.  \n- La misma fecha: CNN publica que el Pentágono revisa planes de una eventual operación, con participación de altos mandos del Departamento de Defensa y del Comando Sur.  \n- Sábado (19 de diciembre de 2026): Granma informa sobre las sanciones estadounidenses a empresas chinas y rusas vinculadas al sector energético cubano.",
+      "situacion_actual": "En la actualidad, la administración de Trump mantiene una postura de presión intensificada, combinando retórica beligerante con la organización de posibles operaciones militares a nivel de alto mando del Pentágono. Simultáneamente, EE. UU. ha impuesto sanciones que impactan a empresas extranjeras que suministran energía a Cuba, exacerbando la escasez de recursos en la isla. El gobierno cubano, por su parte, niega la existencia de cualquier amenaza que justifique una intervención y denuncia las sanciones como actos de coerción. No se ha reportado ninguna movilización militar concreta ni una respuesta oficial de organismos internacionales.",
+      "perspectivas_informativas": "Los informes indican que la planificación militar estadounidense está en una fase de evaluación, pero no se ha confirmado la existencia de una orden de ejecución. La falta de declaraciones oficiales por parte del Departamento de Defensa deja abierta la posibilidad de que los planes sean preliminares o de disuasión. Por otro lado, la presión económica mediante sanciones a terceros países sugiere una estrategia de aislamiento que podría intensificarse si la retórica de Trump se traduce en acciones concretas. La respuesta cubana se mantiene en la esfera diplomática y legal, con la denuncia de posibles crímenes de lesa humanidad y la búsqueda de alternativas energéticas, como la importación de paneles solares.",
+      "cuestiones_pendientes": "- Verificación de la existencia y alcance de los supuestos planes militares del Pentágono: ¿se trata de una preparación operativa o de una simulación de contingencia?  \n- Reacción de la comunidad internacional, en particular de organismos como la ONU o la OEA, ante la amenaza de una intervención y las sanciones económicas.  \n- Impacto real de las sanciones a empresas chinas y rusas en la capacidad energética de Cuba y en la vida cotidiana de la población.  \n- Evolución de los contactos discretos entre funcionarios estadounidenses y cubanos, y si pueden conducir a una desescalada o a una mayor confrontación.  \n- Posibles respuestas de aliados de EE. UU., como Rusia o China, frente a la presión sobre Cuba y a la eventualidad de una intervención militar."
+    },
+    "medios": {
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/mundo/america/eeuu/20261219/trump-vuelve-senalar-gobierno-cubano-apunta-trascendental-sucedera-anos/1003744500803_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/19/6b26beb6e85ecebe6b8b45ad.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/internacional/donald-trump-presiona-cuba-planes-intervencion_202612196b26cf0e187d0d4959bb9d35.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261219/11712940/cuba-responde-trump-dice-fundamento-militar-seguridad-invasion.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/internacional/eeuu/trump-asegura-dramatico-ocurrira-cuba-proximos-dos-anos.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 5,
+      "total_medios": 5
+    },
+    "tags_noticias": [
+      "América",
+      "Cuba",
+      "Donald Trump",
+      "Estados Unidos",
+      "Estados Unidos (EEUU)",
+      "Latino América",
+      "Seguridad"
+    ],
+    "ids_noticias": [
+      "ZpI37n",
+      "2iFwvz",
+      "9eGTuL",
+      "y5E6PD",
+      "dGdt83"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "internacional",
+      "news_id": "ZpI37n",
+      "news_title": "Trump eleva la presión sobre Cuba y el Gobierno de Díaz-Canel rechaza una intervención",
+      "news_url": "https://www.lavanguardia.com/internacional/20261219/11712940/cuba-responde-trump-dice-fundamento-militar-seguridad-invasion.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/trump-eleva-la-presion-sobre-cuba-y-el-gobierno-de-diaz-canel-rechaza-una-intervencion/"
+    },
+    "id": "0d635edd7c01c512724039e06c27d710",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AgouYiqDTileK19Q0pWlsh8'}}",
+      "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/19/6b26e29132355.r_d.1606-1184-3842.jpeg",
+      "fecha_intento": "2026-12-21T07:45:10.728736+00:00"
+    }
+  },
+  {
+    "tema": "La inteligencia de EE UU atribuye a Rusia las explosiones en una fábrica de municiones en Serbia",
+    "fecha_analisis": "2026-12-21T08:24:10.161432",
+    "secciones": {
+      "contexto": "Los servicios de inteligencia de Estados Unidos han concluido que la agencia de espionaje militar rusa, el GRU, estuvo detrás de las explosiones que el 12 de diciembre destruyeron la fábrica de municiones Prva Iskra, ubicada en la localidad de Baric, Serbia. La fábrica era uno de los mayores productores de TNT de Europa. Serbia, a pesar de sus vínculos históricos con Moscú, había suministrado material militar a Ucrania de forma indirecta a través de intermediarios europeos, lo que según los informes es percibido por Rusia como una “puñalada por la espalda”. El país atraviesa un momento de transición política tras la derrota histórica del partido de Aleksandar Vučić frente a un movimiento estudiantil, lo que agrava la inestabilidad interna.",
+      "desarrollo": "El 12 de diciembre se produjeron potentes detonaciones en la instalación de Prva Iskra que arrasaron la fábrica y causaron un elevado número de víctimas y daños colaterales. Según distintas fuentes citadas, el saldo mortal oscila entre 14 y 16 personas fallecidas y alrededor de 1 700 heridos. Los efectos de la explosión se extendieron a la zona residencial: la emisora británica BBC, citada por medios serbios, calculó que más de 2 000 edificios quedaron dañados en un radio de dos kilómetros, mientras que más de 100 estructuras resultaron totalmente destruidas a menos de 375 metros del epicentro.  \n\nTras el suceso, las autoridades serbias no descartaron la posibilidad de un sabotaje, aunque no presentaron pruebas concluyentes que identificaran a los responsables. En paralelo, funcionarios estadounidenses, citados por The New York Times y por la agencia EFE, informaron que la inteligencia de EE. UU. había atribuido la autoría a la GRU, basándose en análisis que no fueron detallados públicamente. La información se difundió a través de declaraciones anónimas de funcionarios y de un responsable de inteligencia aliado cercano a la investigación.  \n\nEl hallazgo de la supuesta implicación rusa sitúa este episodio entre los actos de sabotaje más graves atribuidos a Moscú en territorio europeo desde el inicio de la invasión a Ucrania. La atribución, de confirmarse, implicaría una escalada de acciones encubiertas en la región y podría afectar las relaciones bilaterales entre Serbia y Rusia, así como la percepción internacional sobre la seguridad en los países balcánicos.",
+      "cronologia": "- 12 de diciembre: Explosiones en la fábrica Prva Iskra, Baric, Serbia.  \n- Inmediatamente después: Declaraciones de autoridades serbias que no descartan sabotaje; inicio de la evaluación de daños y de la atención a los heridos.  \n- Días posteriores: Medios internacionales informan sobre el número de muertos, heridos y la magnitud de los daños estructurales.  \n- Posteriormente (fecha no especificada en los artículos): Funcionarios de inteligencia de EE. UU. concluyen que el GRU fue responsable, información publicada por The New York Times y citada por EFE.",
+      "situacion_actual": "Las investigaciones en Serbia continúan sin una conclusión oficial sobre la autoría del ataque. Las autoridades locales siguen evaluando los daños y atendiendo a las víctimas, mientras que la comunidad internacional observa la acusación de EE. UU. contra Rusia. Hasta el momento, el gobierno ruso no ha emitido una respuesta oficial a la acusación estadounidense. La tensión política interna en Serbia persiste, enmarcada en la reciente derrota electoral del partido de Vučić y el ascenso de movimientos estudiantiles.",
+      "perspectivas_informativas": "Los próximos pasos incluyen la posible publicación de evidencia que respalde la conclusión de la inteligencia estadounidense, así como la respuesta oficial de Moscú. La confirmación de la participación rusa podría desencadenar medidas diplomáticas o de seguridad por parte de la OTAN y la Unión Europea, dado el carácter estratégico de la región balcánica. Asimismo, el caso podría influir en la política interna serbia, afectando la percepción pública sobre la alineación del país entre Oriente y Occidente.",
+      "cuestiones_pendientes": "- Verificación independiente de la evidencia que vincula al GRU con las explosiones.  \n- Declaración oficial del gobierno ruso respecto a la acusación.  \n- Determinación de la motivación exacta detrás del presunto sabotaje.  \n- Impacto del episodio en la política interna serbia y en sus relaciones exteriores, particularmente con la UE, la OTAN y Rusia.  \n- Evaluación de posibles medidas de seguridad y prevención de futuros ataques en instalaciones estratégicas de la región."
+    },
+    "medios": {
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/mundo/america/eeuu/20261219/servicios-inteligencia-eeuu-consideran-rusia-detras-explosion-fabrica-armas-serbia/1003744501136_0.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/internacional/concluye-que-inteligencia-rusa-estuvo-explosiones-serbia-segun-nyt_202612196b26eeaea7447d0a78c6465f.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 3,
+      "total_medios": 3
+    },
+    "tags_noticias": [
+      "Estados Unidos",
+      "Rusia",
+      "Serbia"
+    ],
+    "ids_noticias": [
+      "y92KZe",
+      "WFomON",
+      "YkhhM5"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "internacional",
+      "news_id": "y92KZe",
+      "news_title": "La inteligencia de EE UU atribuye a Rusia las explosiones en una fábrica de municiones en Serbia",
+      "news_url": "https://www.elespanol.com/mundo/america/eeuu/20261219/servicios-inteligencia-eeuu-consideran-rusia-detras-explosion-fabrica-armas-serbia/1003744501136_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-inteligencia-de-ee-uu-atribuye-a-rusia-las-explosiones-en-una-fabrica-de-municiones-en-serbia/"
+    },
+    "id": "f14f05793648c64d89115dd81c1a13ff",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A8erRHTswfbsnA6EcM1yuMq'}}",
+      "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11428702.jpg?p=w:1706/h:960&h=-k6iYzGg",
+      "fecha_intento": "2026-12-21T07:45:01.307557+00:00"
+    }
+  },
+  {
+    "tema": "El fenómeno de El Niño deja al menos 85 muertos y más de 300.000 afectados en Ecuador",
+    "fecha_analisis": "2026-12-21T08:23:07.699953",
+    "secciones": {
+      "contexto": "El fenómeno climático de El Niño, caracterizado por un calentamiento anómalo de las aguas del Pacífico, ha generado intensas lluvias en la costa y la sierra de Ecuador desde finales de agosto de 2024. Ante la magnitud de las precipitaciones, el gobierno nacional activó una alerta roja el 29 de agosto, movilizando a la Secretaría Nacional de Gestión de Riesgos (SNGR) y a los gobiernos locales para la prevención y respuesta ante inundaciones y deslizamientos.",
+      "desarrollo": "Desde la declaración de la alerta roja, las lluvias asociadas al fenómeno de El Niño han provocado un amplio abanico de daños materiales y humanos. Según el balance más reciente de la SNGR, el número de fallecidos asciende a al menos 85 personas, mientras que cuatro individuos continúan desaparecidos (tres en la provincia de Manabí y uno en Guayas). El total de personas afectadas supera los 307 mil, de las cuales 150 009 se encuentran damnificadas, es decir, han perdido sus medios de subsistencia o sus viviendas. En cuanto a la infraestructura habitacional, 79 315 viviendas han sufrido daños de diversa magnitud y 311 han sido destruidas por los aluviones y deslizamientos. Los efectos se extienden también a la red de transporte y servicios públicos: carreteras y puentes han quedado inutilizados, y varios centros educativos y sanitarios presentan daños que limitan su funcionamiento. Además, se reporta la afectación de miles de hectáreas de cultivos y áreas agrícolas, lo que agrava la situación de vulnerabilidad de comunidades rurales.",
+      "cronologia": "- 29 de agosto 2024: Declaración de alerta roja a nivel nacional por parte de la SNGR ante la intensificación de las lluvias.\n- Desde el 29 de agosto hasta la fecha del informe: Registro de al menos 85 fallecimientos, 4 desaparecidos, 307 746 personas afectadas y 150 009 damnificadas.\n- Durante el mismo periodo: Daños a 79 315 viviendas, destrucción de 311 viviendas, y afectación de infraestructura vial, educativa, sanitaria y agrícola.",
+      "situacion_actual": "El recuento oficial indica que la emergencia persiste, con cientos de familias desplazadas y sin acceso a servicios básicos. Los equipos de respuesta continúan trabajando en la evacuación de zonas de alto riesgo, la reparación de vías de acceso y la provisión de albergues temporales. La SNGR mantiene la alerta en estado de alta prioridad, mientras se evalúan los recursos necesarios para la reconstrucción de viviendas y la rehabilitación de la infraestructura dañada.",
+      "perspectivas_informativas": "Los próximos informes de la SNGR y de los gobiernos provinciales se centrarán en la cuantificación detallada de los daños agrícolas y en la estimación de los costos de reconstrucción. Se espera la publicación de planes de asistencia humanitaria y de financiamiento, tanto a nivel nacional como mediante organismos internacionales, para atender a la población damnificada y restablecer los servicios esenciales. Asimismo, se anticipa la revisión de los protocolos de gestión de riesgos ante fenómenos climáticos extremos, con miras a mejorar la capacidad de respuesta ante futuras manifestaciones de El Niño.",
+      "cuestiones_pendientes": "- Verificación definitiva del número de desaparecidos y la localización de los mismos.\n- Detalle preciso de la extensión de los daños a cultivos y áreas agrícolas, y su impacto en la seguridad alimentaria.\n- Cronograma y fuentes de financiamiento para la reconstrucción de viviendas y la reparación de infraestructura crítica.\n- Evaluación de la efectividad de las medidas de prevención y alerta temprana implementadas antes y durante el evento."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/internacional/fenomeno-nino-deja-menos-46-muertos-mas-178-000-afectados-ecuador-desde-agosto_7070639_0.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 1,
+      "total_medios": 1
+    },
+    "tags_noticias": [
+      "Ecuador",
+      "El niño"
+    ],
+    "ids_noticias": [
+      "mt1Wt5"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "internacional",
+      "news_id": "mt1Wt5",
+      "news_title": "El fenómeno de El Niño deja al menos 85 muertos y más de 300.000 afectados en Ecuador",
+      "news_url": "https://www.20minutos.es/internacional/fenomeno-nino-deja-menos-46-muertos-mas-178-000-afectados-ecuador-desde-agosto_7070639_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/el-fenomeno-de-el-nino-deja-al-menos-85-muertos-y-mas-de-300-000-afectados-en-ecuador/"
+    },
+    "id": "f947752415aa8f9eb76081664da8d253",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'APLy6selwF0MZQtmyS4Qmmo'}}",
+      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/07/6b1700633b0e44-90807213.jpeg",
+      "fecha_intento": "2026-12-21T07:44:51.510187+00:00"
+    }
+  },
+  {
+    "tema": "Delcy Rodríguez excluye a Machado y González de un indulto masivo mientras EE UU le reconoce inmunidad",
+    "fecha_analisis": "2026-12-21T08:22:05.846903",
+    "secciones": {
+      "contexto": "Delcy Rodríguez, presidenta encargada de Venezuela, ha sido protagonista de una serie de decisiones y reacciones internacionales en diciembre de 2026. En el marco de un indulto masivo anunciado por el gobierno venezolano, la lista oficial de 1.007 beneficiarios publicada en la Gaceta Oficial excluyó a dos figuras opositoras de gran relevancia: María Corina Machado, líder democrática, y Edmundo González Urrutia, candidato ganador de las presidenciales de 2024. Paralelamente, un juez federal de Miami desestimó las demandas presentadas contra Rodríguez por presuntos delitos de tortura y secuestro, al reconocer su inmunidad judicial mientras permanezca en el cargo, decisión vinculada al reconocimiento de inmunidad por parte del gobierno de Estados Unidos bajo la administración de Donald Trump. En Europa, el Partido Popular (PP) español solicitó al presidente interino Pedro Sánchez que se oponga al levantamiento de sanciones de la Unión Europea contra Rodríguez, condicionando su postura a la liberación de los presos políticos venezolanos. El líder del PP, Alberto Núñez Feijóo, reiteró su compromiso de presionar por elecciones libres en Venezuela, tras la petición de Rodríguez al futuro gobierno español de proteger los intereses del país y sus inversiones.",
+      "desarrollo": "El proceso de indulto, anunciado como una medida excepcional, incluyó a más de mil personas, pero la exclusión deliberada de Machado y González evidenció una continuidad de la persecución política contra dirigentes opositores. Machado había sido impedida de registrarse como candidata en las elecciones presidenciales, mientras que González había sido forzado al exilio en España bajo amenazas y campañas de “se busca”. La omisión de sus nombres, junto a la de otros líderes como Leopoldo López, Julio Borges y Juan Requesens, fue señalada por fuentes opositoras como un intento de aliviar temporalmente la presión interna sin abordar los casos pendientes.\n\nEn el ámbito judicial estadounidense, la inmunidad reconocida a Rodríguez se tradujo en la desestimación de una demanda que la acusaba, junto al expresidente Nicolás Maduro, de torturas, secuestros y otros delitos. El juez federal de Miami basó su decisión en la premisa de que la inmunidad judicial se mantiene mientras Rodríguez ocupe el cargo, lo que impide que los tribunales estadounidenses continúen con el proceso contra ella. Esta medida fue comunicada en documentos judiciales y refleja la política exterior de la administración Trump respecto a la protección de funcionarios extranjeros en ejercicio.\n\nEn Europa, el PP español, a través de un comunicado, instó a Pedro Sánchez a oponerse expresamente al levantamiento de sanciones contra Rodríguez en la próxima votación del Consejo de Asuntos Exteriores de la UE. El partido vinculó su posición a la exigencia de la liberación inmediata e incondicional de más de 300 presos políticos en Venezuela, argumentando que la ausencia de tal condición vulneraría la credibilidad de la política europea frente al régimen venezolano. El gobierno en funciones, sin embargo, sostuvo que la legislación nacional no le permite intervenir directamente en la decisión del Consejo Europeo.\n\nAlberto Núñez Feijóo, líder del PP y ganador de las elecciones de noviembre, reiteró en un discurso durante la cena de Navidad del partido que la meta del PP es lograr elecciones libres y democráticas en Venezuela, y que no cesará en su empeño hasta alcanzarlas. Sus declaraciones surgieron después de que Rodríguez enviara una carta al futuro gobierno español solicitando que se “representen y defiendan los intereses del pueblo que la eligió” y que no se pongan en riesgo las inversiones venezolanas. Feijóo vinculó la postura española a la defensa de la democracia y la libertad, sin especificar acciones concretas.",
+      "cronologia": "- 19 de diciembre de 2026: Publicación en la Gaceta Oficial de la lista de 1 007 indultados, con exclusión de María Corina Machado y Edmundo González Urrutia.  \n- 19 de diciembre de 2026 (19:01‑19:43): Juez federal de Miami desestima demandas contra Delcy Rodríguez, reconociendo su inmunidad judicial mientras permanezca en el cargo.  \n- 20 de diciembre de 2026: El PP español contacta a Pedro Sánchez, solicitando que se oponga al levantamiento de sanciones europeas contra Rodríguez, condicionando la posición a la liberación de presos políticos.  \n- 21 de diciembre de 2026: Alberto Núñez Feijóo declara que el PP no cesará en su esfuerzo por lograr elecciones libres en Venezuela, tras la carta de Rodríguez al futuro gobierno español.",
+      "situacion_actual": "Delcy Rodríguez mantiene su inmunidad judicial en EE UU, lo que impide la continuación de procesos legales contra ella en ese país. La lista de indultados sigue vigente, sin incluir a los principales líderes opositores señalados. En la UE, la votación del Consejo de Asuntos Exteriores sobre el levantamiento de sanciones está pendiente, con la posición del gobierno español bajo presión tanto del PP como de sectores que exigen la liberación de presos políticos. En España, el PP ha reiterado su postura crítica y ha anunciado su intención de seguir presionando por la democratización de Venezuela, mientras el gobierno en funciones mantiene su postura de no interferir directamente en la decisión del Consejo.",
+      "perspectivas_informativas": "La evolución de la situación dependerá de varios factores interrelacionados. En EE UU, cualquier cambio en la administración o en la interpretación de la inmunidad podría reabrir los casos contra Rodríguez y otros funcionarios venezolanos. En la UE, la decisión del Consejo de Asuntos Exteriores sobre las sanciones será influida por la presión de los partidos europeos, especialmente del PP, y por la respuesta del gobierno venezolano respecto a los presos políticos. En España, la postura de Pedro Sánchez frente al PP y la opinión pública podría determinar la alineación del país en la votación europea y en futuras iniciativas diplomáticas con Venezuela. La continuidad del proceso de indultos y la posible inclusión de los opositores excluidos también podrían generar nuevas tensiones internas y externas.",
+      "cuestiones_pendientes": "- ¿Se mantendrá la inmunidad de Delcy Rodríguez en EE UU en caso de un cambio de gobierno o de una nueva interpretación jurídica?  \n- ¿Cuál será la posición definitiva del gobierno español en la votación del Consejo de Asuntos Exteriores respecto al levantamiento de sanciones contra Rodríguez?  \n- ¿Se producirán nuevas acciones legales o diplomáticas para incluir a María Corina Machado y Edmundo González Urrutia en el indulto o para abordar sus casos pendientes?  \n- ¿Qué medidas concretas adoptará la UE o sus Estados miembros para garantizar la liberación de los presos políticos venezolanos antes de modificar el régimen sancionatorio?  \n- ¿Cómo influirá la presión del PP y de otros actores políticos españoles en la política exterior de España hacia Venezuela en el corto y mediano plazo?"
+    },
+    "medios": {
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/19/6b26a00ce85ece334b8b459e.html?intcmp=masnoticiasportada"
+        ]
+      },
+      "La Razón": {
+        "articulos": 2,
+        "urls": [
+          "https://www.larazon.es/espana/exige-sanchez-que-oponga-levantar-sanciones-europeas-delcy-rodriguez_202612116b1bffcea2718e0ca31fb20c.html",
+          "https://www.larazon.es/espana/feijoo-afirma-que-parara-conseguir-que-haya-elecciones-libres-venezuela_202612156b21b180240ec7200c5ab56c.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/internacional/america-latina/eeuu-reconoce-inmunidad-judicial-delcy-rodriguez-permanezca-cargo.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 4,
+      "total_medios": 3
+    },
+    "tags_noticias": [
+      "Alberto Núñez Feijóo",
+      "Delcy Rodríguez",
+      "Torturas",
+      "Venezuela"
+    ],
+    "ids_noticias": [
+      "lGnkyT",
+      "ZByGTQ",
+      "Lfkdd7",
+      "2E9fD7"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
+      "fecha_newsletter": "2026-12-21-08-06",
+      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
+      "section": "internacional",
+      "news_id": "lGnkyT",
+      "news_title": "Delcy Rodríguez excluye a Machado y González de un indulto masivo mientras EE UU le reconoce inmunidad",
+      "news_url": "https://www.elmundo.es/internacional/2026/12/19/6b26a00ce85ece334b8b459e.html?intcmp=masnoticiasportada",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/delcy-rodriguez-excluye-a-machado-y-gonzalez-de-un-indulto-masivo-mientras-ee-uu-le-reconoce-inmunidad/"
+    },
+    "id": "ca017f825a15fa68db3558ac6a0f26a7",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Af3SVL0lfw2YuhJ5KAcffhz'}}",
+      "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976939954030.jpg",
+      "fecha_intento": "2026-12-21T07:44:42.078326+00:00"
+    }
+  },
+  {
     "tema": "EE UU eleva la presión militar sobre Cuba y La Habana denuncia una amenaza ilegal",
     "fecha_analisis": "2026-12-20T08:57:31.992472",
     "secciones": {
@@ -137,9 +1086,9 @@
     "id": "77f22ef4bcb928e1f603e4ebdf70a0a4",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AS66pVyKr3XtJFvSmyH1Q_T'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A93CwVjxBfsg0uRZG4bvR22'}}",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/FUQNQQIW2RPYZFR6XGAHQOS7KY.jpg?auth=732119cbc9615257300da152f3b35057d0a094bb2ffca92d08becfdc13352839&width=414",
-      "fecha_intento": "2026-12-20T08:08:00.833776+00:00"
+      "fecha_intento": "2026-12-21T07:44:31.361326+00:00"
     }
   },
   {
@@ -266,9 +1215,9 @@
     "id": "cc169f89aeb837d13f5884862ecc074f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AkIhmdewZTaINiSJzB-nJ8G'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A5reXRGGDIRbxc_yZhaDdHy'}}",
       "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977484388710.jpg",
-      "fecha_intento": "2026-12-20T08:07:46.396376+00:00"
+      "fecha_intento": "2026-12-21T07:44:22.616036+00:00"
     }
   },
   {
@@ -381,9 +1330,9 @@
     "id": "b82adfd4a84180ca48997bcfcd5ce3d0",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AErj9LG1ZMiVSNRapa4t3-O'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AtpPunDHWCJMf0kuhbi0Y5l'}}",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/HTWHBZXVABDITFZXHM2DJ2FNMI.jpg?auth=72792aba9dabf828f4e4ca0623ac0d2221fae2d265aebd25c48199dbbf1bb57a&width=414",
-      "fecha_intento": "2026-12-20T08:07:36.748501+00:00"
+      "fecha_intento": "2026-12-21T07:44:14.510274+00:00"
     }
   },
   {
@@ -463,9 +1412,9 @@
     "id": "1caac690d75063987f6c31970caa1b3b",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Af6ErQZf5HixvxsJODKPbE0'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AyHy724Otie2yQFEgBnoUWA'}}",
       "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976772676573.jpg",
-      "fecha_intento": "2026-12-20T08:07:27.964022+00:00"
+      "fecha_intento": "2026-12-21T07:44:05.190009+00:00"
     }
   },
   {
@@ -596,9 +1545,9 @@
     "id": "515028d8c614a1431af59240971c2dc1",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ADi_RbN914mbmX8E9Pd4Ai6'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A8Ks_LqYgj5IyPR8qrJVLbo'}}",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/JTIRZYCHZBIZRD5YIE3G3NWJ2I.jpg?auth=19f15dbbbffed649e74d9f858209c4b522e91efc95171fe5fe89f31dfcc80661&width=414",
-      "fecha_intento": "2026-12-20T08:07:12.807004+00:00"
+      "fecha_intento": "2026-12-21T07:43:55.965222+00:00"
     }
   },
   {
@@ -697,9 +1646,9 @@
     "id": "5171a4c65cd85ca7a4feb4bba5f2ef9d",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A-hS5mlGTiKaOSf0WybmVel'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A2JGjqCWQaxXPC0t931N3-n'}}",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/KGWZCW5A7ZPVND6SNJLVYOOXCU.jpg?auth=9330eb752302b58210b88d46cde6a5cac87a49c3c30db4275f3f4b6f8b0b8327&width=414",
-      "fecha_intento": "2026-12-20T08:07:03.487364+00:00"
+      "fecha_intento": "2026-12-21T07:43:47.064288+00:00"
     }
   },
   {
@@ -802,9 +1751,9 @@
     "id": "05d0643434fdecb7f0ff96c16ab24284",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'The aspect ratio is not supported.', 'code': 36003, 'type': 'OAuthException', 'error_subcode': 2207009, 'is_transient': False, 'error_user_msg': 'No se puede publicar la imagen enviada con la relación de aspecto (). Envía una imagen con una relación de aspecto válida.', 'error_user_title': 'Relación de aspecto no válida', 'fbtrace_id': 'AH1Hz_qq228nm1bLUk-oXM5'}}",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': 'The aspect ratio is not supported.', 'code': 36003, 'type': 'OAuthException', 'error_subcode': 2207009, 'is_transient': False, 'error_user_msg': 'No se puede publicar la imagen enviada con la relación de aspecto (). Envía una imagen con una relación de aspecto válida.', 'error_user_title': 'Relación de aspecto no válida', 'fbtrace_id': 'A8BRz7VLTmcXdk2ktPAc3XX'}}",
       "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977495557001.jpg",
-      "fecha_intento": "2026-12-20T08:06:54.580351+00:00"
+      "fecha_intento": "2026-12-21T07:43:33.138968+00:00"
     }
   },
   {
@@ -911,9 +1860,9 @@
     "id": "26862a9d4c2e6e57c11a4d168ab3e384",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AicTeX9sCarTtOSutlPKfpc'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ABQTPom7HVT2kXoGuGOz5JQ'}}",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/AT6Q5RBGX5DT3HP7KVPROYII44.jpg?auth=6eee879913dbb60ea73505ab0ee8651957600911acdf4bd710fae6c5d05a9a26&width=414&height=233&smart=true",
-      "fecha_intento": "2026-12-20T08:06:50.380679+00:00"
+      "fecha_intento": "2026-12-21T07:43:29.145886+00:00"
     }
   },
   {
@@ -960,9 +1909,9 @@
     "id": "dc6706a8bff5c8d9c0e8470b9f2a9b75",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AIV7cZ-HcEHVJ9uHA_yIZUZ'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ACPRhyKdLi6MF3Sv95R69Xt'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2025/09/04/68b9a3ff9a557.jpeg",
-      "fecha_intento": "2026-12-20T08:06:41.995513+00:00"
+      "fecha_intento": "2026-12-21T07:43:20.056210+00:00"
     }
   },
   {
@@ -1010,9 +1959,9 @@
     "id": "59b80a188b5bed9c7c778d87da22b703",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AbfEvspqi76d48GCVz7mQVb'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AKGGooC4rYtW1Ugv9TQruCm'}}",
       "imagen_url": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/04/newspaint-1796383880021-1200x840-U20609936686VhB--366x256@diario_abc.jpg",
-      "fecha_intento": "2026-12-20T08:06:32.953211+00:00"
+      "fecha_intento": "2026-12-21T07:43:10.918216+00:00"
     }
   },
   {
@@ -1090,9 +2039,9 @@
     "id": "df956fd86f83465dfd1d87339685a523",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AAo6egDLB6xmBxeJY4quTEk'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A4KzdF4uAlIxVzp61j_u6xd'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427527.jpg?p=c:4003:2252:nowe:0:52/w:1024/h:576&h=kptvZPIf",
-      "fecha_intento": "2026-12-20T08:06:24.881541+00:00"
+      "fecha_intento": "2026-12-21T07:42:56.909119+00:00"
     }
   },
   {
@@ -1140,9 +2089,9 @@
     "id": "6f1baa932034e2cc2ec717d23f4e9f2d",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A8neZj8YHsUXCbq129IOWPs'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Aulr8F-p65AWqvGm2nn0Q-9'}}",
       "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17977006380563.jpg",
-      "fecha_intento": "2026-12-20T08:06:09.522578+00:00"
+      "fecha_intento": "2026-12-21T07:42:48.288120+00:00"
     }
   },
   {
@@ -1278,9 +2227,9 @@
     "id": "b1117c0634076c0938cf41ac99a210d5",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AlMMk5kPWv0pbEQQT-_x0ew'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AZeHJItc3dwoBOokKsMumhl'}}",
       "imagen_url": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/UDEFVox-RjGnI2vkhW9KucXANiQW44O-1200x840@diario_abc.jpg",
-      "fecha_intento": "2026-12-20T08:05:56.004907+00:00"
+      "fecha_intento": "2026-12-21T07:42:36.340226+00:00"
     }
   },
   {
@@ -1391,9 +2340,9 @@
     "id": "44ba10596f0e226ec508700644d18ca1",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Aj5Fnz9BSCrKBVQ6_whH8h7'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ASKv3wC-bSEAF7EIKvMbM_L'}}",
       "imagen_url": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/14/BB37F516-5289-4246-A6F2-FA9B94D8DBF6/98.jpg?crop%3D4323%2C2432%2Cx0%2Cy225%26width%3D1900%26height%3D1069%26optimize%3Dlow%26format%3Dwebply",
-      "fecha_intento": "2026-12-20T08:05:47.914004+00:00"
+      "fecha_intento": "2026-12-21T07:42:27.804343+00:00"
     }
   },
   {
@@ -1493,9 +2442,9 @@
     "id": "8a01ab674adf561fe00aa6aee0812cfa",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AAKpyh_tobAHuyBK89mjMxZ'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A-U00hQeHwgE1Owg1B1Zu10'}}",
       "imagen_url": "https://www.publico.es/files/image_horizontal_mobile/uploads/2026/12/18/6b2544f46d70e.jpeg",
-      "fecha_intento": "2026-12-20T08:05:37.471789+00:00"
+      "fecha_intento": "2026-12-21T07:42:19.104539+00:00"
     }
   },
   {
@@ -1608,9 +2557,9 @@
     "id": "fffa81c29b9adc37bc15147f9681150f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A7vWUXL3HrdEBVaZpW5Eg2Y'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AC9aTrF3dQd6neC5YxaF5LS'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427874.jpg?p=w:1706/h:960&h=w7njbZqf",
-      "fecha_intento": "2026-12-20T08:05:27.754994+00:00"
+      "fecha_intento": "2026-12-21T07:42:07.241629+00:00"
     }
   },
   {
@@ -1704,9 +2653,9 @@
     "id": "f9ac203ebd9786b7d8f4dbaf7e6c32c8",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Au8laPEdNEUGRv2K68Yk-Bg'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AE5p7FmLGOyQJ0nRzzuwImC'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11428058.jpg?p=c:1727:975:nowe:99:121/w:1706/h:960&h=W21OevNV",
-      "fecha_intento": "2026-12-20T08:05:16.381408+00:00"
+      "fecha_intento": "2026-12-21T07:41:58.724638+00:00"
     }
   },
   {
@@ -1828,9 +2777,9 @@
     "id": "cdfd0d4c8a1ace2176d66743662a6077",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AbXUPulo_TDPA7imP6G8dmU'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AuPD_e9SFaDEGboeP5nM_Z9'}}",
       "imagen_url": "https://static.eldiario.es/clip/d6f02281-c42b-4144-8739-81cbf6aee5c3_16-9-discover-aspect-ratio_default_1120611.jpg",
-      "fecha_intento": "2026-12-20T08:05:00.636637+00:00"
+      "fecha_intento": "2026-12-21T07:41:43.568571+00:00"
     }
   },
   {
@@ -1957,9 +2906,9 @@
     "id": "05e3a8005665f9e0764a393d1031f40f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AtvuXM3BrQ5BD6ccWh6slLy'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AXC_NzBVTkS2UP2s3yv63T2'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11265544.jpg?p=c:812:457:nowe:36:0/w:1024/h:576&h=3HVngiqp",
-      "fecha_intento": "2026-12-20T08:04:50.569361+00:00"
+      "fecha_intento": "2026-12-21T07:41:34.924300+00:00"
     }
   },
   {
@@ -2066,9 +3015,9 @@
     "id": "3f1f155ced5cf0abc66e9fe1fa377169",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A5YhUI1zQBQIb3MjWSm9Cdn'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Ax4ShchN-QMqlMy7i3ZXkfC'}}",
       "imagen_url": "https://cdn.jwplayer.com/v2/media/ilaDXOCi/poster.jpg?width=1280",
-      "fecha_intento": "2026-12-20T08:04:41.046568+00:00"
+      "fecha_intento": "2026-12-21T07:41:20.420530+00:00"
     }
   },
   {
@@ -2180,9 +3129,9 @@
     "id": "3832308d3c5e907955d741bb91ff2b4e",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A_XzTbWB8VZmIJv3RIMFTyj'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AynHNmVNll5lbnwyRso7WIy'}}",
       "imagen_url": "https://static.eldiario.es/clip/9f7c44ab-6e0b-4513-a8b0-0ce5aae581ac_16-9-discover-aspect-ratio_default_0_x1555y825.jpg",
-      "fecha_intento": "2026-12-20T08:04:28.347412+00:00"
+      "fecha_intento": "2026-12-21T07:41:11.206187+00:00"
     }
   },
   {
@@ -2253,9 +3202,9 @@
     "id": "e6debd10a36ae0dafc387a147039502f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AzWdOpBwWWb_S459zKZ7RLy'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AIYOhrbWAU3e-PAI5LvpIM_'}}",
       "imagen_url": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/10/17/2B542AEC-173A-4AC6-92D4-BB553FA75FD0/98.jpg?crop%3D5569%2C3133%2Cx0%2Cy289%26width%3D1900%26height%3D1069%26optimize%3Dlow%26format%3Dwebply",
-      "fecha_intento": "2026-12-20T08:04:19.296359+00:00"
+      "fecha_intento": "2026-12-21T07:41:01.685990+00:00"
     }
   },
   {
@@ -2343,9 +3292,9 @@
     "id": "eca6b0c80ea64a0bf1eb62e76e0f4d8f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AIR2NrUgGssWZxMu46lvGLT'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AOy02Y9LYqwoi0EH34XbxO7'}}",
       "imagen_url": "https://static.eldiario.es/clip/37df2fc8-24e6-41d0-9d93-0cc74b5f6ac9_16-9-discover-aspect-ratio_default_0_x374y470.jpg",
-      "fecha_intento": "2026-12-20T08:04:10.221430+00:00"
+      "fecha_intento": "2026-12-21T07:40:47.349586+00:00"
     }
   },
   {
@@ -2437,9 +3386,9 @@
     "id": "648c8291e9afba10ee1522ad27f8313e",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A31aNAvJM86v37beUB95eo4'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Al_Nvv4MTDKBUq-MPET8EjJ'}}",
       "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/18/6b25366703ce5.r_d.2651-2613-2180.jpeg",
-      "fecha_intento": "2026-12-20T08:03:59.984535+00:00"
+      "fecha_intento": "2026-12-21T07:40:34.855009+00:00"
     }
   },
   {
@@ -2498,9 +3447,9 @@
     "id": "be47eb4aa943871267de66c46b129a6f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AB62pU61mQ0aJKZPsd0p34g'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Aylyh3d6zpg2ikQytFUmFZ3'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11290280.jpg?p=w:1706/h:960&h=oxjy_DNR",
-      "fecha_intento": "2026-12-20T08:03:51.278793+00:00"
+      "fecha_intento": "2026-12-21T07:40:25.598123+00:00"
     }
   },
   {
@@ -2677,9 +3626,9 @@
     "id": "9fb05d5dc1705ac2dee1212c941bc3be",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A26-jRAjyWKg0rWEYN92gWC'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AeINPy7pIBHnfW5A2bgv20f'}}",
       "imagen_url": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/UDEFVox-RjGnI2vkhW9KucXANiQW44O-1200x840@diario_abc.jpg",
-      "fecha_intento": "2026-12-20T08:03:41.800786+00:00"
+      "fecha_intento": "2026-12-21T07:40:16.422558+00:00"
     }
   },
   {
@@ -2832,9 +3781,9 @@
     "id": "4aa47b727c8e7bdd2591c46a740928c2",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AECnuSF9mcZ2qAN9u5_wLN1'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AyWXlg59_XbObzT5L9fLZR0'}}",
       "imagen_url": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/14/BB37F516-5289-4246-A6F2-FA9B94D8DBF6/98.jpg?crop%3D4323%2C2432%2Cx0%2Cy225%26width%3D1900%26height%3D1069%26optimize%3Dlow%26format%3Dwebply",
-      "fecha_intento": "2026-12-20T08:03:32.336066+00:00"
+      "fecha_intento": "2026-12-21T07:40:08.041417+00:00"
     }
   },
   {
@@ -2965,9 +3914,9 @@
     "id": "fb24d208c2b4b8d32a284476ee51225f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AIVgyd9jnQen-5uWORy83o-'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AP8d-d6EGkgOJQ6JlNJ6obB'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427874.jpg?p=w:1706/h:960&h=w7njbZqf",
-      "fecha_intento": "2026-12-20T08:03:23.630327+00:00"
+      "fecha_intento": "2026-12-21T07:39:52.358365+00:00"
     }
   },
   {
@@ -3104,9 +4053,9 @@
     "id": "3e742e656de67954189f24d8a0465531",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A7SevK_7JnxUmVvH2kxvgpJ'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AkOlyCPmmH8mgHz-3HJ-lUt'}}",
       "imagen_url": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/04/newspaint-1796383880021-1200x840-U20609936686VhB--366x256@diario_abc.jpg",
-      "fecha_intento": "2026-12-20T08:03:15.028407+00:00"
+      "fecha_intento": "2026-12-21T07:39:42.021017+00:00"
     }
   },
   {
@@ -3225,9 +4174,9 @@
     "id": "17c034245db13cb06cf26a53f45138ae",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'APLncmihUc2MCYEUHJLQXmO'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AS0wgSXUCazBV4_OFdk5sYb'}}",
       "imagen_url": "https://www.publico.es/files/image_horizontal_mobile/uploads/2026/12/18/6b24f091e0bf1.jpeg",
-      "fecha_intento": "2026-12-20T08:03:06.426865+00:00"
+      "fecha_intento": "2026-12-21T07:39:34.362849+00:00"
     }
   },
   {
@@ -3340,9 +4289,9 @@
     "id": "8f8b9e25bfb6666b713196cc554161d8",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'APLwFUOSlVMuWpzj9oCQEfF'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A_TbiDXC_lFmF6P-RbRIRuS'}}",
       "imagen_url": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/18/massie-Ras7gIYlkphy48N5A8fGZtL-1200x840@diario_abc.JPG",
-      "fecha_intento": "2026-12-20T08:02:57.209283+00:00"
+      "fecha_intento": "2026-12-21T07:39:19.766742+00:00"
     }
   },
   {
@@ -3453,9 +4402,9 @@
     "id": "992a9f7b84d2931afc83b74e5528f49f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A76X3snRsY-UbSUoTGKqLem'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A9PlBlpPPNcRTJ6QXLyNrbX'}}",
       "imagen_url": "https://static.eldiario.es/clip/9f7c44ab-6e0b-4513-a8b0-0ce5aae581ac_16-9-discover-aspect-ratio_default_0_x1555y825.jpg",
-      "fecha_intento": "2026-12-20T08:02:46.254945+00:00"
+      "fecha_intento": "2026-12-21T07:39:10.988287+00:00"
     }
   },
   {
@@ -3560,9 +4509,9 @@
     "id": "ed6161080cba2910580a9aff5765a186",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'APYQ5wqc4DLlF0Nrl5QeB2J'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AOzrmUaH3-fvfO3upJUWDt7'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427797.jpg?p=w:1706/h:960&h=pmn9r6XG",
-      "fecha_intento": "2026-12-20T08:02:37.446947+00:00"
+      "fecha_intento": "2026-12-21T07:39:01.647576+00:00"
     }
   },
   {
@@ -3639,9 +4588,9 @@
     "id": "95964317bd610d3856908fe39385dce6",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AVVdYGyDca90hl6wtfxlgfY'}}",
+      "error": "Error Instagram API HTTP 500: {'error': {'message': 'An unexpected error has occurred. Please retry your request later.', 'code': 2, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'A9AEjrdApdaxGm3FCRdj53p'}}",
       "imagen_url": "https://www.publico.es/files/image_horizontal_mobile/uploads/2025/08/20/68a620119072e.jpeg",
-      "fecha_intento": "2026-12-20T08:02:27.309119+00:00"
+      "fecha_intento": "2026-12-21T07:38:46.998515+00:00"
     }
   },
   {
@@ -3718,9 +4667,9 @@
     "id": "37e235e08d1a8aeb7d4fd530c4f3c384",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AuRPg1MXrxc26r1vUFZtXTy'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AznEnmoC7RbZXTKPPdXaBnR'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11428427.png?p=w:1706/h:1280&h=-EF0gQYQ",
-      "fecha_intento": "2026-12-20T08:02:11.128248+00:00"
+      "fecha_intento": "2026-12-21T07:38:34.398950+00:00"
     }
   },
   {
@@ -3768,7 +4717,7 @@
     "instagram": {
       "estado": "sin_imagen",
       "error": "No se encontró URL de imagen pública para este artículo.",
-      "fecha_intento": "2026-12-20T08:02:02.222898+00:00"
+      "fecha_intento": "2026-12-21T07:38:19.789474+00:00"
     }
   },
   {
@@ -3846,9 +4795,9 @@
     "id": "f2bb7c9aa8d197b0a50b3796bb3ab338",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A-N7YT6V7l-vJhyXNz5Kb_l'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Ap3uNBQRk59bARwQwQ2YnKk'}}",
       "imagen_url": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/10/17/2B542AEC-173A-4AC6-92D4-BB553FA75FD0/98.jpg?crop%3D5569%2C3133%2Cx0%2Cy289%26width%3D1900%26height%3D1069%26optimize%3Dlow%26format%3Dwebply",
-      "fecha_intento": "2026-12-20T08:02:02.221056+00:00"
+      "fecha_intento": "2026-12-21T07:38:19.787097+00:00"
     }
   },
   {
@@ -4065,9 +5014,9 @@
     "id": "c0a5725551ef99ad1b4eea64c12dc27b",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AZC4xtcBlwF0GEfnIXbczSw'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ApKooWd57mgHxwhX-QxsSjc'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2025/06/19/buxade.jpeg",
-      "fecha_intento": "2026-12-20T08:01:52.594629+00:00"
+      "fecha_intento": "2026-12-21T07:38:01.559124+00:00"
     }
   },
   {
@@ -4260,9 +5209,9 @@
     "id": "94a7a68c1c4edae58ef109fea6bc4330",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A2SIJycOdi3svvc_Ju45Ebs'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'APGUfSvSN4--BdLW2j0jr8x'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/17/6b240ebb6ac663-12436368.jpeg",
-      "fecha_intento": "2026-12-20T08:01:43.386897+00:00"
+      "fecha_intento": "2026-12-21T07:37:51.322689+00:00"
     }
   },
   {
@@ -4373,9 +5322,9 @@
     "id": "4c316eb20b28fc01facc74fd845f2158",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AocIXqx5yVSCzpddxn_prnP'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ABrJrprO2d7FbHnGU86TVI8'}}",
       "imagen_url": "https://www.publico.es/files/image_horizontal_mobile/uploads/2025/03/05/67c87072d051a.jpeg",
-      "fecha_intento": "2026-12-20T08:01:28.939483+00:00"
+      "fecha_intento": "2026-12-21T07:37:40.899611+00:00"
     }
   },
   {
@@ -4458,9 +5407,9 @@
     "id": "4dada350f861b97a754de61dbf77efb2",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AbQzBZnJpknCo8oJ0ZJF9Cm'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A5Wdi-nFBwVMUybERxoFrMH'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427555.jpg?p=w:1706/h:960&h=4mhhXXzz",
-      "fecha_intento": "2026-12-20T08:01:18.467154+00:00"
+      "fecha_intento": "2026-12-21T07:37:31.043749+00:00"
     }
   },
   {
@@ -4581,9 +5530,9 @@
     "id": "c7aa9a1204bc1d783ddd9145e70153cf",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A81O_bhr86QikqNSEclissD'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Aen6HylYaH07e3SYSyCyxie'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415429.png?p=w:1706/h:960&h=AfsiYrfR",
-      "fecha_intento": "2026-12-20T08:01:04.364260+00:00"
+      "fecha_intento": "2026-12-21T07:37:22.134744+00:00"
     }
   },
   {
@@ -4736,9 +5685,9 @@
     "id": "28e7747fbeb6e61a4ee67f73f84474c8",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Akxz_rHWNZQAdd54FlvHpjJ'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AyrAM3TBqGEkhw__Y0k8Bon'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_320_180/uploads/imagenes/2026/01/30/697cec9fe4e273-88193555.jpeg",
-      "fecha_intento": "2026-12-20T08:00:53.918757+00:00"
+      "fecha_intento": "2026-12-21T07:37:14.044756+00:00"
     }
   },
   {
@@ -4896,9 +5845,9 @@
     "id": "01b70758f90a4a9e3d0718986f499c66",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A9GSYOGPi-L-8qAPERMqW-Y'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AKnYAtskNaNh7q4D3ThD4o4'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/17/6b2420ed6b5073-36098164.jpeg",
-      "fecha_intento": "2026-12-20T08:00:45.113171+00:00"
+      "fecha_intento": "2026-12-21T07:37:04.662911+00:00"
     }
   },
   {
@@ -5032,9 +5981,9 @@
     "id": "e3eb4ba9cfbf540f37c4418495980177",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AozJh21p2u-iT9ZeRROpPnv'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AbPW-JXUThF-LjWum2AEQ2d'}}",
       "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975200525435.jpg",
-      "fecha_intento": "2026-12-20T08:00:34.567515+00:00"
+      "fecha_intento": "2026-12-21T07:36:54.014107+00:00"
     }
   },
   {
@@ -5099,9 +6048,9 @@
     "id": "4390dce5da5884ccaeb0049ae9a3550e",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A0pjuAcVYRZfTkahoqoISt8'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AWYSL0Mg4Srxhbd9-wSpOOr'}}",
       "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/03/22/69c02c5c3851d.r_d.2977-2212.jpeg",
-      "fecha_intento": "2026-12-20T08:00:20.023126+00:00"
+      "fecha_intento": "2026-12-21T07:36:44.863210+00:00"
     }
   },
   {
@@ -5166,9 +6115,9 @@
     "id": "cbc9e7f45a055e6399eb6d02aad4cf18",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ATbvKKMyXbGDhpCpNkk9bpH'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ALcq-R9y6HRpcORpYCkDHja'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/09/16/6aaa73ddf16929-29555237.jpeg",
-      "fecha_intento": "2026-12-20T08:00:10.908937+00:00"
+      "fecha_intento": "2026-12-21T07:36:34.721130+00:00"
     }
   },
   {
@@ -5247,9 +6196,9 @@
     "id": "087d48c10147acfc6c2d9efd9a761ad5",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AGSFv2SYmcZjoZOGYNeUjox'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AMwEVRqk22R25PVT9VS0YDN'}}",
       "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/03/16/69b7ba416b21f.r_d.3287-2321.jpeg",
-      "fecha_intento": "2026-12-20T07:59:56.265864+00:00"
+      "fecha_intento": "2026-12-21T07:36:26.367669+00:00"
     }
   },
   {
@@ -5332,9 +6281,9 @@
     "id": "ad4f8f4a3719cd6b66bf9e5850b2e8bc",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A6pMkylyJa8BVVi_Nl8ElT2'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Ajk-LEsK0vMgEi_oiECKvy0'}}",
       "imagen_url": "https://imagenes.20minutos.es/uploads/imagenes/2026/12/17/6b241078acf217-42020053.gif",
-      "fecha_intento": "2026-12-20T07:59:47.489677+00:00"
+      "fecha_intento": "2026-12-21T07:36:15.866121+00:00"
     }
   },
   {
@@ -5526,9 +6475,9 @@
     "id": "78e7dca9d191d5bbfd5a676369f1c43a",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AXaA3BQDWRCfPFHen998jGS'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ADQUsKlL_hrXNVX55UOdaee'}}",
       "imagen_url": "https://imagenes.elpais.com/resizer/v2/2CW4QHSXXJBFZHQPGO4VUQCJOQ.jpg?auth=fdafea070934cd2c7312e9206a56bc8253a4f6e05ee4a078603eeaafaf6df7b5&width=414",
-      "fecha_intento": "2026-12-20T07:59:37.422569+00:00"
+      "fecha_intento": "2026-12-21T07:36:05.805014+00:00"
     }
   },
   {
@@ -5653,9 +6602,9 @@
     "id": "92e76d134db91d9f5fb79ac18f2a3454",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A9AJ6Ul_iG43vPv4THo3yPl'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AL32hxnmsy5d81Mrv0h2c8k'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/files/fp/uploads/imagenes/2026/12/14/6b1ff2b730fca2-06348772.r_d.1013-293-4142.jpeg",
-      "fecha_intento": "2026-12-20T07:59:28.104630+00:00"
+      "fecha_intento": "2026-12-21T07:35:54.886022+00:00"
     }
   },
   {
@@ -5748,9 +6697,9 @@
     "id": "3745edcc80ee2a7a43ec3dbdd406c555",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ATP6lv9opBXMfFnnLHFsHe6'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AAs7KeUQtJfC5ok0fTSKXzI'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426482.jpg?p=c:1728:971:nowe:52:126/w:1706/h:960&h=1HLNvdd-",
-      "fecha_intento": "2026-12-20T07:59:19.299035+00:00"
+      "fecha_intento": "2026-12-21T07:35:45.815009+00:00"
     }
   },
   {
@@ -5801,9 +6750,9 @@
     "id": "dda08b442caf378679d9c8cc3fd9ef91",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'APsPHPmDm7JEfMvxd58Oxd2'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AG51pcN9SGFFduf3d9pGyY6'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11381743.jpg?p=c:505:284:nowe:289:66/w:1024/h:576&h=X8JMybBA",
-      "fecha_intento": "2026-12-20T07:59:09.773773+00:00"
+      "fecha_intento": "2026-12-21T07:35:36.454539+00:00"
     }
   },
   {
@@ -5919,9 +6868,9 @@
     "id": "71040c733a1284689bbc6e1d56952673",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ARvKNSTcoBLbqsPc-tYtk8M'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Aa_bv2-_lT4N6Mbi-83WFZ5'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10763555.jpg?p=w:1706/h:960&h=Pi6t-l-C",
-      "fecha_intento": "2026-12-20T07:59:00.362156+00:00"
+      "fecha_intento": "2026-12-21T07:35:25.397741+00:00"
     }
   },
   {
@@ -5972,9 +6921,9 @@
     "id": "7d57c28e101fe9476e4de355ea84fb3f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A2pgibAR2dwCS7s-6LBBHaZ'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AvXS-Z0GUyEd8d62EZSj6Kk'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/files/fp/uploads/imagenes/2026/09/29/6abb0c6e721c28-40187159.r_d.1493-905-2133.jpeg",
-      "fecha_intento": "2026-12-20T07:58:51.134336+00:00"
+      "fecha_intento": "2026-12-21T07:35:14.312102+00:00"
     }
   },
   {
@@ -6094,9 +7043,9 @@
     "id": "07d784b82287f648ae13ce5f40f9eee8",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AxXKwSeHQkrHokwZ22z_Lkt'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A5KdoKeF_SlZYR4ff7dAUlm'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/files/fp/uploads/imagenes/2026/12/16/6b22e1b020f246-72715037.r_d.710-269-3333.jpeg",
-      "fecha_intento": "2026-12-20T07:58:42.654801+00:00"
+      "fecha_intento": "2026-12-21T07:35:04.708703+00:00"
     }
   },
   {
@@ -6248,9 +7197,9 @@
     "id": "35006b83df22aa04a5704c0b6c2b8475",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A0WQjwuFZgUur7qQFA4zJMy'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Aq-zNk3e_3cx5mVWCF2_OHw'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426506.jpg?p=c:4000:2253:nowe:0:164/w:1706/h:960&h=IvJ64whP",
-      "fecha_intento": "2026-12-20T07:58:33.860605+00:00"
+      "fecha_intento": "2026-12-21T07:34:55.697982+00:00"
     }
   },
   {
@@ -6324,9 +7273,9 @@
     "id": "311baa643da7aa564967afe740414143",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ASXTV5qghk1gN8mttmCwz5-'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'As27dEdKY7QGLYTH0cmcuQg'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2023/10/20/li_carteles-viviendas-venta-escaparate-inmobiliaria-barrio-almagro-12-marzo-1.jpeg",
-      "fecha_intento": "2026-12-20T07:58:23.591459+00:00"
+      "fecha_intento": "2026-12-21T07:34:46.611235+00:00"
     }
   },
   {
@@ -6377,9 +7326,9 @@
     "id": "30c1574d68ddccbf44c35e1d123265e9",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AIxo9JRnK0ZDCzQpMl7I3Jm'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AOd0F0sMrUE8aGxtQRD_6Ha'}}",
       "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426544.jpg?p=g:fp:0.48:0.17/w:1706/h:960&h=22rEQpyU",
-      "fecha_intento": "2026-12-20T07:58:13.862767+00:00"
+      "fecha_intento": "2026-12-21T07:34:37.051914+00:00"
     }
   },
   {
@@ -6428,9 +7377,9 @@
     "id": "a9f8cc576a888f1687046607420779b5",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A_z0AwusbnH69DdzvVQ0iLj'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'ARjCajDKmbvfJWKjs8WeAZ7'}}",
       "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/27/17957979112058.jpg",
-      "fecha_intento": "2026-12-20T07:58:04.747842+00:00"
+      "fecha_intento": "2026-12-21T07:34:24.056455+00:00"
     }
   },
   {
@@ -6550,9 +7499,9 @@
     "id": "86054dab09c5e97b4bec14186d6dd3a8",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AIHCUnioUE9kOJgVEi4A8hO'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AFyvCCHpKFIFCBUHNuKF7gY'}}",
       "imagen_url": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/16/1509397860-k78-U40913614615ShE-1200x840@diario_abc.jpg",
-      "fecha_intento": "2026-12-20T07:57:55.230400+00:00"
+      "fecha_intento": "2026-12-21T07:34:08.181563+00:00"
     }
   },
   {
@@ -6603,9 +7552,9 @@
     "id": "f22ab800de7bb20b210e4576c72d454b",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AV417J6SFFY9rI_T2aVaEiW'}}",
+      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A3LgnhqqnF-uc_49HxzxAVC'}}",
       "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2024/11/26/gisele-pelicot.jpeg",
-      "fecha_intento": "2026-12-20T07:57:46.009352+00:00"
+      "fecha_intento": "2026-12-21T07:33:53.319182+00:00"
     }
   },
   {
@@ -10570,9 +11519,9 @@
     "id": "cd75ef6863aadd95d028f71cdf0ca63f",
     "instagram": {
       "estado": "error",
-      "error": "Error Instagram API HTTP 400: {'error': {'message': 'The aspect ratio is not supported.', 'code': 36003, 'type': 'OAuthException', 'error_subcode': 2207009, 'is_transient': False, 'error_user_msg': 'No se puede publicar la imagen enviada con la relación de aspecto (). Envía una imagen con una relación de aspecto válida.', 'error_user_title': 'Relación de aspecto no válida', 'fbtrace_id': 'A0CHJhpAPk8JCRNDvgQj0pa'}}",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': 'The aspect ratio is not supported.', 'code': 36003, 'type': 'OAuthException', 'error_subcode': 2207009, 'is_transient': False, 'error_user_msg': 'No se puede publicar la imagen enviada con la relación de aspecto (). Envía una imagen con una relación de aspecto válida.', 'error_user_title': 'Relación de aspecto no válida', 'fbtrace_id': 'ApspFOQYsWzMCzJGbtP__uT'}}",
       "imagen_url": "https://www.20minutos.es/images/Trust-Logo-Horizontal.svg",
-      "fecha_intento": "2026-12-20T07:57:35.976147+00:00"
+      "fecha_intento": "2026-12-21T07:33:38.240075+00:00"
     }
   },
   {
