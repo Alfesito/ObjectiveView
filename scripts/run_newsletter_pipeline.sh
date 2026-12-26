@@ -294,4 +294,3 @@ fi
 "${POST_CMD[@]}"
 
 echo "==> Flujo completado"
-EOF
