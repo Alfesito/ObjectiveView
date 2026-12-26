@@ -454,8 +454,9 @@ def obtener_id_noticia(noticia):
 def seleccionar_noticias_por_ids(noticias, ids, limite=30):
     """Selecciona noticias por su campo `id`.
 
-    Solo se considera el campo `id`. Los IDs desconocidos o vacíos producen
-    error para evitar análisis con una selección distinta a la solicitada.
+    Solo se considera el campo `id`. Los IDs vacíos se rechazan; los IDs no
+    encontrados en el corpus se omiten con aviso (p. ej. si ya salieron de la
+    ventana rolling del TOON). Si no queda ningún ID válido, se lanza error.
     """
     if ids is None:
         raise ValueError("Debes indicar al menos un ID de noticia.")
@@ -488,8 +489,16 @@ def seleccionar_noticias_por_ids(noticias, ids, limite=30):
 
     faltantes = [identificador for identificador in ids_solicitados if identificador not in indice_por_id]
     if faltantes:
+        import sys
         faltantes_texto = ", ".join(faltantes)
-        raise ValueError(f"No se encontraron noticias para los IDs: {faltantes_texto}.")
+        print(
+            f"AVISO: se omiten IDs no encontrados en el corpus: {faltantes_texto}.",
+            file=sys.stderr,
+        )
+        ids_encontrados = [identificador for identificador in ids_solicitados if identificador in indice_por_id]
+        if not ids_encontrados:
+            raise ValueError(f"No se encontraron noticias para los IDs: {faltantes_texto}.")
+        return [indice_por_id[identificador] for identificador in ids_encontrados]
 
     return [indice_por_id[identificador] for identificador in ids_solicitados]
 
