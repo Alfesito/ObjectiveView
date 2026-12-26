@@ -215,16 +215,22 @@ if [[ "$SKIP_GENERATION" -eq 0 ]]; then
     exit 2
   fi
 
+  # OpenCode se ejecuta con cwd en $ROOT_DIR/Newsletters; la ruta del prompt debe ser relativa a ese cwd.
+  HTML_PATH_FOR_AGENT="$HTML_PATH"
+  if [[ "$HTML_PATH_FOR_AGENT" == Newsletters/* ]]; then
+    HTML_PATH_FOR_AGENT="${HTML_PATH_FOR_AGENT#Newsletters/}"
+  fi
+
   PROMPT=$(cat <<EOF
 Genera el informe Daily News Intelligence usando la skill daily-news-intelligence.
 
 Fuente TOON (corpus principal): $TOON_URL
-Archivo de salida HTML (ruta relativa al repo): $HTML_PATH
+Archivo de salida HTML (ruta relativa a tu directorio de trabajo, Newsletters/): $HTML_PATH_FOR_AGENT
 
 Requisitos obligatorios:
 - Usa el agente/coordinador daily-news-editor y sigue Newsletters/AGENTS.md.
 - Analiza el corpus completo de las últimas 24 horas (Europe/Madrid) y genera el HTML final.
-- Guarda el HTML en $HTML_PATH.
+- Guarda el HTML en $HTML_PATH_FOR_AGENT.
 - Cada noticia (incluida la destacada) debe incluir atributos data-section, data-news-id, data-news-title, data-news-url y data-source-ids.
 - data-source-ids debe contener solo IDs reales del TOON que respaldan esa noticia, separados por comas.
 - No uses bloques globales analysis-news-ids-*.

@@ -449,11 +449,12 @@ def ejecutar(
 
     if publicar_instagram:
         modo = " (dry-run)" if instagram_dry_run else ""
-        print(f"7) Publicando artículos pendientes en Instagram{modo}...")
+        print(f"7) Publicando artículos nuevos en Instagram{modo}...")
         try:
             resumen_ig = publicar_pendientes_en_instagram(
                 noticias=noticias,
                 dry_run=instagram_dry_run,
+                solo_fecha=newsletter_fecha[:10],
             )
             print(
                 "   Instagram: "

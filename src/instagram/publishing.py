@@ -318,6 +318,28 @@ def _instagram_ya_publicado(analisis: Dict[str, Any]) -> bool:
     return estado == "publicado" and isinstance(media_id, str) and bool(media_id.strip())
 
 
+def _instagram_ya_intentado(analisis: Dict[str, Any]) -> bool:
+    """True si ya hubo un intento/publicación previa (no reintentar)."""
+    instagram = analisis.get("instagram")
+    if not isinstance(instagram, dict):
+        return False
+    estado = str(instagram.get("estado") or "").strip()
+    return bool(estado)
+
+
+def _fecha_analisis_dia(analisis: Dict[str, Any]) -> str:
+    """Devuelve YYYY-MM-DD de la fecha de análisis (o newsletter) si existe."""
+    fecha = analisis.get("fecha_analisis")
+    if isinstance(fecha, str) and len(fecha) >= 10:
+        return fecha[:10]
+    newsletter = analisis.get("newsletter")
+    if isinstance(newsletter, dict):
+        fn = newsletter.get("fecha_newsletter")
+        if isinstance(fn, str) and len(fn) >= 10:
+            return fn[:10]
+    return ""
+
+
 def _clave_analisis(analisis: Dict[str, Any]) -> str:
     """Clave estable para emparejar registros al guardar estado."""
     # Preferir id; si no existe, usar fecha_analisis+tema.
@@ -333,11 +355,14 @@ def publicar_pendientes_en_instagram(
     limite: Optional[int] = None,
     dry_run: bool = False,
     noticias: Optional[List[Dict[str, Any]]] = None,
+    solo_fecha: Optional[str] = None,
 ) -> Dict[str, int]:
-    """Publica en Instagram los análisis pendientes del histórico JSON.
+    """Publica en Instagram análisis nuevos del histórico JSON.
 
     - Una publicación por artículo/análisis.
-    - No republica registros ya marcados como publicados.
+    - Solo publica registros nunca intentados (sin estado de Instagram).
+    - No republica ni reintenta registros ya procesados (publicado/error/sin_imagen).
+    - Si `solo_fecha` (YYYY-MM-DD) se indica, solo considera análisis de ese día.
     - Registra errores por registro y continúa.
     """
     inicializar_almacenamiento()
@@ -365,7 +390,9 @@ def publicar_pendientes_en_instagram(
         item = analisis_existentes[idx]
         if not isinstance(item, dict):
             continue
-        if _instagram_ya_publicado(item):
+        if _instagram_ya_publicado(item) or _instagram_ya_intentado(item):
+            continue
+        if solo_fecha and _fecha_analisis_dia(item) != solo_fecha[:10]:
             continue
         indices_pendientes.append(idx)
 
