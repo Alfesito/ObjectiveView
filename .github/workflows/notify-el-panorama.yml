@@ -1,0 +1,20 @@
+name: Notify El-Panorama
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "data/analisis_noticias.json"
+  workflow_dispatch:
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger El-Panorama deploy
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.EL_PANORAMA_DISPATCH_TOKEN }}
+          repository: Alfesito/El-Panorama
+          event-type: analysis-updated
