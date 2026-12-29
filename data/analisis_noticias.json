@@ -1,5 +1,642 @@
 [
   {
+    "tema": "Estados Unidos ataca Cuba y abre una crisis internacional de desenlace incierto",
+    "fecha_analisis": "2026-12-29T07:44:19.569284",
+    "secciones": {
+      "contexto": "Estados Unidos, bajo la presidencia de Donald Trump, anunció un ataque militar contra instalaciones cubanas en La Habana con el objetivo declarado de eliminar un supuesto programa de drones y misiles ofensivos. La medida se produce en un contexto de tensiones históricas entre ambos países y de creciente presión internacional sobre la situación interna de Cuba, marcada por escasez de alimentos, apagones prolongados y restricciones a las libertades civiles.",
+      "desarrollo": "En la madrugada del lunes, hora peninsular española, el presidente estadounidense utilizó la red social “Truth” para comunicar que fuerzas aéreas de EE. UU. habían lanzado un “ataque de precisión” contra una instalación militar y un astillero naval en el puerto de La Habana. Según el propio anuncio, la operación destruyó la infraestructura donde el régimen cubano habría estado construyendo y probando drones de ataque, tanto anfibios como aéreos, que representarían una amenaza directa para Estados Unidos. En una rueda de prensa posterior, celebrada en la residencia de Mar‑a‑Lago, Florida, Trump, acompañado del secretario de Estado Marco Rubio y del secretario de Defensa Pete Hegseth, describió el golpe como una cuestión de seguridad nacional, ofreció al gobierno cubano una “oportunidad” para negociar y advirtió que la paciencia de EE. UU. no era ilimitada. Reiteró que la acción no implicaba el despliegue de tropas en territorio cubano.\n\nEl presidente cubano, Miguel Díaz‑Canel, tardó cuatro horas en pronunciarse públicamente. Vestido con uniforme militar en calidad de presidente del Consejo de Defensa Nacional, dirigió un mensaje a la población cubana afirmando que la isla no atacará a Estados Unidos ni a ningún otro país, pero subrayó que no renuncia al derecho a la defensa. En sus declaraciones, Díaz‑Canel mantuvo una postura de serenidad y evitó cualquier indicio de escalada militar directa.\n\nA nivel internacional, la acción estadounidense generó críticas. El gobierno alemán, a través del portavoz Stefan Kornelius, manifestó que no existen elementos suficientes para justificar el ataque bajo el derecho internacional y citó la Carta de las Naciones Unidas como marco de referencia. Otros actores, como la oposición venezolana, expresaron su rechazo al uso de la fuerza, aunque los textos disponibles no detallan sus declaraciones completas.\n\nEn el terreno cubano, la población experimentó el impacto inmediato del bombardeo: según reportes, hasta 32 proyectiles de precisión impactaron el astillero naval y varios almacenes militares. La madrugada se vio interrumpida por explosiones, y la población se mostró dividida. Algunos cubanos perciben el ataque como una posible vía para acabar con décadas de régimen autoritario, mientras que otros temen una mayor inestabilidad y consecuencias humanitarias derivadas de una posible intervención más amplia.",
+      "cronologia": "- madrugada del lunes (hora peninsular española): anuncio en “Truth” de Trump sobre el ataque de precisión contra La Habana.  \n- minutos posteriores: lanzamiento de los proyectiles, según informes, 32 impactos en astillero y almacenes militares.  \n- misma madrugada: rueda de prensa de Trump en Mar‑a‑Lago, con Rubio y Hegseth, donde se explica la operación y se ofrece una oportunidad de negociación.  \n- cuatro horas después del ataque: Díaz‑Canel emite su primer comunicado, vestido de militar, reafirmando la postura defensiva de Cuba.  \n- horas posteriores: declaraciones del gobierno alemán que cuestionan la legalidad del ataque bajo el derecho internacional.",
+      "situacion_actual": "El conflicto se encuentra en una fase de incertidumbre. EE. UU. ha dejado claro que no enviará tropas, pero mantiene la presión mediante la amenaza de acciones adicionales si el régimen cubano no accede a negociaciones. Cuba, por su parte, ha reiterado su derecho a la defensa sin anunciar represalias militares directas. La comunidad internacional observa con cautela, con algunos países cuestionando la legitimidad del ataque y otros llamando a la desescalada. En la isla, la población sigue enfrentando escasez y apagones, mientras se evalúan los daños materiales y posibles víctimas.",
+      "perspectivas_informativas": "Los próximos pasos dependerán de la respuesta diplomática de Cuba y de la presión de organismos internacionales, particularmente la ONU, que podría convocar sesiones de emergencia para abordar la legalidad del ataque. La oferta de “oportunidad” de negociación por parte de EE. UU. sugiere la posibilidad de conversaciones bilaterales, aunque la falta de claridad sobre los términos exactos mantiene la tensión. Los medios cubanos y extranjeros seguirán monitoreando la extensión de los daños en la infraestructura naval y militar, así como cualquier movimiento de grupos de oposición interna que pudieran aprovechar la situación para impulsar cambios políticos.",
+      "cuestiones_pendientes": "- Verificación independiente de los daños materiales y posibles víctimas civiles o militares.  \n- Determinación de la existencia y alcance del supuesto programa de drones y misiles cubano.  \n- Evaluación jurídica del ataque bajo la Carta de la ONU y el derecho internacional humanitario.  \n- Desarrollo de un proceso de negociación entre EE. UU. y el gobierno cubano, incluyendo posibles mediaciones internacionales.  \n- Impacto humanitario en la población cubana, especialmente en términos de suministro de alimentos, medicinas y energía.  \n- Reacciones de otros actores regionales, como Venezuela, México y la Unión Europea, y su influencia en la dinámica del conflicto."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 2,
+        "urls": [
+          "https://www.20minutos.es/internacional/directo-trump-comparece-ante-prensa-tras-ordenar-los-ataques-cuba_7078382_0.html",
+          "https://www.20minutos.es/internacional/ataque-trump-reaviva-esperanza-parte-cuba-tras-decadas-crisis-ha-sido-una-luz-es-unica-opcion-para-ser-libres_7078475_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/28/6b325d0be85ece4c3a8b458f.html"
+        ]
+      },
+      "El País": {
+        "articulos": 2,
+        "urls": [
+          "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+          "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 5,
+      "total_medios": 3
+    },
+    "tags_noticias": [
+      "América",
+      "Ataques militares",
+      "Bombardeos",
+      "Breaking News",
+      "Casa Blanca",
+      "Congreso EEUU",
+      "Cuba",
+      "Donald Trump",
+      "Drones",
+      "En directo",
+      "Estados Unidos",
+      "Fidel Castro",
+      "La Habana",
+      "Latinoamérica",
+      "Miguel Díaz-Canel",
+      "Misiles",
+      "Raúl Castro",
+      "Reacciones."
+    ],
+    "ids_noticias": [
+      "6YKyvq",
+      "Ns1qzP",
+      "FxoI5N",
+      "8bIdrl",
+      "jyEVVP"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "destacada",
+      "news_id": "6YKyvq",
+      "news_title": "Estados Unidos ataca Cuba y abre una crisis internacional de desenlace incierto",
+      "news_url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/estados-unidos-ataca-cuba-y-abre-una-crisis-internacional-de-desenlace-incierto/"
+    },
+    "id": "c3c5848a0ac2851d7c3041cfabb2e1ec",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'AMoc6N1Fvyu18rQwaMLHVF_'}}",
+      "imagen_url": "https://imagenes.elpais.com/resizer/v2/KZZUMKDUG5DPBJ6WAMT7MVGKUQ.jpeg?auth=40d7fa857e70b65acc989cc14dac65b55ff603464ca79d75a624d7d6660543ab&width=414&height=233&smart=true",
+      "fecha_intento": "2026-12-29T06:44:22.029591+00:00"
+    }
+  },
+  {
+    "tema": "Feijóo prevé formar Gobierno el 14 de enero mientras PP y Vox apuran su acuerdo",
+    "fecha_analisis": "2026-12-29T07:43:16.630627",
+    "secciones": {
+      "contexto": "El escenario político español se encuentra en una fase de transición tras las elecciones generales que dejaron al Partido Popular (PP) como la fuerza más votada, pero sin mayoría absoluta. Para formar gobierno es necesario un acuerdo con Vox, el tercer partido más representado, y la intervención del rey Felipe VI, quien ha iniciado una undécima ronda de consultas con los partidos con representación parlamentaria. La ausencia de un pacto claro entre PP y Vox y la proximidad de la cumbre del Consejo Europeo sobre el Marco Financiero Plurianual (MFP) añaden presión al proceso de investidura.",
+      "desarrollo": "Alberto Núñez Feijóo, líder del PP, ha anunciado que espera celebrar la investidura durante la semana del 11 de enero y jurar el cargo de presidente alrededor del 14 de enero, fecha en la que también se espera la toma de posesión de los ministros. En paralelo, el equipo del PP planea solicitar al Consejo Europeo el aplazamiento de la cumbre del MFP al 28 de enero, argumentando que la escasa información y la falta de traspaso de documentación oficial por parte del Ejecutivo saliente de Pedro Sánchez dificultan la preparación de las negociaciones en Bruselas. España, que pasará a ser contribuyente neto en el presupuesto europeo 2028‑2034, buscará evitar recortes en la Política Agraria Común (PAC) y en los fondos de cohesión.\n\nEl proceso constitucional avanza con la ronda de consultas del rey Felipe VI, que se ha desarrollado entre el lunes y el martes en el Palacio de la Zarzuela. En la primera jornada se han recibido los partidos más pequeños (Unión del Pueblo Navarro, Coalición Canaria, Municipalistas Primero Canarias, PNV, Compromís y Frente Amplio) y, al día siguiente, los tres grupos principales de la Cámara Baja (PP, PSOE y Vox). Aunque Feijóo llegó a la ronda sin un acuerdo definitivo con Vox, el objetivo del PP y de Vox es acelerar las negociaciones en los próximos días para alcanzar un pacto a principios de enero. La intención inicial de cerrar el acuerdo antes de la festividad de Reyes (6 de enero) se ha moderado, y la posibilidad de que el gobierno saliente convoque un Consejo de Ministros en la primera semana de enero para influir en el proceso también ha sido considerada, aunque la idea se ha enfriado.",
+      "cronologia": "- Día 0: Conclusión de la votación electoral que deja al PP como primera fuerza y a Vox como posible socio de gobierno.  \n- Lunes (fecha no especificada): Inicio de la undécima ronda de consultas del rey Felipe VI con los partidos menores.  \n- Martes: Continuación de la ronda de consultas con los tres grupos principales del Congreso (PP, PSOE, Vox).  \n- Semana del 11 de enero: Feijóo prevé la celebración de la investidura.  \n- 14 de enero (aproximadamente): Juramento de Feijóo como presidente y toma de posesión de los ministros.  \n- Primera semana de enero: Se baraja la convocatoria de un Consejo de Ministros por parte del gobierno saliente, pero la iniciativa pierde fuerza.  \n- 28 de enero (posible): Fecha solicitada para el aplazamiento de la cumbre del Consejo Europeo sobre el MFP.",
+      "situacion_actual": "Al cierre de la ronda de consultas, el PP aún no cuenta con un acuerdo cerrado con Vox, aunque ambas formaciones han manifestado su intención de acelerar las negociaciones. La fecha límite para lograr un pacto se sitúa a principios de enero, pero la presión de la festividad de Reyes y la proximidad de la cumbre europea hacen que el calendario sea ajustado. La solicitud de aplazamiento del Consejo Europeo aún está en trámite y dependerá de la capacidad del futuro gobierno para presentar una posición consolidada sobre el presupuesto europeo.",
+      "perspectivas_informativas": "Los próximos días serán decisivos para determinar si el PP y Vox lograrán un acuerdo que permita la investidura de Feijóo antes del 14 de enero. La rapidez de las negociaciones dependerá de la disposición de Vox a ceder en áreas clave y de la capacidad del PP para ofrecer concesiones que mantengan la cohesión interna del partido. La solicitud de aplazamiento del Consejo Europeo sugiere que el nuevo gobierno buscará ganar tiempo para articular una estrategia presupuestaria que evite recortes en la PAC y la cohesión, lo que podría influir en la postura de los socios europeos. La ausencia de un acuerdo definitivo también mantiene abierta la posibilidad de que el gobierno saliente intente ejercer influencia mediante un Consejo de Ministros temprano, aunque la tendencia actual indica una disminución de esa opción.",
+      "cuestiones_pendientes": "- Confirmación de la fecha y contenido del acuerdo entre PP y Vox, incluyendo la distribución de ministerios y las políticas prioritarias.  \n- Resultado de la solicitud de aplazamiento del Consejo Europeo al 28 de enero y la posición del bloque europeo frente a la petición española.  \n- Definición de la estrategia española en la negociación del presupuesto 2028‑2034, particularmente en lo relativo a la PAC y los fondos de cohesión.  \n- Posibles repercusiones internas dentro del PP y de Vox si el acuerdo se dilata más allá de la fecha prevista para la investidura.  \n- Impacto de la falta de información y documentación oficial del gobierno saliente en la preparación de las negociaciones europeas."
+    },
+    "medios": {
+      "ABC": {
+        "articulos": 1,
+        "urls": [
+          "https://www.abc.es/espana/felipe-inicia-undecima-ronda-consultas-encarrilar-investidura-20261227023233-nt.html"
+        ]
+      },
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html"
+        ]
+      },
+      "El Español": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elespanol.com/espana/politica/20261228/feijoo-preve-tener-gobierno-enero-pedir-consejo-europeo-retrase-mala-informacion-sanchez/1003744507397_0.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/politica/20261228/11717720/pp-vox-aceleraran-negociaciones-ronda-consultas-rey.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 4,
+      "total_medios": 4
+    },
+    "tags_noticias": [
+      "Alberto Núñez Feijóo",
+      "Cayetana Álvarez de Toledo",
+      "Congreso de los Diputados",
+      "Consejo Europeo",
+      "Felipe de Borbón y Grecia",
+      "Felipe VI",
+      "Pedro Sánchez",
+      "Política.",
+      "Rey",
+      "Santiago Abascal",
+      "Unión Europea (UE)",
+      "UPN Union del Pueblo Navarro",
+      "Vox"
+    ],
+    "ids_noticias": [
+      "DXipOw",
+      "RDfS7m",
+      "v6Yzu8",
+      "gpBB9G"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "espana",
+      "news_id": "DXipOw",
+      "news_title": "Feijóo prevé formar Gobierno el 14 de enero mientras PP y Vox apuran su acuerdo",
+      "news_url": "https://www.elespanol.com/espana/politica/20261228/feijoo-preve-tener-gobierno-enero-pedir-consejo-europeo-retrase-mala-informacion-sanchez/1003744507397_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/feijoo-preve-formar-gobierno-el-14-de-enero-mientras-pp-y-vox-apuran-su-acuerdo/"
+    },
+    "id": "93c049257fb67647d05f22f6af3b0443",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'A8fz_iKnPH9fLfin0jXmRV2'}}",
+      "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426211.jpg?p=c:1600:901:nowe:0:136/w:1706/h:960&h=GYcAR4GO",
+      "fecha_intento": "2026-12-29T06:44:21.863496+00:00"
+    }
+  },
+  {
+    "tema": "EH Bildu, ERC y BNG forman en el Senado el grupo Naciones por la Soberanía",
+    "fecha_analisis": "2026-12-29T07:42:13.950281",
+    "secciones": {
+      "contexto": "Los partidos soberanistas EH Bildu, ERC y BNG han decidido reforzar su cooperación política en la Cámara Alta del Parlamento español mediante la creación de un grupo parlamentario conjunto. La iniciativa surge en un contexto de preocupación por los riesgos de involución democrática y recentralización que, según los propios partidos, podrían derivarse del nuevo ejecutivo del Gobierno.",
+      "desarrollo": "El domingo, los tres partidos anunciaron la constitución del grupo parlamentario bajo el nombre de “Naciones por la Soberanía”. La formación tiene como objetivo principal consolidar un espacio estable de cooperación entre las izquierdas nacionales y soberanistas del Estado, y dar continuidad a su estrategia en defensa de los derechos sociales y nacionales de sus respectivos pueblos. El grupo está integrado por un total de doce senadores, lo que lo convierte en la tercera fuerza grupal dentro del Senado. Con esta estructura, los partidos buscan coordinar sus acciones legislativas y presentar una posición unificada frente a iniciativas que consideren contrarias a sus principios de soberanía y autogobierno.",
+      "cronologia": "- Domingo (fecha exacta no especificada en los artículos): anuncio oficial por parte de EH Bildu, ERC y BNG de la creación del grupo parlamentario “Naciones por la Soberanía” en el Senado.  \n- En el mismo día se informó que el grupo estaría compuesto por doce senadores y se describió como el tercer grupo parlamentario en la Cámara Alta.",
+      "situacion_actual": "El grupo “Naciones por la Soberanía” ya está constituido y cuenta con doce senadores. Su presencia en el Senado le otorga reconocimiento oficial como fuerza grupal, lo que le permite participar en la agenda legislativa, acceder a recursos institucionales y ejercer un mayor peso en los debates parlamentarios. La formación se presenta como una respuesta coordinada a los desafíos percibidos en la política nacional y como un mecanismo para proteger los intereses de los pueblos que representan.",
+      "perspectivas_informativas": "Los partidos han señalado que la creación del grupo constituye un paso más en la consolidación de un espacio estable de cooperación entre las izquierdas nacionales y soberanistas. Se espera que esta alianza facilite la articulación de propuestas comunes y la defensa conjunta de políticas que promuevan la autonomía y los derechos sociales. Asimismo, la existencia del grupo podría influir en la dinámica parlamentaria, al ofrecer una voz colectiva que pueda negociar con otras formaciones y ejercer presión en temas clave relacionados con la soberanía regional."
+    },
+    "medios": {
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/politica/partidos/eh-bildu-erc-bng-constituyen-grupo-conjunto-senado-naciones-soberania.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 1,
+      "total_medios": 1
+    },
+    "tags_noticias": [
+      "BNG",
+      "EH Bildu",
+      "Senado"
+    ],
+    "ids_noticias": [
+      "Qn882A"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "espana",
+      "news_id": "Qn882A",
+      "news_title": "EH Bildu, ERC y BNG forman en el Senado el grupo Naciones por la Soberanía",
+      "news_url": "https://www.publico.es/politica/partidos/eh-bildu-erc-bng-constituyen-grupo-conjunto-senado-naciones-soberania.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/eh-bildu-erc-y-bng-forman-en-el-senado-el-grupo-naciones-por-la-soberania/"
+    },
+    "id": "43a0cbc02bf907c80c16ef1b9eb66a64",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'ABQVYYfHYcB2I1gURTW90xV'}}",
+      "imagen_url": "https://www.publico.es/files/image_horizontal_mobile/files/fp/uploads/2026/11/30/6b0d9ae035692.r_d.963-612-2500.jpeg",
+      "fecha_intento": "2026-12-29T06:44:21.682638+00:00"
+    }
+  },
+  {
+    "tema": "España queda entre los países más expuestos al coste económico del clima extremo",
+    "fecha_analisis": "2026-12-29T07:41:12.170809",
+    "secciones": {
+      "contexto": "España se sitúa entre los países más vulnerables al coste económico de los fenómenos climáticos extremos, según el cálculo anual de la organización Christian Aid para el año 2026. El informe destaca la magnitud de los daños provocados por eventos meteorológicos y ambientales en todo el mundo, situando a la nación ibérica en una posición de alta exposición dentro de la “factura climática” global.",
+      "desarrollo": "El estudio de Christian Aid identifica dos catástrofes climáticas que, en 2026, resultaron ser las más destructivas desde el punto de vista económico para España: el “tren de borrascas” que azotó la península a principios de año y los incendios forestales que se desataron en el verano. Ambos fenómenos se incluyen entre los diez eventos extremos más costosos a nivel mundial. La suma de los daños ocasionados por estas dos situaciones supera los 7.000 millones de euros. \n\nEn el ranking global, el episodio más caro corresponde a una serie de tormentas en Estados Unidos, cuyo coste asciende a 54.000 millones de euros. Le siguen otros fenómenos que afectan a distintas regiones: el conjunto de tormentas e inundaciones en Europa que también impactó a la península ibérica, tifones en Asia, sequías prolongadas, incendios forestales en diversas latitudes y la tragedia del colapso de un glaciar en Nepal. El calendario de desastres descrito por el informe abarca prácticamente todos los meses del año, subrayando la frecuencia y la diversidad de los riesgos climáticos.",
+      "cronologia": "- Principios de 2026: España experimenta un “tren de borrascas”, con fuertes vientos y precipitaciones que generan inundaciones y daños estructurales en distintas comunidades.\n- Verano de 2026: Se desencadenan incendios forestales de gran magnitud, especialmente en áreas vulnerables del territorio peninsular, provocando pérdidas materiales y costes de extinción elevados.",
+      "situacion_actual": "Los datos publicados para 2026 confirman que España continúa expuesta a elevados costes económicos derivados de fenómenos climáticos extremos. El total de más de 7.000 millones de euros atribuibles a los dos eventos más graves del año refleja la magnitud del impacto financiero y la necesidad de considerar estos riesgos en la planificación económica y de seguros del país.",
+      "perspectivas_informativas": "El informe de Christian Aid sugiere la importancia de monitorizar de forma continua los costes asociados a los desastres climáticos, tanto a nivel nacional como internacional. La inclusión de España entre los diez eventos más costosos a nivel global indica que futuros análisis deberán prestar atención a la evolución de la exposición del país, a la frecuencia de los eventos y a la efectividad de las medidas de adaptación y mitigación que se implementen.",
+      "cuestiones_pendientes": "- Detallar la distribución sectorial de los 7.000 millones de euros de pérdidas (infraestructura, agricultura, turismo, etc.).\n- Evaluar las respuestas institucionales y de seguros frente a los costes generados por el tren de borrascas y los incendios.\n- Analizar la evolución de la exposición económica de España en años posteriores y la influencia de políticas de adaptación climática."
+    },
+    "medios": {
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/sociedad/espana-epicentro-factura-climatica-mundial_1_13762441.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 1,
+      "total_medios": 1
+    },
+    "tags_noticias": [
+      "Cambio climático",
+      "DANA",
+      "Incendios",
+      "Meteorología",
+      "Sociedad"
+    ],
+    "ids_noticias": [
+      "1stiM0"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "espana",
+      "news_id": "1stiM0",
+      "news_title": "España queda entre los países más expuestos al coste económico del clima extremo",
+      "news_url": "https://www.eldiario.es/sociedad/espana-epicentro-factura-climatica-mundial_1_13762441.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/espana-queda-entre-los-paises-mas-expuestos-al-coste-economico-del-clima-extremo/"
+    },
+    "id": "90bc6a447bf9507f7fd5e0421269bc98",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'AAn7b2iF_fbGgy6MGIYbJOw'}}",
+      "imagen_url": "https://static.eldiario.es/clip/2827205a-0836-4874-b2cd-fb6b4ffc7f16_16-9-discover-aspect-ratio_default_0.jpg",
+      "fecha_intento": "2026-12-29T06:44:21.513380+00:00"
+    }
+  },
+  {
+    "tema": "La Justicia debe decidir si el arrastre dañó zonas marinas protegidas",
+    "fecha_analisis": "2026-12-29T07:40:10.325249",
+    "secciones": {
+      "contexto": "La cuestión se sitúa en el marco de la protección de los lechos marinos catalogados como zonas protegidas en España. La normativa vigente del Ministerio de Agricultura y Pesca establece la autorización de actividades pesqueras, entre ellas la pesca de arrastre, sin que, según la organización ambiental Oceana, se haya realizado una evaluación previa del daño que dichas redes pueden ocasionar en los ecosistemas marinos protegidos. Ante la ausencia de estudios de impacto, Oceana ha iniciado una acción judicial para obligar al Gobierno a analizar y cuantificar los posibles efectos negativos antes de conceder nuevas autorizaciones de pesca de arrastre en esas áreas.",
+      "desarrollo": "Oceana, la organización no gubernamental dedicada a la conservación de los océanos, ha argumentado que los decretos emitidos por el Ministerio de Agricultura y Pesca no contemplan la necesidad de evaluar el daño ambiental que la pesca de arrastre podría generar en los lechos marinos bajo protección. Considera que la falta de esta evaluación vulnera la normativa de protección ambiental y la propia finalidad de designar esas zonas como protegidas. Por ello, la entidad ha llevado al Ejecutivo español a los tribunales, solicitando que se le obligue a realizar un estudio de impacto ambiental que determine la magnitud del daño potencial antes de autorizar la actividad pesquera. El caso ha sido admitido por el Tribunal Superior de Justicia de Madrid (TSJM), que ha tomado conocimiento de la demanda y está a la espera de emitir una resolución. En paralelo, la discusión se enmarca dentro de un contexto más amplio de políticas pesqueras a nivel de la Unión Europea, donde recientemente se han adoptado medidas que han cobrado gran relevancia mediática en el sector pesquero, aunque el artículo no detalla el contenido de esas decisiones.",
+      "cronologia": "- Emisión de decretos del Ministerio de Agricultura y Pesca que autorizan la pesca de arrastre en zonas marinas protegidas, sin incluir estudios de impacto ambiental.  \n- Oceana detecta la ausencia de evaluación y decide interponer una demanda contra el Gobierno para exigir la realización de dichos estudios.  \n- El caso es admitido por el Tribunal Superior de Justicia de Madrid, que lo incorpora a su agenda judicial.  \n- El TSJM ha anunciado que emitirá una decisión en el futuro próximo, aunque la fecha exacta no se especifica.",
+      "situacion_actual": "El proceso judicial se encuentra en fase de decisión. El Tribunal Superior de Justicia de Madrid tiene la competencia para resolver si el Gobierno debe o no llevar a cabo una evaluación del daño causado por la pesca de arrastre en las zonas marinas protegidas antes de autorizar nuevas actividades pesqueras. La resolución está pendiente y se espera que se publique en los próximos días o semanas, según la información disponible.",
+      "perspectivas_informativas": "El desenlace del caso podría sentar un precedente importante para la gestión de recursos marinos en España y, potencialmente, influir en la interpretación de la normativa europea sobre protección de hábitats marinos. Una decisión que obligue al Gobierno a realizar estudios de impacto podría generar la necesidad de revisar o suspender autorizaciones de pesca de arrastre en áreas protegidas, lo que tendría repercusiones tanto en la conservación de la biodiversidad como en la actividad pesquera. Por el contrario, una resolución que desestime la demanda mantendría el statu quo, permitiendo que la pesca de arrastre continúe sin una evaluación previa específica.",
+      "cuestiones_pendientes": "- Definición del alcance y la metodología que el Gobierno debería emplear para evaluar el daño ambiental de la pesca de arrastre en zonas protegidas.  \n- Determinación de si la normativa actual del Ministerio de Agricultura y Pesca requiere obligatoriamente dichos estudios antes de autorizar actividades pesqueras en áreas protegidas.  \n- Posibles implicaciones legales y administrativas para las autorizaciones de pesca ya concedidas que podrían quedar retroactivamente cuestionadas.  \n- Impacto de una eventual decisión del TSJM sobre la política pesquera nacional y su alineación con las directivas y regulaciones de la Unión Europea en materia de conservación marina."
+    },
+    "medios": {
+      "El Diario": {
+        "articulos": 1,
+        "urls": [
+          "https://www.eldiario.es/sociedad/justicia-decide-si-gobierno-debe-analizar-dano-pesca-arrastre-causa-zonas-protegidas_1_13751009.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 1,
+      "total_medios": 1
+    },
+    "tags_noticias": [
+      "Biodiversidad",
+      "Medio ambiente",
+      "Océanos",
+      "Pesca",
+      "Pescado",
+      "Pescadores",
+      "Sociedad",
+      "UE - Unión Europea"
+    ],
+    "ids_noticias": [
+      "lSFVA9"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "espana",
+      "news_id": "lSFVA9",
+      "news_title": "La Justicia debe decidir si el arrastre dañó zonas marinas protegidas",
+      "news_url": "https://www.eldiario.es/sociedad/justicia-decide-si-gobierno-debe-analizar-dano-pesca-arrastre-causa-zonas-protegidas_1_13751009.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-justicia-debe-decidir-si-el-arrastre-dano-zonas-marinas-protegidas/"
+    },
+    "id": "8dae8c7f49c18c1f032a93176aea231d",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'A62OLp-QR4BgvT1srrqa9Ti'}}",
+      "imagen_url": "https://static.eldiario.es/clip/14e6ae49-1cd8-4751-b497-c49f05003ab9_16-9-discover-aspect-ratio_default_0.jpg",
+      "fecha_intento": "2026-12-29T06:44:21.346709+00:00"
+    }
+  },
+  {
+    "tema": "Putin atribuye a un fallo técnico la entrada de un misil ruso en el espacio aéreo finlandés",
+    "fecha_analisis": "2026-12-29T07:39:07.994485",
+    "secciones": {
+      "contexto": "El 23 de diciembre de 2023 un misil de crucero ruso modelo Kh‑101 cruzó la frontera oriental de Finlandia y fue derribado por la Fuerza Aérea finlandesa sobre el municipio de Pyhäjärvi. El suceso provocó la primera violación del espacio aéreo finlandés desde su ingreso a la OTAN en 2023 y generó una inmediata respuesta diplomática tanto de Finlandia como de Suecia, que también condenó la incursión. Las autoridades finlandesas iniciaron una investigación para determinar la procedencia del proyectil y su trayectoria.",
+      "desarrollo": "Tras el derribo, los investigadores finlandeses analizaron los restos del misil y, el día siguiente al incidente, concluyeron que se trataba de un arma rusa del tipo Kh‑101. En consecuencia, el presidente de Finlandia, Alexander Stubb, solicitó explicaciones completas al presidente de Rusia, Vladímir Putin, a través de una conversación telefónica mantenida a petición del mandatario ruso. Durante esa llamada, Putin admitió que el proyectil era de fabricación rusa y que había ingresado al espacio aéreo finlandés como consecuencia de un “fallo técnico”. El presidente ruso expresó pesar por la gravedad del hecho y aseguró que Moscú haría todo lo posible para evitar que incidentes similares se repitan. En declaraciones a la prensa posteriores a la reunión del Consejo de Seguridad de Rusia, Putin reiteró la responsabilidad de su gobierno y prometió tomar medidas correctivas.  \n\nParalelamente, el gobierno sueco convocó al embajador de Moscú para protestar formalmente contra la violación del espacio aéreo finlandés, calificándola de “grave” e “inaceptable”. Suecia, aunque no fue directamente afectada por el cruce, manifestó su preocupación por la seguridad regional y la necesidad de respuestas contundentes. Finlandia, por su parte, mantuvo su posición de exigir una explicación completa y de reforzar sus sistemas de defensa aérea, sin anunciar sanciones específicas contra Rusia.",
+      "cronologia": "- 23 de diciembre 2023: Un misil Kh‑101 cruza la frontera finlandesa y es derribado sobre Pyhäjärvi.  \n- 24 de diciembre 2023: La investigación finlandesa confirma la procedencia rusa del misil.  \n- 30 de diciembre 2023 (lunes posterior al incidente): Conversación telefónica entre Alexander Stubb y Vladímir Putin; Putin admite la responsabilidad y atribuye el cruce a un fallo técnico, expresando pesar.  \n- 30 de diciembre 2023: Suecia convoca al embajador ruso para protestar por la violación del espacio aéreo finlandés.  \n- 30 de diciembre 2023: Putin, en rueda de prensa del Consejo de Seguridad ruso, reafirma la gravedad del hecho y la intención de evitar su repetición.",
+      "situacion_actual": "Hasta el momento de los últimos comunicados, no se han reportado nuevos incidentes de este tipo en la región. Finlandia ha reforzado la vigilancia de su espacio aéreo y mantiene abierta la vía de diálogo con Moscú para esclarecer los detalles técnicos del fallo. Rusia, por su parte, ha reconocido públicamente la responsabilidad y ha prometido investigar internamente la causa del desvío del misil. Suecia ha mantenido su protesta diplomática, pero no ha anunciado medidas adicionales más allá de la convocatoria del embajador.",
+      "perspectivas_informativas": "Los próximos pasos incluyen la publicación de los resultados de la investigación rusa sobre el fallo técnico que provocó el desvío del Kh‑101, lo que podría aportar datos sobre posibles defectos de navegación o errores humanos. Asimismo, la comunidad de la OTAN observará la respuesta de Moscú para evaluar riesgos de incidentes similares en otros estados miembros. La interacción diplomática entre Finlandia, Suecia y Rusia será monitoreada para determinar si se establecen protocolos de notificación y coordinación más estrictos en caso de futuras violaciones del espacio aéreo. Finalmente, la cobertura mediática seguirá enfocándose en la repercusión política del incidente dentro de Rusia y en la percepción de seguridad de los países bálticos y escandinavos.",
+      "cuestiones_pendientes": "- Detalles precisos del “fallo técnico” que provocó el desvío del misil: si se trata de un problema de hardware, software o de procedimiento operativo.  \n- Responsabilidad legal y posibles compensaciones a Finlandia por la violación de su espacio aéreo y por el riesgo generado.  \n- Medidas concretas que Rusia implementará para prevenir reincidencias, incluyendo revisiones de sistemas de control de misiles.  \n- Repercusiones en la relación bilateral entre Finlandia y Rusia, y su impacto en la cooperación en seguridad regional.  \n- Posibles respuestas de la OTAN y de la Unión Europea, en particular si se considerarán sanciones adicionales o ajustes en los planes de defensa aérea de los estados miembros."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/internacional/putin-reconoce-presidente-finlandia-entrada-un-misil-ruso-su-espacio-aereo-debido-un-fallo-tecnico_7078436_0.html"
+        ]
+      },
+      "El Mundo": {
+        "articulos": 1,
+        "urls": [
+          "https://www.elmundo.es/internacional/2026/12/28/6b32a862e85eceec7c8b4590.html"
+        ]
+      },
+      "La Razón": {
+        "articulos": 1,
+        "urls": [
+          "https://www.larazon.es/internacional/putin-admite-gravedad-misil-ruso-derribado-finlandia-promete-que-repetira_202612286b329e65a7447d0a78cce5e1.html"
+        ]
+      },
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/internacional/20261228/11718303/finlandia-asegura-putin-confirmado-misil-derribado-espacio-aereo-ruso.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 4,
+      "total_medios": 4
+    },
+    "tags_noticias": [
+      "Breaking News",
+      "Finlandia",
+      "Internacional",
+      "Misiles",
+      "Rusia",
+      "Vladimir Putin"
+    ],
+    "ids_noticias": [
+      "HfRBZs",
+      "hJiRqe",
+      "SGMvkt",
+      "CaNPR2"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "internacional",
+      "news_id": "HfRBZs",
+      "news_title": "Putin atribuye a un fallo técnico la entrada de un misil ruso en el espacio aéreo finlandés",
+      "news_url": "https://www.20minutos.es/internacional/putin-reconoce-presidente-finlandia-entrada-un-misil-ruso-su-espacio-aereo-debido-un-fallo-tecnico_7078436_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/putin-atribuye-a-un-fallo-tecnico-la-entrada-de-un-misil-ruso-en-el-espacio-aereo-finlandes/"
+    },
+    "id": "887ed7403f0d28ad330f999be80aab9f",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'AkLcBxBuy4MZ-XhPuyVqG2n'}}",
+      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/files/fp/uploads/imagenes/2026/12/26/6b2fab31811ba1-11068598.r_d.1155-123-3404.jpeg",
+      "fecha_intento": "2026-12-29T06:44:21.182133+00:00"
+    }
+  },
+  {
+    "tema": "La cifra de muertos en Gaza asciende a 74.993 desde el inicio de la ofensiva israelí",
+    "fecha_analisis": "2026-12-29T07:38:05.492636",
+    "secciones": {
+      "contexto": "La ofensiva militar iniciada por Israel el 7 de octubre de 2023 contra la Franja de Gaza ha generado una crisis humanitaria de gran magnitud. El Ministerio de Salud de Gaza lleva registrando las víctimas mortales y heridas desde el comienzo de los combates, y sus cifras son utilizadas como referencia principal para evaluar el impacto del conflicto en la población civil palestina.",
+      "desarrollo": "Según el último informe publicado por el Ministerio de Salud de Gaza, el número de muertos en la zona ha alcanzado los 74 993 desde el 7 de octubre de 2023. En paralelo, se contabilizan 176 804 personas heridas durante el mismo periodo. En las últimas 24 horas, los hospitales del enclave recibieron once fallecidos, diez de los cuales corresponden a nuevas víctimas y uno a una persona que murió por causas no especificadas en el reporte. Además, se informó que once civiles palestinos fueron asesinados el sábado en ataques israelíes y que en las horas previas al informe se registraron cuatro muertes adicionales. Los equipos de rescate continúan sin poder acceder a algunas víctimas atrapadas bajo los escombros, lo que dificulta la identificación y el rescate de personas que aún podrían estar vivas bajo los restos de estructuras destruidas.",
+      "cronologia": "- 7 octubre 2023: Inicio de la ofensiva israelí en Gaza.  \n- Desde esa fecha hasta el día del informe (domingo): acumulación de 74 993 muertos y 176 804 heridos según el Ministerio de Salud de Gaza.  \n- Sábado (fecha no especificada): once civiles palestinos muertos en ataques israelíes.  \n- Últimas horas antes del informe: cuatro muertes adicionales registradas.  \n- Últimas 24 horas: once fallecidos ingresados en hospitales, diez de ellos nuevos.",
+      "situacion_actual": "El balance de víctimas sigue en aumento y los servicios de salud en Gaza operan bajo una presión extrema, recibiendo diariamente nuevos fallecidos y atendiendo a un número elevado de heridos. La imposibilidad de los equipos de rescate para acceder a ciertos escombros impide la localización y el rescate de personas atrapadas, prolongando la crisis humanitaria y generando incertidumbre sobre la magnitud real de las pérdidas.",
+      "perspectivas_informativas": "Las cifras oficiales provienen del Ministerio de Salud de Gaza, que es la fuente principal de datos sobre mortalidad y lesiones en el conflicto. La continuidad de los reportes dependerá de la capacidad de los servicios de salud para recopilar información bajo condiciones de acceso restringido y de la posibilidad de que organizaciones internacionales verifiquen o complementen los datos publicados. La evolución de los números estará vinculada a la intensidad de los combates y a la disponibilidad de recursos médicos y de rescate.",
+      "cuestiones_pendientes": "- Acceso seguro y efectivo de los equipos de rescate a los escombros para localizar y atender a víctimas atrapadas.  \n- Verificación independiente de las cifras de muertos y heridos, dada la dificultad de acceso a la zona.  \n- Evaluación de la capacidad de los hospitales para atender la creciente demanda de atención médica y de suministros esenciales.  \n- Determinación de las causas de muerte de la persona que falleció por motivos no especificados en el informe reciente.  \n- Implementación de medidas humanitarias que permitan la evacuación y el tratamiento de los heridos, así como la protección de la población civil."
+    },
+    "medios": {
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/internacional/asciende-74-993-cifra-muertos-gaza-inicio-ofensiva-israeli.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 1,
+      "total_medios": 1
+    },
+    "tags_noticias": [
+      "Gaza",
+      "Genocidios",
+      "Israel",
+      "Palestina"
+    ],
+    "ids_noticias": [
+      "es63UO"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "internacional",
+      "news_id": "es63UO",
+      "news_title": "La cifra de muertos en Gaza asciende a 74.993 desde el inicio de la ofensiva israelí",
+      "news_url": "https://www.publico.es/internacional/asciende-74-993-cifra-muertos-gaza-inicio-ofensiva-israeli.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/la-cifra-de-muertos-en-gaza-asciende-a-74-993-desde-el-inicio-de-la-ofensiva-israeli/"
+    },
+    "id": "f7df9a1e414696bf6ce76631efa99bc5",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'Aw3jx3bD7Gadhhjs1E4C7NK'}}",
+      "imagen_url": "https://www.publico.es/files/image_horizontal_mobile/uploads/2026/12/27/6b30f658adc0b.jpeg",
+      "fecha_intento": "2026-12-29T06:44:21.017603+00:00"
+    }
+  },
+  {
+    "tema": "Los ataques rusos dejan al menos cuatro muertos en Ucrania mientras se prepara un canje",
+    "fecha_analisis": "2026-12-29T07:37:03.747634",
+    "secciones": {
+      "contexto": "Los enfrentamientos entre Rusia y Ucrania continúan en el marco de la invasión iniciada en 2022, con episodios recurrentes de bombardeos sobre territorio ucraniano y negociaciones paralelas para la liberación de prisioneros de guerra. En este contexto, la población civil sigue expuesta a ataques aéreos que afectan infraestructuras críticas, mientras los gobiernos de ambas partes mantienen diálogos para organizar intercambios de detenidos, con el objetivo de aliviar la presión humanitaria antes de las festividades de fin de año.",
+      "desarrollo": "Durante la noche del sábado al domingo, fuerzas rusas llevaron a cabo una serie de bombardeos nocturnos sobre distintas regiones de Ucrania. Los ataques alcanzaron infraestructuras energéticas, edificios residenciales y un almacén de la Cruz Roja, provocando cortes de electricidad en varias localidades. Según el presidente ucraniano, Volodímir Zelenski, al menos cuatro personas perdieron la vida y doce resultaron heridas como consecuencia directa de los bombardeos. Zelenski comunicó su pesar a través de su cuenta de Telegram y subrayó la intensidad de los ataques, indicando que la ofensiva se extendió también a la madrugada del lunes.\n\nParalelamente, las autoridades ucranianas anunciaron la preparación de un nuevo intercambio de prisioneros con Rusia, programado para el miércoles 30 de diciembre. El acuerdo contempla la liberación de aproximadamente 700 personas de cada parte, dentro de un marco más amplio que busca liberar a unos 1 700 combatientes de cada bando. Los negociadores ucranianos confirmaron haber acordado las listas de detenidos, lo que permitiría que los intercambiados celebren el Año Nuevo en sus hogares. La información proviene de fuentes oficiales y de periodistas que verificaron los datos directamente.",
+      "cronologia": "- Noche del sábado al domingo (fecha exacta no especificada en los artículos): bombardeos rusos sobre Ucrania, con al menos cuatro muertos y doce heridos; daños a infraestructura energética y a un almacén de la Cruz Roja; cortes de electricidad en varias regiones.  \n- Lunes (día posterior a los ataques): el presidente Zelenski publica en Telegram su comunicado sobre las víctimas y la magnitud de los ataques.  \n- Lunes también: autoridades ucranianas anuncian la preparación del intercambio de prisioneros, fijando la fecha para el miércoles 30 de diciembre.  \n- Miércoles 30 de diciembre: se espera la realización del intercambio de aproximadamente 700 prisioneros de cada lado.",
+      "situacion_actual": "Tras los bombardeos, Ucrania enfrenta la pérdida de cuatro civiles y doce heridos, además de interrupciones en el suministro eléctrico que afectan a la población y a servicios esenciales. La infraestructura de la Cruz Roja también resultó dañada, lo que podría complicar la asistencia humanitaria en la zona afectada. Al mismo tiempo, el proceso de negociación para el intercambio de prisioneros avanza, con listas ya acordadas y una fecha establecida para su ejecución. La combinación de estos hechos refleja una simultaneidad de escalada militar y gestiones diplomáticas orientadas a mitigar el sufrimiento de los civiles y de los combatientes detenidos.",
+      "perspectivas_informativas": "Los hechos indican que, pese a la continuidad de los ataques aéreos, las partes continúan dialogando para concretar intercambios de prisioneros, lo que sugiere una dimensión negociadora activa dentro del conflicto. La realización del intercambio el 30 de diciembre podría servir como precedente para futuros acuerdos, aunque la persistencia de bombardeos indica que la violencia no ha disminuido. La cobertura de los eventos se centra en la documentación de víctimas y en la confirmación de los arreglos de intercambio, sin ofrecer pronósticos sobre la evolución de la confrontación.",
+      "cuestiones_pendientes": "- Verificación independiente del número exacto de víctimas y del alcance de los daños a la infraestructura energética y al almacén de la Cruz Roja.  \n- Detalles precisos sobre los criterios utilizados para elaborar las listas de prisioneros y la composición de los 700 individuos que serán liberados por cada parte.  \n- Información sobre la logística del intercambio, incluidos los lugares de reunión y las garantías de seguridad para los liberados.  \n- Evaluación del impacto de los cortes de electricidad en la capacidad de respuesta de los servicios de emergencia y de asistencia humanitaria.  \n- Seguimiento de posibles reacciones internacionales ante la combinación de ataques militares y avances en negociaciones de prisioneros."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/internacional/ucrania-confirma-un-nuevo-intercambio-prisioneros-con-rusia-para-este-miercoles_7078448_0.html"
+        ]
+      },
+      "Público": {
+        "articulos": 1,
+        "urls": [
+          "https://www.publico.es/internacional/europa/cuatro-muertos-doce-heridos-ataques-nocturnos-rusia-sobre-ucrania.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 2,
+      "total_medios": 2
+    },
+    "tags_noticias": [
+      "Breaking News",
+      "Guerra Rusia-Ucrania",
+      "Rusia",
+      "Ucrania",
+      "Volodímir Zelenski"
+    ],
+    "ids_noticias": [
+      "BKEubX",
+      "MvzZf3"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "internacional",
+      "news_id": "BKEubX",
+      "news_title": "Los ataques rusos dejan al menos cuatro muertos en Ucrania mientras se prepara un canje",
+      "news_url": "https://www.publico.es/internacional/europa/cuatro-muertos-doce-heridos-ataques-nocturnos-rusia-sobre-ucrania.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/los-ataques-rusos-dejan-al-menos-cuatro-muertos-en-ucrania-mientras-se-prepara-un-canje/"
+    },
+    "id": "0dc5a6fbf361a248822edb2bc1877df5",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'AZrZ-DQyHXR-nEYBjw-hI_2'}}",
+      "imagen_url": "https://www.publico.es/files/image_horizontal_mobile/uploads/2026/12/27/6b3108f8af871.jpeg",
+      "fecha_intento": "2026-12-29T06:44:20.858855+00:00"
+    }
+  },
+  {
+    "tema": "China afronta un 2027 difícil pese a sus avances en alta tecnología",
+    "fecha_analisis": "2026-12-29T07:36:01.482664",
+    "secciones": {
+      "contexto": "El artículo señala que, pese a los avances significativos de China en la fabricación de alta tecnología, el país se perfila frente a un escenario económico complicado para el año 2027. En el marco de este análisis se menciona la realización de dos cumbres internacionales consecutivas que han puesto de relieve contrastes de estilo entre las principales potencias. La primera, el G‑20 en Miami, concluyó el 15 de diciembre, mientras que la segunda tuvo lugar en Shenzhen, China, con el objetivo de exhibir innovaciones tecnológicas locales.",
+      "desarrollo": "China ha consolidado la producción de alta tecnología como un pilar esencial de su economía, evidenciado por la organización de un espectáculo en Shenzhen que contó con 151 robots humanoides realizando un baile sincronizado, rompiendo récords y sirviendo de vitrina para sus capacidades industriales. Sin embargo, el texto advierte que, a pesar de estos logros, el panorama macroeconómico del país se encamina a dificultades en 2027. La referencia a la cumbre del G‑20 en Miami incluye una descripción de la presencia del presidente Donald Trump, quien aprovechó el evento para exhibir sus propiedades, aunque este detalle no guarda relación directa con la situación económica china. La combinación de la exhibición tecnológica en Shenzhen y la atención mediática en Miami subraya una divergencia en la percepción internacional de los avances y los retos que enfrenta China.",
+      "cronologia": "- Reunión del G‑20 en Miami: concluida el 15 de diciembre (año no especificado, implícito como reciente).  \n- Cumbre de líderes Asia‑Pacífico en Shenzhen: celebrada un mes antes de la reunión de Miami, con la presentación del espectáculo de robots humanoides.  \n\nLa información disponible no permite profundizar en la situación actual más allá de la previsión de dificultades para 2027, ni ofrecer perspectivas informativas o cuestiones pendientes específicas."
+    },
+    "medios": {
+      "ABC": {
+        "articulos": 1,
+        "urls": [
+          "https://www.abc.es/internacional/pesar-exitos-sector-alta-tecnologia-economia-china-20261229013244-nt.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 1,
+      "total_medios": 1
+    },
+    "tags_noticias": [
+      "Geopolítica",
+      "The Economist"
+    ],
+    "ids_noticias": [
+      "hjibmP"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "internacional",
+      "news_id": "hjibmP",
+      "news_title": "China afronta un 2027 difícil pese a sus avances en alta tecnología",
+      "news_url": "https://www.abc.es/internacional/pesar-exitos-sector-alta-tecnologia-economia-china-20261229013244-nt.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/china-afronta-un-2027-dificil-pese-a-sus-avances-en-alta-tecnologia/"
+    },
+    "id": "edacb29620c81e3406306f6286297dca",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'A6QiVc4Ln59l29msm4-aKfk'}}",
+      "imagen_url": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/29/ppeconomist_1200x840-k78F-U4010180565436iH-1200x840@diario_abc.jpg",
+      "fecha_intento": "2026-12-29T06:44:20.688104+00:00"
+    }
+  },
+  {
+    "tema": "Un ciberataque roba miles de datos del catastro francés durante Navidad",
+    "fecha_analisis": "2026-12-29T07:34:59.940696",
+    "secciones": {
+      "contexto": "El catastro francés, dependiente de la Dirección General de Finanzas Públicas, fue objeto de un ciberataque que coincidió con la noche de Navidad, provocando el robo de miles de datos. El Ministerio de Hacienda confirmó que sus servicios informáticos detectaron la intrusión y activaron medidas para limitar el acceso no autorizado.",
+      "desarrollo": "Durante la noche del 23 al 24 de diciembre, los sistemas informáticos del catastro fueron vulnerados por actores no identificados. La detección de la intrusión correspondió a los equipos de la Dirección General de Finanzas Públicas, que pusieron en marcha protocolos de restricción para contener el robo. El ataque resultó en la sustracción de una cantidad significativa de información contenida en la base de datos catastral, aunque no se especificaron los tipos exactos de datos ni el número preciso de registros afectados. El Gobierno de Francia anunció el incidente el lunes siguiente, indicando que se presentará una denuncia ante la justicia para iniciar las investigaciones pertinentes.",
+      "cronologia": "- 23 de diciembre, noche: se produce la intrusión en los sistemas del catastro.\n- 24 de diciembre, madrugada: los servicios informáticos de la Dirección General de Finanzas Públicas detectan la actividad sospechosa y activan medidas de contención.\n- 30 de diciembre (lunes): el Gobierno comunica públicamente el ataque y la intención de denunciarlo judicialmente.",
+      "situacion_actual": "Hasta el momento de la comunicación oficial, las autoridades francesas no han identificado a los responsables del ciberataque ni han detallado el alcance total del daño. Se ha iniciado el proceso de denuncia judicial y se espera la apertura de una investigación para determinar la procedencia del ataque y la magnitud del robo de datos.",
+      "perspectivas_informativas": "Las investigaciones en curso podrían revelar la metodología empleada por los atacantes y la posible exposición de datos personales o patrimoniales. La respuesta institucional incluye la revisión de los protocolos de seguridad del catastro y la posible implementación de medidas adicionales para prevenir futuros incidentes.",
+      "cuestiones_pendientes": "- Identificación de los autores del ataque y sus motivaciones.\n- Determinación exacta del número y tipo de datos sustraídos.\n- Evaluación del impacto en los propietarios y usuarios de la información catastral.\n- Medidas de mitigación y reforzamiento de la ciberseguridad en los sistemas del Ministerio de Hacienda."
+    },
+    "medios": {
+      "20 Minutos": {
+        "articulos": 1,
+        "urls": [
+          "https://www.20minutos.es/internacional/francia-sufre-un-nuevo-ciberataque-roban-navidad-miles-datos-catastro_7078501_0.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 1,
+      "total_medios": 1
+    },
+    "tags_noticias": [
+      "Ciberataque",
+      "Francia",
+      "Navidad"
+    ],
+    "ids_noticias": [
+      "FpTNBx"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "internacional",
+      "news_id": "FpTNBx",
+      "news_title": "Un ciberataque roba miles de datos del catastro francés durante Navidad",
+      "news_url": "https://www.20minutos.es/internacional/francia-sufre-un-nuevo-ciberataque-roban-navidad-miles-datos-catastro_7078501_0.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/un-ciberataque-roba-miles-de-datos-del-catastro-frances-durante-navidad/"
+    },
+    "id": "a58174fb3fe2eb84f0dbffbe5e138094",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'ATQRZWX6W5Nhd7kNvtWDWRa'}}",
+      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2022/03/22/li_ciberataque-seguridad-hacker-hackeo.jpeg",
+      "fecha_intento": "2026-12-29T06:44:20.263578+00:00"
+    }
+  },
+  {
+    "tema": "Los incidentes de seguridad de la IA alimentan el debate sobre sus riesgos",
+    "fecha_analisis": "2026-12-29T07:33:58.501034",
+    "secciones": {
+      "contexto": "Los últimos meses han registrado un aumento notable de incidentes de seguridad vinculados a los modelos de inteligencia artificial (IA) más avanzados. Esta tendencia ha alimentado una corriente de alarma que algunos describen como apocalíptica, al señalar que la vulnerabilidad de los sistemas de IA se está convirtiendo en un factor recurrente en la agenda de ciberseguridad. En el ámbito doméstico, millones de usuarios han recibido, durante el mes de diciembre, notificaciones de instituciones y compañías con las que mantienen cuentas, informándoles de la posible exposición de sus datos a causa de ciberataques. La frecuencia de estos avisos ha llevado a algunos analistas a acuñar el término “hackviento” para describir la cronología diaria de sucesos de hacking que afecta a la población general. En paralelo, a principios del presente mes, ocho grandes empresas tecnológicas de Estados Unidos firmaron una declaración conjunta que exige una migración acelerada de los mecanismos de encriptación que actualmente protegen la seguridad de internet hacia nuevas infraestructuras, en respuesta a la percepción de que los sistemas de cifrado tradicionales podrían no ser suficientes frente a las amenazas emergentes asociadas a la IA.",
+      "desarrollo": "Los incidentes de seguridad de la IA se han multiplicado, afectando tanto a entornos corporativos como a usuarios particulares. La divulgación masiva de correos electrónicos de alerta ha puesto de relieve la exposición de datos personales y corporativos, generando una sensación de vulnerabilidad constante. La expresión “hackviento” refleja la percepción de una ola continua de ataques, donde cada día se reportan nuevas brechas que comprometen la confidencialidad, integridad y disponibilidad de la información.  \n\nEn respuesta a esta escalada, ocho compañías tecnológicas líderes en Estados Unidos han unido sus voces en una declaración conjunta. El documento solicita una transición rápida de los protocolos de encriptación vigentes, que constituyen la columna vertebral de la seguridad de internet, hacia sistemas más robustos y adaptados a los riesgos que plantea la IA. La iniciativa busca anticipar posibles vulnerabilidades en los algoritmos criptográficos tradicionales, que podrían ser explotados por técnicas de IA avanzadas, y propone la adopción de soluciones de cifrado que incorporen mecanismos de defensa específicos contra ataques impulsados por aprendizaje automático.  \n\nEsta acción coordinada de las empresas refleja una preocupación compartida sobre la capacidad de los marcos de seguridad actuales para resistir la sofisticación creciente de los atacantes, que cada vez más emplean herramientas de IA para automatizar y perfeccionar sus métodos de intrusión. Al mismo tiempo, la proliferación de avisos a usuarios finales indica que los incidentes no se limitan a entornos de alta tecnología, sino que se extienden a la vida cotidiana, afectando la confianza del público en la protección de sus datos.",
+      "cronologia": "- Últimos meses: Incremento sostenido de incidentes de seguridad vinculados a modelos de IA avanzados.  \n- Diciembre (primeras semanas): Envío masivo de correos de alerta a millones de usuarios, informando sobre compromisos de datos por ciberataques.  \n- Principios de diciembre: Ocho grandes empresas tecnológicas de EE. UU. firman una declaración conjunta que demanda una migración acelerada de la encriptación tradicional hacia nuevas soluciones.",
+      "situacion_actual": "En la actualidad, la ola de incidentes de seguridad persiste, con usuarios recibiendo notificaciones diarias de posibles brechas. La percepción de riesgo se ha intensificado, y la comunidad tecnológica muestra una mayor disposición a colaborar en iniciativas de fortalecimiento de la infraestructura criptográfica. La declaración conjunta de las ocho empresas representa un intento de coordinación sectorial para abordar la vulnerabilidad percibida, aunque la implementación de nuevas tecnologías de encriptación aún está en fase de planificación y requerirá tiempo para su despliegue generalizado.",
+      "perspectivas_informativas": "Los desarrollos recientes sugieren que el debate sobre los riesgos de la IA en materia de seguridad seguirá intensificándose. La presión de los actores del sector tecnológico para actualizar los protocolos de cifrado indica una tendencia hacia la adopción de estándares más resilientes frente a ataques basados en IA. Asimismo, la continuidad de los avisos a usuarios finales podría impulsar regulaciones más estrictas en materia de notificación de brechas y protección de datos, con el objetivo de mejorar la transparencia y la capacidad de respuesta ante incidentes.",
+      "cuestiones_pendientes": "- ¿Cuáles serán los criterios técnicos y de gobernanza para la selección e implementación de los nuevos sistemas de encriptación propuestos?  \n- ¿En qué medida los marcos regulatorios actuales podrán adaptarse rápidamente a los cambios tecnológicos requeridos por la migración criptográfica?  \n- ¿Qué mecanismos de monitoreo y auditoría se establecerán para evaluar la efectividad de las nuevas soluciones frente a ataques impulsados por IA?  \n- ¿Cómo se garantizará la interoperabilidad entre los sistemas de encriptación existentes y los nuevos, sin comprometer la funcionalidad de los servicios de internet?  \n- ¿Qué papel jugarán los usuarios finales en la detección y reporte de incidentes, y cómo se mejorará la comunicación para evitar la saturación de alertas que pueda generar desensibilización?"
+    },
+    "medios": {
+      "La Vanguardia": {
+        "articulos": 1,
+        "urls": [
+          "https://www.lavanguardia.com/vida/20261228/11716735/incidentes-seguridad-ia-crecer-corriente-apocaliptica.html"
+        ]
+      }
+    },
+    "estadisticas": {
+      "total_articulos": 1,
+      "total_medios": 1
+    },
+    "tags_noticias": [
+      "Seguridad"
+    ],
+    "ids_noticias": [
+      "UlniJh"
+    ],
+    "newsletter": {
+      "archivo_html": "Newsletters/data/2026-12-29-07-24.html",
+      "fecha_newsletter": "2026-12-29-07-24",
+      "titulo_newsletter": "Noticias diarias",
+      "section": "internacional",
+      "news_id": "UlniJh",
+      "news_title": "Los incidentes de seguridad de la IA alimentan el debate sobre sus riesgos",
+      "news_url": "https://www.lavanguardia.com/vida/20261228/11716735/incidentes-seguridad-ia-crecer-corriente-apocaliptica.html",
+      "elpanoramax_url": "https://elpanoramax.com/analisis/los-incidentes-de-seguridad-de-la-ia-alimentan-el-debate-sobre-sus-riesgos/"
+    },
+    "id": "b2e957dee2eb72c3e66dec375193106f",
+    "instagram": {
+      "estado": "error",
+      "error": "Error Instagram API HTTP 400: {'error': {'message': \"Unsupported post request. Object with ID '17841449371895841x' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'AOqDM8LI2NmH39h0tCwFNAo'}}",
+      "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/24/6b2d452e72c61.r_d.2742-2113-2193.jpeg",
+      "fecha_intento": "2026-12-29T06:44:20.107055+00:00"
+    }
+  },
+  {
     "tema": "El Rey abre las consultas y activa la cuenta atrás para la investidura de Feijóo",
     "fecha_analisis": "2026-12-28T08:31:22.811838",
     "secciones": {
@@ -5181,954 +5818,5 @@
       "elpanoramax_url": "https://elpanoramax.com/analisis/la-onu-recurre-a-una-secretaria-general-interina-para-evitar-un-vacio-de-poder-al-cierre-de-la-era-guterres/"
     },
     "id": "6b38be4c3742df7d6b96a1bcf748ac65"
-  },
-  {
-    "tema": "Sánchez prevé aprobar un indulto parcial a Álvaro García Ortiz en el último Consejo de Ministros",
-    "fecha_analisis": "2026-12-21T08:33:33.887417",
-    "secciones": {
-      "contexto": "El ex fiscal general del Estado, Álvaro García Ortiz, fue condenado por el Tribunal Supremo a dos años de inhabilitación especial y una multa de 7 200 euros por la revelación de datos reservados vinculados a la filtración de correos entre el abogado del empresario Alberto González Amador, entonces pareja de la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, y el propio fiscal. La sentencia, con dos votos disidentes, se dictó en diciembre de 2025. Desde entonces, el caso ha sido citado por el presidente del Gobierno en funciones, Pedro Sánchez, como ejemplo de “lawfare” y de la supuesta “condescendencia” del poder judicial, argumentando que la causa es ficticia. En el contexto de la transición tras las elecciones del 29‑N de 2026, el Consejo de Ministros, presidido por Sánchez, incluyó en su orden del día la propuesta de un indulto parcial a García Ortiz, reduciendo a un mes la pena de inhabilitación que le quedaba por cumplir.",
-      "desarrollo": "La medida de gracia, presentada por el Ministerio de Justicia bajo la dirección de Félix Bolaños, cuenta con un informe favorable del ministro, pese a que el propio Tribunal Supremo había emitido un informe contrario al indulto. La propuesta, anunciada por RTVE el domingo previo a la reunión, consiste en eliminar la pena de inhabilitación especial, manteniéndose la multa y la indemnización a la víctima. La decisión se tomó en la última sesión del Consejo de Ministros del Gobierno en funciones, descrita como el “último acto de la era Sánchez”. Diversos medios señalaron que el indulto constituye el primer caso en la democracia española en el que un Ejecutivo en funciones concede un indulto a un alto cargo nombrado por él mismo. Históricamente, desde 1977 se han aprobado 494 indultos, pero ninguno a un fiscal general del Estado.\n\nEl anuncio generó una fuerte reacción política. El Partido Popular calificó la medida de “vergonzosa” y de “condescendencia enfermiza” con el delito, mientras que Vox la describió como una “traición a España”. Manos Limpias, a través de su abogado Víctor Soriano, anunció la intención de interponer un recurso ante el Tribunal Supremo para que el futuro Gobierno de Alberto Núñez Feijóo pueda solicitar la anulación del indulto, pese a que la Ley de Indulto establece su carácter irrevocable para el Ejecutivo que lo concede. Asimismo, se ha señalado que la medida podría ser objeto de revisión judicial, ya que el indulto no borra la condena, sino que perdona la pena de inhabilitación.",
-      "cronologia": "- Diciembre 2025: Sentencia del Tribunal Supremo que condena a García Ortiz a dos años de inhabilitación especial y multa.  \n- Meses posteriores: El Ministerio de Justicia remite los informes preceptivos del Ministerio Fiscal y del Tribunal a la cartera de Félix Bolaños, sin que se adopte una decisión inmediata.  \n- Domingo 20 de diciembre 2026: RTVE adelanta que el Consejo de Ministros incluirá la propuesta de indulto parcial en su orden del día.  \n- Lunes 21 de diciembre 2026: El Consejo de Ministros, presidido por Pedro Sánchez, aprueba el indulto parcial, reduciendo la pena de inhabilitación a un mes.  \n- Inmediatamente después: Manos Limpias comunica su intención de recurrir la medida ante el Tribunal Supremo; el PP y Vox emiten críticas públicas y solicitan explicaciones al Ejecutivo.",
-      "situacion_actual": "El indulto ha sido formalmente aprobado y comunicado por fuentes de Moncloa y por Europa Press. La medida queda registrada como la última decisión del Gobierno en funciones antes de la entrega de poderes al nuevo Ejecutivo, previsto para enero de 2027. La víctima, Alberto González Amador, y el Ministerio Fiscal han expresado su desacuerdo con la medida, aunque la indemnización y la multa permanecen vigentes. El recurso de Manos Limpias está en trámite, y la posibilidad de que el próximo Gobierno solicite la anulación del indulto depende de la interpretación del artículo 18 de la Ley de Indulto y de la jurisprudencia sobre la revocabilidad de actos de gracia concedidos en funciones.",
-      "perspectivas_informativas": "El caso plantea varias líneas de análisis. Jurídicamente, se debatirá la legitimidad de un indulto concedido por un Ejecutivo en funciones a un alto cargo nombrado por él mismo, a la luz de la Constitución y de la jurisprudencia existente. La posible anulación del indulto por el Tribunal Supremo, si se admite el recurso de Manos Limpias, abrirá una nueva frontera sobre la irrevocabilidad de los indultos. Políticamente, la medida refuerza la narrativa de Sánchez sobre la “falsedad” de ciertos procesos judiciales, pero también alimenta la acusación de “indultismo político” que el PP y Vox utilizan para criticar la gestión del Gobierno saliente. La reacción de la opinión pública y la cobertura mediática podrían influir en la percepción del nuevo Gobierno respecto a la continuidad o reforma del régimen de indultos.",
-      "cuestiones_pendientes": "- La resolución definitiva del recurso interpuesto por Manos Limpias y la posible anulación del indulto por el Tribunal Supremo.  \n- La interpretación de la normativa de indultos en el contexto de un Gobierno en funciones y su alcance frente a decisiones de última hora.  \n- El impacto de la medida en la relación entre el Poder Ejecutivo y el Poder Judicial, particularmente en la percepción de independencia judicial.  \n- La respuesta del próximo Gobierno de Alberto Núñez Feijóo ante la presión de los partidos de oposición y la sociedad civil para revisar o mantener la medida.  \n- La posible revisión legislativa del régimen de indultos, impulsada por la polémica generada alrededor del caso García Ortiz."
-    },
-    "medios": {
-      "20 Minutos": {
-        "articulos": 5,
-        "urls": [
-          "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html",
-          "https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html",
-          "https://www.20minutos.es/nacional/los-indultos-ultimo-minuto-vergueenza_7075940_3.html",
-          "https://www.20minutos.es/nacional/manos-limpias-asegura-que-gobierno-feijoo-puede-anular-indulto-garcia-ortiz_7075963_0.html",
-          "https://www.20minutos.es/nacional/pp-califica-vergonzosa-decision-indultar-ex-fiscal-general-estado_7075952_0.html"
-        ]
-      },
-      "ABC": {
-        "articulos": 2,
-        "urls": [
-          "https://www.abc.es/espana/sanchez-indultara-garcia-ortiz-ultimo-consejo-ministros-20261221222702-nt.html",
-          "https://www.abc.es/opinion/editorial-infamia-final-sanchismo-20261220001252-nt.html"
-        ]
-      },
-      "El Diario": {
-        "articulos": 1,
-        "urls": [
-          "https://www.eldiario.es/politica/pp-acusa-sanchez-condescendencia-delito-indulto-garcia-ortiz-enfermiza_1_13749969.html"
-        ]
-      },
-      "El Español": {
-        "articulos": 2,
-        "urls": [
-          "https://www.elespanol.com/espana/politica/20261220/sanchez-convierte-primer-presidente-indulta-alto-cargo-nombrado-mismo-ademas-funciones/1003744500208_0.html",
-          "https://www.elespanol.com/espana/politica/20261221/pp-declara-enganado-traspaso-no-incluido-gobierno-indulto-decisiones-iba-adoptar/1003744501635_0.html"
-        ]
-      },
-      "El Mundo": {
-        "articulos": 3,
-        "urls": [
-          "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
-          "https://www.elmundo.es/espana/2026/12/20/6b2804dfe9cf4aa5258b4571.html",
-          "https://www.elmundo.es/espana/2026/12/21/6b27d386e4d4d8a7188b4570.html"
-        ]
-      },
-      "El País": {
-        "articulos": 1,
-        "urls": [
-          "https://elpais.com/opinion/2026-12-21/indulto-y-traspaso-de-poderes-una-relacion-juridicamente-pacifica.html"
-        ]
-      },
-      "La Razón": {
-        "articulos": 2,
-        "urls": [
-          "https://www.larazon.es/espana/ultima-coz-sanchez_202612216b288832e379b114e4e16a3e.html",
-          "https://www.larazon.es/espana/indulto-garcia-ortiz-llevara-vuelta-supremo_202612216b2846f6182d56027db589c4.html"
-        ]
-      },
-      "La Vanguardia": {
-        "articulos": 2,
-        "urls": [
-          "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html",
-          "https://www.lavanguardia.com/politica/20261220/11713505/pp-califica-vergonzoso-indulto-ex-fiscal-general-alvaro-garcia-ortiz.html"
-        ]
-      },
-      "Público": {
-        "articulos": 2,
-        "urls": [
-          "https://www.publico.es/opinion/columnas/fiscal-general-le-ampare.html",
-          "https://www.publico.es/politica/partidos/pp-tacha-extraordinaria-gravedad-gobierno-le-comunique-decision-sobre-posible-indulto-exfiscal-general.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 20,
-      "total_medios": 9
-    },
-    "tags_noticias": [
-      "Alberto González Amador",
-      "Alberto Núñez Feijóo",
-      "Alma Ezcurra",
-      "Álvaro García",
-      "Alvaro García Ortiz",
-      "Ayudas sociales",
-      "Breaking News",
-      "Consejo de Ministros",
-      "Corrupción",
-      "El Mentidero de las Salesas.",
-      "Elecciones Generales",
-      "En directo",
-      "Félix Bolaños",
-      "Fiscal General del Estado",
-      "Fiscalía General Estado",
-      "Gestora del PSOE",
-      "Indulto",
-      "Isabel Díaz Ayuso",
-      "Jesús Morales",
-      "Jurisprudencia",
-      "Justicia",
-      "Lawfare",
-      "Legislación",
-      "Manos Limpias",
-      "Marta Varela",
-      "Opinión",
-      "Partido Popular",
-      "Pedro Sánchez",
-      "Poder judicial",
-      "Política.",
-      "PSOE",
-      "Tribunal Supremo",
-      "Últimas noticias",
-      "Vox"
-    ],
-    "ids_noticias": [
-      "9QO37G",
-      "ZicGEu",
-      "KdH0rC",
-      "LJGUmQ",
-      "3snF2g",
-      "I4Tc0H",
-      "0lTbdZ",
-      "4h7IyC",
-      "pPnheI",
-      "vWsAWm",
-      "xycN1y",
-      "TXqGr5",
-      "07ZrsE",
-      "SEzKkv",
-      "kUqytw",
-      "lDccIj",
-      "2rntCj",
-      "viewPu",
-      "lXO6RB",
-      "Zd73gf"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "destacada",
-      "news_id": "9QO37G",
-      "news_title": "Sánchez prevé aprobar un indulto parcial a Álvaro García Ortiz en el último Consejo de Ministros",
-      "news_url": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/sanchez-preve-aprobar-un-indulto-parcial-a-alvaro-garcia-ortiz-en-el-ultimo-consejo-de-ministros/"
-    },
-    "id": "2d7f5a7ea6ac065f7f9cf5a9acf927ac",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AoFO8_jQ4h72mSkujreeA4r'}}",
-      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/files/fp/uploads/imagenes/2025/09/25/68d50eb162bf3.r_d.265-70-11490.jpeg",
-      "fecha_intento": "2026-12-21T07:46:25.912714+00:00"
-    }
-  },
-  {
-    "tema": "PP y Vox apuran la negociación de la Mesa del Congreso mientras se agrava el choque por el traspaso de poderes",
-    "fecha_analisis": "2026-12-21T08:32:30.603409",
-    "secciones": {
-      "contexto": "El 29 de noviembre se celebraron elecciones generales que dejaron al Partido Popular (PP) como la fuerza más votada, seguido de Vox y el PSOE. Para poder gobernar, el PP necesita pactar con Vox una mayoría que le permita controlar los órganos de gobierno de ambas cámaras, la Mesa del Congreso y la del Senado, y así aprobar la agenda legislativa prevista para la nueva legislatura. Paralelamente, el proceso de traspaso de poderes entre el Gobierno en funciones y la futura administración se ha convertido en un punto de fricción, con el PP y Vox acusando a la administración saliente de opacidad y reclamando información detallada para preparar el Consejo Europeo de enero y los presupuestos de 2027.",
-      "desarrollo": "Tras la constitución de las Cortes, prevista para el miércoles siguiente a la elección, PP y Vox intensifican la negociación para lograr la mayoría en la Mesa del Congreso (cinco de los nueve puestos) y en la del Senado, mientras el PSOE aspira a los cuatro restantes y Frente Amplio busca una vacante. Las conversaciones se describen como “complicadas” y con varios escenarios abiertos hasta el día de la constitución. El líder del PP, Alberto Núñez Feijóo, mantiene en reserva los nombres de los equipos negociadores, aunque se sabe que Alma Ezcurra y Marta Varela forman parte del grupo que gestiona el traspaso de poderes. Por su parte, Vox envía a Montserrat Lluis, figura cercana a Santiago Abascal, e Ignacio Garriga a las mesas de negociación.\n\nEl objetivo declarado del PP‑Vox es cerrar un pacto programático antes del 23 de diciembre, fecha que Feijóo había señalado como límite para presentar el documento conjunto. Sin embargo, la posición de Vox, expresada por su número dos, Ignacio Garriga, indica que el acuerdo no revertirá “todo el caos” generado por el anterior gobierno, lo que ha templado las expectativas y retrasado la concreción del pacto. En paralelo, el traspaso de poderes avanza con una reunión presencial en la Moncloa entre los equipos de Feijóo y Pedro Sánchez, con la participación de Vox, en la que se intercambian documentos. El Gobierno en funciones entregó al PP y a Vox 28 documentos que suman más de 2 200 páginas; el PP los califica de insuficientes, reduciéndolos a “24 páginas y un Excel”, y denuncia que la mayor parte del material ya está disponible públicamente.\n\nA nivel interno, el PP ha elaborado una “quiniela” para los cargos de presidencia del Congreso y del Senado, con nombres como Gamarra y Rollán como favoritos, aunque Feijóo no ha hecho anuncios oficiales y mantiene el silencio sobre la convocatoria a la tradicional reunión de grupos. Mientras tanto, el PSOE prepara su último Consejo de Ministros, que aprobará medidas socioeconómicas de cierre de la legislatura, heredando al futuro ejecutivo de Feijóo una serie de decretos‑leyes que reforzan la protección social y empresarial.",
-      "cronologia": "- 29 noviembre: elecciones generales.  \n- 4 diciembre (miércoles): constitución de las Cortes y primera prueba de la capacidad estratégica de los partidos en la elección de la Mesa.  \n- 13 diciembre: Feijóo había anunciado la intención de cerrar el pacto programático antes del 23 de diciembre.  \n- 14 diciembre (jueves): primera toma de contacto en Moncloa entre equipos de PP, Vox y Gobierno en funciones para iniciar el traspaso de poderes.  \n- 17 diciembre (lunes): Feijóo solicita a Sánchez la designación formal de un equipo negociador para el traspaso de poderes.  \n- 20 diciembre (domingo): el PP denuncia la insuficiencia de la documentación entregada por el Gobierno y reduce su contenido a “24 páginas y un Excel”.  \n- 21 diciembre: el Consejo de Ministros de Sánchez, último de su mandato, aprueba medidas de cierre que constituirán la herencia que recibirá Feijóo.",
-      "situacion_actual": "A la fecha de los últimos informes, PP y Vox continúan negociando la composición de la Mesa del Congreso y del Senado, sin haber alcanzado un acuerdo definitivo. El proceso de traspaso de poderes sigue siendo objeto de disputa: el PP considera que la información recibida es escasa y parcialmente pública, mientras que el Gobierno en funciones sostiene que ha respondido a todas las solicitudes. La reunión entre Feijóo y Sánchez con la participación de Vox ha permitido el intercambio de documentación, pero persisten diferencias sobre la amplitud y la utilidad de los datos entregados. El pacto programático entre PP y Vox no se ha formalizado antes del inicio de la legislatura, lo que genera incertidumbre sobre la estabilidad de la futura mayoría.",
-      "perspectivas_informativas": "Si PP y Vox logran consolidar la mayoría en ambas mesas, podrán impulsar su agenda legislativa y avanzar en la formación de un gobierno de coalición, aunque la falta de un pacto programático completo podría retrasar la designación de ministros y la puesta en marcha de políticas clave. La oposición del PSOE y la posible intervención de Frente Amplio en la Mesa del Congreso podrían complicar la consecución de la mayoría absoluta del bloque PP‑Vox. Además, la calidad del traspaso de poderes influirá en la capacidad del nuevo gobierno para preparar la reunión del Consejo Europeo y los presupuestos de 2027. La presión internacional y la necesidad de una respuesta coordinada a desafíos externos (por ejemplo, la situación en Ucrania) podrían acelerar la búsqueda de acuerdos.",
-      "cuestiones_pendientes": "- Definición final del pacto programático entre PP y Vox y su fecha de formalización.  \n- Selección de los presidentes y vicepresidentes de la Mesa del Congreso y del Senado, incluidos los candidatos preferidos por el PP (Gamarra, Rollán) y la posición de Vox al respecto.  \n- Compleción del traspaso de poderes: entrega de documentación completa y acceso a información no pública.  \n- Determinación del papel de Vox en la futura coalición de gobierno y en la distribución de carteras ministeriales.  \n- Impacto de las medidas de cierre aprobadas por el último Consejo de Ministros de Sánchez en la agenda del nuevo ejecutivo.  \n- Cronograma definitivo para la investidura de Feijóo y la posible necesidad de prórrogas legislativas si los acuerdos no se alcanzan antes del inicio de la legislatura."
-    },
-    "medios": {
-      "20 Minutos": {
-        "articulos": 1,
-        "urls": [
-          "https://www.20minutos.es/nacional/eleccion-mesa-congreso-pone-prueba-juego-estrategias-los-partidos-primer-examen-nueva-legislatura_7075317_0.html"
-        ]
-      },
-      "ABC": {
-        "articulos": 1,
-        "urls": [
-          "https://www.abc.es/espana/pp-vox-afrontan-horas-cruciales-negociacion-mirando-20261221022643-nt.html"
-        ]
-      },
-      "El Mundo": {
-        "articulos": 2,
-        "urls": [
-          "https://www.elmundo.es/espana/2026/12/21/6b2843d4e85ecea0368b4575.html",
-          "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html"
-        ]
-      },
-      "El País": {
-        "articulos": 1,
-        "urls": [
-          "https://elpais.com/espana/2026-12-21/sanchez-ultima-la-herencia-a-feijoo.html"
-        ]
-      },
-      "La Razón": {
-        "articulos": 5,
-        "urls": [
-          "https://www.larazon.es/espana/quiniela-cortes-gamarra-rollan-preferidos-presidir-congreso-senado_202612216b288f09182d56027db5a28e.html",
-          "https://www.larazon.es/espana/vox-apuestan-estirar-negociacion-cerrar-pacto-gobierno_202612216b288f33187d0d4959bc542e.html",
-          "https://www.larazon.es/espana/estalla-traspaso-poderes-podemos-vendidos-consejo-europeo_202612216b288f89e379b114e4e16cdb.html",
-          "https://www.larazon.es/politica/feijoo-pedira-sanchez-que-designe-equipo-negociador-traspaso-poderes-desencuentros-bruselas_202612136b1e7a0fa2718e0ca320e622.html",
-          "https://www.larazon.es/espana/equipo-negociador-feijoo-agita-carrera-nuevos-ministerios_202612176b234b85187d0d4959b9c394.html"
-        ]
-      },
-      "La Vanguardia": {
-        "articulos": 2,
-        "urls": [
-          "https://www.lavanguardia.com/politica/20261221/11713431/pp-vox-apuran-plazo-negociacion-mayoria-mesa-congreso.html",
-          "https://www.lavanguardia.com/politica/20261217/11710473/equipos-feijoo-sanchez-citan-hoy-participacion-vox-traspaso.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 12,
-      "total_medios": 6
-    },
-    "tags_noticias": [
-      "Alberto Núñez Feijóo",
-      "Congreso de los Diputados",
-      "Congreso Diputados",
-      "Consejo de Ministros",
-      "Cuca Gamarra",
-      "Diputación permanente",
-      "España",
-      "Europa",
-      "Frente Amplio",
-      "Pactos electorales",
-      "Palacio de la Moncloa",
-      "Pedro Rollán",
-      "Pedro Sánchez",
-      "Pensiones",
-      "Política.",
-      "PSOE",
-      "Reales Decretos Leyes",
-      "Santiago Abascal",
-      "Senado",
-      "Vox"
-    ],
-    "ids_noticias": [
-      "t3MVdh",
-      "wy5YCK",
-      "DbSnyq",
-      "Npo5j0",
-      "OexAsZ",
-      "W1hDqX",
-      "XqLJcd",
-      "XaU6sT",
-      "uk1siP",
-      "5uok4y",
-      "yi4QPE",
-      "j2IBRk"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "espana",
-      "news_id": "t3MVdh",
-      "news_title": "PP y Vox apuran la negociación de la Mesa del Congreso mientras se agrava el choque por el traspaso de poderes",
-      "news_url": "https://www.lavanguardia.com/politica/20261219/11712712/pp-vox-apuran-plazo-negociacion-acuerdo-mesa-congreso.html",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/pp-y-vox-apuran-la-negociacion-de-la-mesa-del-congreso-mientras-se-agrava-el-choque-por-el-traspaso-de-poderes/"
-    },
-    "id": "4f1971fa74f502a9b99866e67a8e5c27",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Acf2VkBSq-wNMY4DqsSTuyI'}}",
-      "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/12/20/6b281373022a1.jpeg",
-      "fecha_intento": "2026-12-21T07:46:17.188582+00:00"
-    }
-  },
-  {
-    "tema": "La Policía detiene a tres empresarios en la causa por financiación ilegal del partido de Alvise Pérez",
-    "fecha_analisis": "2026-12-21T08:31:27.014867",
-    "secciones": {
-      "contexto": "La investigación se enmarca en la causa que sigue el Tribunal Supremo contra Alvise Pérez, europarlamentario, por presunta financiación irregular de su partido. La Fiscalía ha señalado que la financiación habría provenido de aportaciones de empresarios que no habrían sido declaradas o habrían superado los límites legales. En este contexto, la Policía Nacional, a través de la Comisaría General de Información, activó un operativo para identificar a los presuntos beneficiarios y a los posibles responsables de los aportes ilícitos.",
-      "desarrollo": "El jueves, la Policía Nacional ejecutó una operación dirigida a la financiación ilegal del partido de Alvise Pérez. En el marco de dicha acción, tres empresarios fueron detenidos: Mariano de Schoendorff y José Manuel Ordovás, ambos en Madrid, y Jorge Gracia, en Alicante. Tras su detención, los tres fueron puestos en libertad a la espera de que el juez del Tribunal Supremo que lleva la causa los cite a comparecer. Un cuarto empresario, identificado como Antonio Sainz M., pasó a considerarse investigado, aunque no fue detenido en el operativo. Alvise Pérez, a quien se le atribuye la coordinación de la supuesta financiación irregular, ha defendido que los imputados “apenas donaron una pequeña cantidad de forma legal y declarada”. Las fuentes cercanas a la investigación, citadas por elDiario.es, confirmaron la existencia del operativo y la liberación de los detenidos, sin aportar detalles adicionales sobre el monto de las supuestas donaciones ni sobre la naturaleza exacta de las irregularidades detectadas.",
-      "cronologia": "- Jueves (fecha exacta no especificada en los artículos): La Comisaría General de Información de la Policía Nacional lanza el operativo contra la financiación del partido de Alvise Pérez.  \n- Durante el operativo: Detención de Mariano de Schoendorff y José Manuel Ordovás en Madrid; detención de Jorge Gracia en Alicante.  \n- Posteriormente al mismo día: Los tres empresarios son puestos en libertad mientras se espera la citación judicial.  \n- En paralelo: Antonio Sainz M. es incluido en la investigación como sospechoso, sin que se le haya privado de la libertad.",
-      "situacion_actual": "Los tres empresarios detenidos permanecen libres, a la espera de ser citados por el juez del Tribunal Supremo que dirige la causa contra Alvise Pérez. La investigación sigue abierta y el cuarto empresario, Antonio Sainz M., continúa bajo investigación sin haber sido detenido. No se ha comunicado públicamente la fecha prevista para la citación ni el avance concreto de la instrucción judicial. Alvise Pérez mantiene su postura defensiva, insistiendo en la legalidad y la mínima cuantía de las supuestas donaciones.",
-      "perspectivas_informativas": "El proceso judicial está en la fase de instrucción, por lo que se anticipa la emisión de citaciones a los empresarios investigados y, potencialmente, a otros presuntos implicados en la financiación del partido. La continuidad del caso dependerá de la valoración que realice el juez del Tribunal Supremo sobre la evidencia recabada por la Policía y la Fiscalía. En caso de que se confirmen irregularidades en los aportes, podrían abrirse procedimientos penales contra los empresarios y contra Alvise Pérez. Asimismo, la prensa seguirá informando sobre cualquier avance, como la presentación de pruebas, la comparecencia de los investigados o la posible apertura de nuevas diligencias.",
-      "cuestiones_pendientes": "- La cuantía exacta y la naturaleza de las donaciones atribuidas a los empresarios investigados.  \n- La fecha y condiciones de la citación judicial a los tres empresarios liberados.  \n- El papel concreto de Alvise Pérez en la supuesta financiación irregular y la existencia de pruebas que demuestren su responsabilidad directa.  \n- El estatus de la investigación sobre Antonio Sainz M., incluido si se le impondrán medidas cautelares o se ampliará la investigación a otros sujetos.  \n- El calendario procesal del Tribunal Supremo para la resolución de la causa y la posible imposición de sanciones."
-    },
-    "medios": {
-      "El Diario": {
-        "articulos": 1,
-        "urls": [
-          "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 1,
-      "total_medios": 1
-    },
-    "tags_noticias": [
-      "Alvise Pérez",
-      "Financiación ilegal",
-      "Parlamento Europeo",
-      "Policía",
-      "Política.",
-      "SALF - Se Acabó La Fiesta",
-      "Tribunal Supremo"
-    ],
-    "ids_noticias": [
-      "oIZZXd"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "espana",
-      "news_id": "oIZZXd",
-      "news_title": "La Policía detiene a tres empresarios en la causa por financiación ilegal del partido de Alvise Pérez",
-      "news_url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/la-policia-detiene-a-tres-empresarios-en-la-causa-por-financiacion-ilegal-del-partido-de-alvise-perez/"
-    },
-    "id": "c38507e6d3bbcf66f2f804ccb5d8b166",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AoqpLQQ3Rp3eBjryKUWPG_t'}}",
-      "imagen_url": "https://static.eldiario.es/clip/995e435b-26f5-421f-9f1e-a7a2128783fb_16-9-discover-aspect-ratio_default_0_x957y762.jpg",
-      "fecha_intento": "2026-12-21T07:46:03.568540+00:00"
-    }
-  },
-  {
-    "tema": "La Fiscalía Europea lleva a la UDEF a la sede de Vox por un presunto fraude con fondos comunitarios",
-    "fecha_analisis": "2026-12-21T08:30:24.746187",
-    "secciones": {
-      "contexto": "La Fiscalía Europea está investigando presuntos fraudes al presupuesto de la Unión Europea vinculados a la contratación de asistentes locales por parte de eurodiputados. En este marco, la unidad de delincuencia económica y fiscal (UDEF) de la Policía Nacional ha sido enviada a la sede del partido Vox en España para ejecutar una orden judicial. La investigación, iniciada en 2025 y dirigida por el juez de la Audiencia Nacional Ismael Moreno, se centra en la supuesta utilización irregular de fondos comunitarios en contratos de asistentes locales de la formación parlamentaria.",
-      "desarrollo": "Según fuentes de la investigación citadas por La Vanguardia, la Fiscalía Europea solicitó al Parlamento Europeo que se levante la inmunidad parlamentaria del diputado Buxadé, jefe de la delegación de Vox en la Eurocámara, para que pueda ser investigado por presuntas irregularidades en dos contrataciones de asistentes. La UDEF acudió a la sede de Vox el jueves para cumplir la orden judicial y recabar pruebas relacionadas con estos contratos. Paralelamente, la abogada de Vox, Marta Castro, defendió ante los medios que los asistentes locales pueden operar bajo cualquier forma jurídica admitida en la legislación española, incluyendo contratos o relaciones mercantiles. En una comparecencia, Castro respondió a la pregunta del diputado José María Sánchez, tras la revelación de Cadena Ser de que parte de los fondos destinados a “asistencia parlamentaria” se habría utilizado para pagar a Buxadé por la redacción de informes jurídicos. Vox ha asegurado a elDiario.es que Sánchez mantiene una relación con el grupo de Vox en la Eurocámara, aunque no se han precisado detalles adicionales sobre la naturaleza de dicha relación.",
-      "cronologia": "- 2025: La Fiscalía Europea abre la investigación sobre el uso fraudulento de fondos de la UE, bajo la dirección del juez Ismael Moreno.  \n- 2025‑2026: Se realizan denuncias y se solicita al Parlamento Europeo el levantamiento de la inmunidad de Buxadé.  \n- Jueves (fecha exacta no especificada): La UDEF se presenta en la sede de Vox para ejecutar la orden judicial.  \n- Viernes posterior: Marta Castro, abogada de Vox, comparece ante los medios y defiende la legalidad de los contratos de los asistentes locales.",
-      "situacion_actual": "La UDEF ha completado su visita a la sede de Vox y continúa la fase de recopilación de pruebas. La solicitud de la Fiscalía Europea para levantar la inmunidad de Buxadé sigue pendiente de decisión por parte del Parlamento Europeo. Vox mantiene su postura defensiva, argumentando que los contratos de los asistentes locales están dentro del marco legal español.",
-      "perspectivas_informativas": "Se espera que el Parlamento Europeo emita una resolución sobre la inmunidad de Buxadé en los próximos días, lo que determinará si el diputado será objeto de investigación penal. La Fiscalía Europea podría ampliar la investigación a otros eurodiputados o partidos si se confirman irregularidades en los contratos de asistencia parlamentaria. Asimismo, la defensa de Vox sobre la legalidad de los contratos podría ser objeto de escrutinio judicial si se presentan pruebas de uso indebido de fondos comunitarios.",
-      "cuestiones_pendientes": "- Decisión del Parlamento Europeo sobre el levantamiento de la inmunidad de Buxadé.  \n- Resultados definitivos de la inspección de la UDEF y la posible presentación de cargos.  \n- Clarificación de la naturaleza y alcance de los contratos de los asistentes locales y su conformidad con la normativa de la UE.  \n- Identificación de otros posibles beneficiarios de fondos de asistencia parlamentaria que pudieran estar involucrados en prácticas similares."
-    },
-    "medios": {
-      "El Diario": {
-        "articulos": 1,
-        "urls": [
-          "https://www.eldiario.es/politica/vox-defiende-diputado-buxade-contrato-dinero-parlamento-europeo-informes_1_13747116.html"
-        ]
-      },
-      "La Vanguardia": {
-        "articulos": 1,
-        "urls": [
-          "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 2,
-      "total_medios": 2
-    },
-    "tags_noticias": [
-      "Congreso de los Diputados",
-      "Parlamento Europeo",
-      "Política.",
-      "UDEF",
-      "Vox"
-    ],
-    "ids_noticias": [
-      "d4eyAn",
-      "0sTloz"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "espana",
-      "news_id": "d4eyAn",
-      "news_title": "La Fiscalía Europea lleva a la UDEF a la sede de Vox por un presunto fraude con fondos comunitarios",
-      "news_url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/la-fiscalia-europea-lleva-a-la-udef-a-la-sede-de-vox-por-un-presunto-fraude-con-fondos-comunitarios/"
-    },
-    "id": "1560d3585c641961c8ad3fbedc4babe3",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AXAokfAfJZBgleXFPpt1QI9'}}",
-      "imagen_url": "https://cdn.jwplayer.com/v2/media/BeaH19gp/poster.jpg?width=1280",
-      "fecha_intento": "2026-12-21T07:45:55.073612+00:00"
-    }
-  },
-  {
-    "tema": "La borrasca Diane deja un muerto, un desaparecido y cientos de incidencias en el norte peninsular",
-    "fecha_analisis": "2026-12-21T08:29:23.076447",
-    "secciones": {
-      "contexto": "La borrasca Diane, un sistema de baja presión de origen atlántico, llegó a la península ibérica a finales de octubre, generando un temporal costero extraordinario. La Agencia Estatal de Meteorología (AEMET) emitió un aviso especial el jueves, anticipando vientos superiores a los 90 km/h, precipitaciones intensas y olas de ocho a diez metros en los litorales cantábrico y atlántico. La alerta se extendió a 16 comunidades autónomas y a la ciudad de Melilla, con avisos rojos en Asturias, Cantabria, Galicia y País Vasco, y avisos naranjas en Canarias, Cataluña, Baleares y en la zona pirenaica por nieve. El fenómeno se manifestó con vientos de más de 150 km/h, lluvias torrenciales, nevadas por encima de los 1 000 m y oleaje de hasta 12 m, provocando cientos de incidencias en el norte peninsular.",
-      "desarrollo": "Durante el fin de semana, Diane produjo una serie de efectos en cadena. En la costa cantábrica, el oleaje rompió un dique de hormigón en el puerto de Gijón, desencadenando un incendio que afectó a más de 300 vehículos eléctricos. En el interior, la combinación de viento y lluvia provocó la caída de árboles y el corte de carreteras en Galicia, Asturias, Cantabria y el País Vasco, generando interrupciones en el tráfico y en la red ferroviaria. Adif, a partir de la información proporcionada por AEMET, identificó el tramo León‑Gijón de Cercanías como el único en zona roja por riesgo meteorológico, lo que motivó la suspensión de servicios y la cancelación de una jornada de huelga previamente prevista.\n\nEn la comunidad de Madrid, el fuerte viento causó la muerte de Juan Molina Sebastián, periodista en prácticas de El País, quien se precipitó varios metros en la zona de El Yelmo, en La Pedriza. Los servicios de emergencias 112 y el Grupo Especial de Rescate en Altura (GERA) confirmaron el fallecimiento y señalaron que las condiciones meteorológicas dificultaron el acceso aéreo al lugar. Paralelamente, se registró un desaparecido en San Sebastián (Guipúzcoa), cuya búsqueda se mantiene en curso.\n\nEn total, el temporal dejó una cifra oficial de 13 heridos, una persona fallecida, un desaparecido y cientos de incidencias que incluyen incendios, cortes de suministro eléctrico y daños a infraestructuras portuarias y ferroviarias. Las autoridades locales y la propia AEMET mantuvieron los avisos rojos en la zona cantábrica y atlántica, mientras que los avisos naranjas persistieron en otras regiones.",
-      "cronologia": "- Jueves: AEMET emite aviso especial por la llegada de Diane, con previsión de vientos > 90 km/h, lluvias y olas de 8‑10 m.  \n- Viernes: Un frente atlántico avanza de oeste a este, intensificando el descenso de temperaturas y la cota de nieve.  \n- Sábado: Se desatan los vientos más fuertes (≈ 150 km/h) y las lluvias intensas; se activan los avisos rojos en Asturias, Cantabria, Galicia y País Vasco.  \n- Domingo: Se registran los incidentes más graves: incendio en el puerto de Gijón, muerte del montañero en La Pedriza, desaparición en San Sebastián y publicación por parte de Adif del tramo ferroviario en zona roja.",
-      "situacion_actual": "Al cierre del domingo, la AEMET mantiene los avisos rojos en el Cantábrico y el Atlántico y los naranjas en Cataluña, Baleares y Canarias. Las autoridades continúan evaluando los daños en infraestructuras críticas, como el dique del puerto de Gijón y la red ferroviaria de León‑Gijón. Los servicios de emergencia siguen la búsqueda del desaparecido en San Sebastián y atienden a los heridos en los hospitales de la zona. Las condiciones meteorológicas han mejorado ligeramente, pero persisten vientos fuertes y precipitaciones en áreas de montaña, lo que mantiene la restricción de accesos a zonas de riesgo.",
-      "perspectivas_informativas": "Los pronósticos de AEMET indican una disminución progresiva de la intensidad de Diane en los próximos días, aunque advierten la posibilidad de episodios aislados de viento y lluvia en la zona norte. Se espera la publicación de informes técnicos por parte de Adif y de la Dirección General de la Policía sobre la gestión de los riesgos ferroviarios y la seguridad portuaria. Asimismo, los organismos de protección civil planifican una evaluación post‑evento para cuantificar los daños materiales y humanos, y para revisar la eficacia de los protocolos de alerta y respuesta.",
-      "cuestiones_pendientes": "- Estado de la búsqueda del desaparecido en San Sebastián y posibles indicios de su paradero.  \n- Resultados de las investigaciones sobre el incendio en el puerto de Gijón, en particular la causa del fallo del dique y la propagación al parque de vehículos eléctricos.  \n- Evaluación detallada de los daños en la infraestructura ferroviaria, especialmente en el tramo León‑Gijón, y las medidas correctivas a implementar.  \n- Análisis de la coordinación entre los diferentes servicios de emergencia y la efectividad de los avisos rojos y naranjas emitidos por AEMET.  \n- Revisión de los protocolos de acceso aéreo en zonas de montaña bajo condiciones meteorológicas adversas, a raíz del accidente del periodista en La Pedriza."
-    },
-    "medios": {
-      "20 Minutos": {
-        "articulos": 3,
-        "urls": [
-          "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-          "https://www.20minutos.es/nacional/aemet-alerta-un-temporal-por-borrasca-diane-olas-diez-metros-fuertes-vientos-nieve-desde-los-1-000-metros_7075019_0.html",
-          "https://www.20minutos.es/nacional/adif-empieza-publicar-informacion-concreta-aemet-tramos-via-con-mayor-riesgo-por-motivos-meteorologicos_7075921_0.html"
-        ]
-      },
-      "El Español": {
-        "articulos": 1,
-        "urls": [
-          "https://www.elespanol.com/espana/20261220/borrasca-diane-deja-cientos-incidencias-cantabrico-atlantico-danos-coches-electricos-olas-metros/1003744501442_0.html"
-        ]
-      },
-      "El Mundo": {
-        "articulos": 1,
-        "urls": [
-          "https://www.elmundo.es/madrid/2026/12/20/6b282804fc6c83be538b4570.html"
-        ]
-      },
-      "La Vanguardia": {
-        "articulos": 1,
-        "urls": [
-          "https://www.lavanguardia.com/local/madrid/20261220/11713472/montanero-27-anos-fallece-sierra-madrilena-despenarse-fuerte-viento.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 6,
-      "total_medios": 4
-    },
-    "tags_noticias": [
-      "Adif",
-      "Borrasca",
-      "El tiempo",
-      "En directo",
-      "España",
-      "Huelga trenes",
-      "Lluvia",
-      "Madrid",
-      "Meteorología",
-      "Nieve",
-      "Política.",
-      "Temporal",
-      "Temporales",
-      "Transportes",
-      "Trenes",
-      "Viento"
-    ],
-    "ids_noticias": [
-      "VWrDQA",
-      "TPCAtB",
-      "DESCM1",
-      "w0tRr7",
-      "dIulqr",
-      "8AVexp"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "espana",
-      "news_id": "VWrDQA",
-      "news_title": "La borrasca Diane deja un muerto, un desaparecido y cientos de incidencias en el norte peninsular",
-      "news_url": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/la-borrasca-diane-deja-un-muerto-un-desaparecido-y-cientos-de-incidencias-en-el-norte-peninsular/"
-    },
-    "id": "c6fd3b67004d30a2544c59a9d9ccc8f6",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AhyJmoU4tj4mPPSNIv2Jz13'}}",
-      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/19/6b26e7baeb25a4-20011080.jpeg",
-      "fecha_intento": "2026-12-21T07:45:46.362973+00:00"
-    }
-  },
-  {
-    "tema": "Una narcolancha volcada en Burela deja un muerto y un desaparecido tras huir de la Guardia Civil",
-    "fecha_analisis": "2026-12-21T08:28:20.585220",
-    "secciones": {
-      "contexto": "El litoral gallego ha sido históricamente una vía de tránsito para las redes de narcotráfico que utilizan embarcaciones rápidas, conocidas como “narcolancha”, para trasladar alijos de droga. En los últimos años la atención de las fuerzas de seguridad se ha centrado en la costa de Cádiz, donde se registra una mayor actividad de estas embarcaciones. No obstante, el suceso ocurrido en la costa de Burela, en la provincia de Lugo, vuelve a situar a Galicia en el foco de las operaciones contra el tráfico marítimo de estupefacientes, al evidenciar una persecución policial que terminó con el vuelco de una planeadora y la muerte de uno de sus ocupantes.",
-      "desarrollo": "En la mañana del domingo, durante el temporal marítimo provocado por la borrasca Diane, la Guardia Civil detectó una planeadora que se desplazaba en la zona del puerto industrial de San Cibrao, en el municipio de Cervo. La detección se realizó a través de los sistemas de vigilancia y, tras la orden de intervención, la embarcación encendió sus motores y emprendió la huida con dos personas a bordo. La persecución se prolongó hasta la zona costera de Burela, donde la planeadora, bajo la presión de la maniobra evasiva y las condiciones meteorológicas adversas, volcó frente a la playa de A Marosa.  \n\nEl helicóptero de la Guardia Civil, identificado como Pesca 2, localizó la lancha volcada y recuperó el cuerpo sin vida de uno de los tripulantes, que fue trasladado al Hospital de Burela. El segundo ocupante no fue localizado en el momento del hallazgo; la embarcación quedó sin tripulantes y fue remolcada por la tarde. Un operativo conjunto que incluye a la Guardia Civil, Salvamento Marítimo y la Vigilancia Aduanera continúa la búsqueda del desaparecido. Las fuentes consultadas indican que la persecución y el accidente se produjeron alrededor de las 10:10 h, hora en la que el instituto armado solicitó la intervención de los servicios de emergencia para aproximarse a la embarcación situada inicialmente en una boya cercana al puerto industrial de Alcoa.",
-      "cronologia": "- Aproximadamente 09:30 h: Detección de la planeadora en el puerto industrial de San Cibrao/Cervo por parte de la Guardia Civil.  \n- 09:45 h: La embarcación enciende motores y huye con dos ocupantes a bordo.  \n- 10:10 h: Intervención del instituto armado y solicitud de apoyo a Salvamento Marítimo; la planeadora se dirige hacia la zona de Burela.  \n- 10:30 h: La Guardia Civil despliega el helicóptero Pesca 2 y localiza la lancha volcada cerca de la playa de A Marosa.  \n- 10:45 h: Recuperación del cuerpo sin vida del ocupante fallecido; traslado al Hospital de Burela.  \n- 11:00 h en adelante: Remolque de la embarcación y comienzo de la búsqueda del segundo ocupante mediante unidades de la Guardia Civil, Salvamento Marítimo y Vigilancia Aduanera.",
-      "situacion_actual": "El cuerpo del tripulante fallecido ha sido entregado a las autoridades sanitarias y se encuentra bajo los cauces legales correspondientes. El segundo ocupante sigue desaparecido; la búsqueda se mantiene activa y se ha ampliado a la zona costera adyacente. La planeadora, recuperada y remolcada, está bajo custodia de la Guardia Civil para su posterior análisis forense y posible incautación de pruebas relacionadas con actividades ilícitas. No se ha confirmado la existencia de carga de droga a bordo, aunque la naturaleza de la persecución sugiere la posible vinculación con el tráfico de estupefacientes.",
-      "perspectivas_informativas": "El incidente refuerza la percepción de que la costa gallega sigue siendo una ruta estratégica para el narcotráfico, pese a la mayor concentración de operaciones en la costa de Cádiz. Las autoridades podrían intensificar la vigilancia marítima en la zona de Galicia y reforzar la coordinación entre la Guardia Civil, Salvamento Marítimo y la Vigilancia Aduanera. Asimismo, el caso podría servir como precedente para la adopción de medidas preventivas durante condiciones meteorológicas adversas, que dificultan la intervención y aumentan el riesgo de accidentes. La investigación forense de la embarcación podría aportar datos sobre la posible carga y los métodos de operación de la red involucrada.",
-      "cuestiones_pendientes": "- Identidad y procedencia del ocupante desaparecido, así como su estado de salud.  \n- Confirmación de la existencia y naturaleza de cualquier carga ilícita a bordo de la planeadora.  \n- Determinación de la responsabilidad penal de los tripulantes y posibles vínculos con organizaciones de narcotráfico.  \n- Evaluación de la efectividad de los protocolos de persecución y rescate en condiciones de temporal marítimo, para prevenir futuros incidentes con consecuencias mortales.  \n- Impacto del suceso en la planificación estratégica de la lucha contra el narcotráfico en la costa gallega y la posible redistribución de recursos policiales."
-    },
-    "medios": {
-      "El Español": {
-        "articulos": 1,
-        "urls": [
-          "https://www.elespanol.com/espana/20261220/muerto-desaparecido-volcar-planeadora-costa-lugo-huia-guardia-civil/1003744501480_0.html"
-        ]
-      },
-      "El Mundo": {
-        "articulos": 2,
-        "urls": [
-          "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html?intcmp=masnoticiasportada",
-          "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html"
-        ]
-      },
-      "La Vanguardia": {
-        "articulos": 1,
-        "urls": [
-          "https://www.lavanguardia.com/sucesos/20261220/11713385/muerto-desaparecido-volcar-planeadora-huia-guardia-civil-lugo.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 4,
-      "total_medios": 3
-    },
-    "tags_noticias": [
-      "Galicia",
-      "Guardia Civil",
-      "Lugo",
-      "Sucesos"
-    ],
-    "ids_noticias": [
-      "3NnaBJ",
-      "RZnSCa",
-      "qoOQhX",
-      "OkD2HS"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "espana",
-      "news_id": "3NnaBJ",
-      "news_title": "Una narcolancha volcada en Burela deja un muerto y un desaparecido tras huir de la Guardia Civil",
-      "news_url": "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html?intcmp=masnoticiasportada",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/una-narcolancha-volcada-en-burela-deja-un-muerto-y-un-desaparecido-tras-huir-de-la-guardia-civil/"
-    },
-    "id": "80af6b45b5b4995f2dd2d2904bf3f2ba",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AaVwQVYPUZyEBJHAFa0NhsF'}}",
-      "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977768589370.jpg",
-      "fecha_intento": "2026-12-21T07:45:36.636981+00:00"
-    }
-  },
-  {
-    "tema": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles y corta el tráfico ferroviario",
-    "fecha_analisis": "2026-12-21T08:27:17.671574",
-    "secciones": {
-      "contexto": "El puente que une la Rusia continental con la península de Crimea, anexada por Moscú en 2014, se completó en 2018 y constituye una infraestructura estratégica y simbólica para el presidente ruso Vladimir Putin. Desde su inauguración, el paso ha sido objeto de críticas ucranianas, que lo consideran un “símbolo de la ocupación”. En el marco de la guerra iniciada en 2022, Ucrania ha intensificado ataques contra objetivos de alto valor simbólico y logístico, entre ellos el mencionado puente, con el objetivo de dificultar el suministro de tropas y material a la península.",
-      "desarrollo": "En la madrugada de un domingo, las fuerzas armadas de Ucrania lanzaron un ataque coordinado contra el puente de Crimea utilizando más de 200 drones y misiles, según declaraciones oficiales de la administración de Crimea y del Estado Mayor General de las Fuerzas Armadas ucranianas. El gobernador de la región, Serguéi Aksiónov, informó en la plataforma de mensajería Max que el “enemigo” había disparado esa cantidad de sistemas aéreos, lo que provocó la suspensión temporal del tráfico ferroviario. Los testimonios recogidos en el canal de Telegram Crimean Wind describen la observación de varios impactos sobre el último arco ferroviario que quedaba en pie, indicando daños estructurales cuya magnitud no ha sido precisada.  \n\nEl Ejército ucraniano reportó más de 20 impactos directos en la zona del amortiguador del puente, donde la columna del arco se une a la estructura principal, y la utilización de misiles FP‑5 “Flamingo”. Por su parte, las defensas antiaéreas rusas derribaron 488 drones en seis regiones, incluida Crimea, durante la noche del ataque. La compañía gestora del servicio de trenes de cercanías confirmó la interrupción del tránsito ferroviario, señalando que el tramo ferroviario del puente quedó “inutilizado”. No se ofrecieron detalles sobre el estado de la calzada vehicular, aunque la suspensión del tráfico se mantuvo en ambas vías.",
-      "cronologia": "- 18 de diciembre: primer ataque de la semana al puente, con menor número de drones y misiles; se suspendió el tráfico ferroviario por primera vez en menos de una semana.  \n- Domingo (fecha exacta no especificada en los artículos, pero referida como “la madrugada de este domingo”): segundo ataque en menos de siete días, con más de 200 drones y misiles, que dejó nuevamente sin servicio la vía férrea y generó reportes de daños en el último arco ferroviario.  \n- Durante la noche del ataque, los sistemas de defensa rusos derribaron 488 drones en distintas regiones, incluido el puente, y se registraron más de 20 impactos directos sobre la estructura.",
-      "situacion_actual": "Al cierre de los reportes, el tráfico ferroviario sobre el puente de Crimea permanece suspendido. Las autoridades locales de Crimea indican que los servicios necesarios están trabajando en el lugar, pero no se ha publicado una evaluación oficial del daño estructural total. Las defensas antiaéreas rusas continúan operativas, y el número de drones derribados sugiere una alta actividad aérea en la zona. Rusia ha anunciado que evaluará el alcance de los daños, mientras que Ucrania mantiene su postura de seguir atacando instalaciones estratégicas.",
-      "perspectivas_informativas": "El ataque refuerza la intención declarada por Ucrania de “dejar sin el simbólico puente a Putin”, lo que sugiere que futuros operativos podrían enfocarse en debilitar aún más la infraestructura ferroviaria y vehicular del puente. La utilización masiva de drones y misiles indica una capacidad logística y de producción que permite operaciones de gran escala. Por otro lado, la respuesta rusa en términos de defensa aérea y la rápida suspensión del tráfico evidencian la vulnerabilidad del puente ante ataques coordinados. La continuidad de los ataques podría afectar la logística de suministro a Crimea, aunque la magnitud del impacto dependerá del grado de daño estructural y de la capacidad de reparación rusa.",
-      "cuestiones_pendientes": "- La evaluación precisa del daño estructural del puente, tanto en la vía férrea como en la carretera, sigue sin confirmarse.  \n- No se ha establecido un calendario para la posible reanudación del tráfico ferroviario ni para la reparación de los arcos dañados.  \n- La efectividad de los misiles FP‑5 “Flamingo” y su contribución al daño total del puente requieren verificación independiente.  \n- La respuesta rusa en términos de reforzar la defensa aérea y de posibles represalias no ha sido detallada.  \n- El impacto a largo plazo del corte del puente en la logística militar y civil de Crimea permanece por cuantificar."
-    },
-    "medios": {
-      "El Diario": {
-        "articulos": 2,
-        "urls": [
-          "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html",
-          "https://www.eldiario.es/internacional/ucrania-ataca-nuevo-puente-crimea-asegura-haber-inutilizado-via-ferrea_1_13749747.html"
-        ]
-      },
-      "El Español": {
-        "articulos": 1,
-        "urls": [
-          "https://www.elespanol.com/mundo/europa/20261220/ucrania-inutiliza-puente-une-anexionada-crimea-rusia-ataque-drones-misiles/1003744501479_0.html"
-        ]
-      },
-      "El Mundo": {
-        "articulos": 1,
-        "urls": [
-          "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html"
-        ]
-      },
-      "La Vanguardia": {
-        "articulos": 1,
-        "urls": [
-          "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 5,
-      "total_medios": 4
-    },
-    "tags_noticias": [
-      "Crisis Ucrania",
-      "Drones",
-      "Guerra en Ucrania.",
-      "Guerra Ucrania",
-      "Internacional",
-      "Moscú",
-      "Rusia",
-      "Ucrania",
-      "Vladimir Putin",
-      "Volodímir Zelenski"
-    ],
-    "ids_noticias": [
-      "GcGPEL",
-      "9wSadI",
-      "uoZlgM",
-      "nrxMTJ",
-      "Jf12AM"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "internacional",
-      "news_id": "GcGPEL",
-      "news_title": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles y corta el tráfico ferroviario",
-      "news_url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles-y-corta-el-trafico-ferroviario/"
-    },
-    "id": "96b09e338bbb9b1fcfbd09a392614a41",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A9BiTWmtS-lMYwrdyDkaztW'}}",
-      "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/12/20/6b280409690fc.jpeg",
-      "fecha_intento": "2026-12-21T07:45:27.725970+00:00"
-    }
-  },
-  {
-    "tema": "Alemania abre la puerta a estudiar la ilegalización de la ultraderechista AfD",
-    "fecha_analisis": "2026-12-21T08:26:15.332721",
-    "secciones": {
-      "contexto": "La Alternativa para Alemania (AfD), fundada en 2013 como un partido crítico de las políticas de rescate financiero de la zona euro, ha evolucionado hacia una fuerza política de ultraderecha cuya agenda se centra en la oposición a la inmigración y en la crítica a los partidos tradicionales. En los últimos años ha experimentado un crecimiento electoral significativo, llegando a obtener representación en varios parlamentos regionales y, en diciembre de 2026, a formar su primer gobierno regional en Sajonia‑Anhalt. Este avance ha reavivado el debate sobre la posible prohibición del partido, una medida que, desde la posguerra, solo se había contemplado en casos de extrema gravedad. La discusión se ha trasladado al ámbito institucional del Bundesrat, la cámara alta del Parlamento alemán, donde diez estados federados han impulsado una iniciativa para crear un grupo de trabajo que estudie la viabilidad jurídica de ilegalizar al AfD.",
-      "desarrollo": "El viernes 18 de diciembre de 2026 el Bundesrat aprobó la iniciativa presentada por diez estados –Hamburgo, Baden‑Württemberg, Berlín, Bremen, Mecklemburgo‑Antepomerania, Baja Sajonia, Renania del Norte‑Westfalia, Renania‑Palatinado, Sarre y Schleswig‑Holstein– que propone la constitución de un comité de expertos. El objetivo del grupo es analizar, con la participación de constitucionalistas y servicios de inteligencia, la posibilidad de iniciar un procedimiento de ilegalización del AfD ante el Tribunal Constitucional Federal, así como evaluar la exclusión del partido de la financiación pública y de los derechos laborales de sus representantes. La votación resultó en 12 votos a favor, dos abstenciones y dos votos en contra, emitidos por Baviera y por Sajonia‑Anhalt, este último gobernado recientemente por la propia AfD. El comité deberá presentar sus conclusiones antes del 1 de noviembre de 2027, fecha límite establecida para determinar la posible inconstitucionalidad del partido.\n\nLa iniciativa surge en un contexto de creciente preocupación por la presencia de la ultraderecha en el poder regional y su potencial expansión a nivel nacional. La obtención del gobierno en Sajonia‑Anhalt marcó la primera vez desde el final de la Segunda Guerra Mundial que un partido de extrema derecha accedía a la dirección de un estado federado, lo que intensificó los temores sobre la normalización de discursos radicales y la posible erosión de los principios democráticos consagrados en la Ley Fundamental. Los defensores de la medida argumentan que el AfD ha incurrido en conductas que podrían constituir una amenaza para la democracia, mientras que los opositores sostienen que la prohibición vulneraría la libertad de asociación y el pluralismo político.",
-      "cronologia": "- 2013: Fundación del AfD como partido euroescéptico.  \n- 2015‑2020: Reorientación del programa hacia la ultraderecha y la oposición a la inmigración.  \n- 2022‑2025: Incremento sostenido de la representación del AfD en parlamentos regionales y federales.  \n- 8 de diciembre de 2026: Anuncio de la iniciativa de diez estados para crear un grupo de trabajo sobre la ilegalización del AfD, coincidiendo con la victoria del partido en las elecciones regionales de Sajonia‑Anhalt.  \n- 18 de diciembre de 2026: Aprobación en el Bundesrat de la resolución con 12 votos a favor, dos abstenciones y dos en contra; se establece el mandato del comité de expertos y la fecha límite del 1 de noviembre de 2027 para la entrega de conclusiones.",
-      "situacion_actual": "Tras la votación del Bundesrat, el proceso se encuentra en la fase de constitución del grupo de trabajo. Los estados que apoyaron la iniciativa han comenzado a designar a los expertos constitucionalistas y a los representantes de los servicios de inteligencia que integrarán el comité. El gobierno federal, aunque no forma parte directa del Bundesrat, colaborará en la coordinación del estudio y en la posible presentación de una denuncia ante el Tribunal Constitucional, en caso de que el informe final indique que el AfD vulnera la Constitución. Mientras tanto, el AfD mantiene su presencia en el Bundestag y en varios parlamentos estatales, y continúa su campaña electoral con la intención de ampliar su influencia a nivel nacional.",
-      "perspectivas_informativas": "El comité de expertos tiene un plazo de aproximadamente 22 meses para elaborar su informe, lo que implica un proceso de análisis jurídico exhaustivo y la recopilación de evidencia sobre posibles actos o discursos que puedan ser considerados inconstitucionales. Si el informe concluye que existen fundamentos suficientes, el siguiente paso sería presentar una solicitud de prohibición ante el Tribunal Constitucional Federal, cuya decisión final podría tardar varios meses o años en resolverse. La posible exclusión del AfD de la financiación pública también está contemplada como medida intermedia, lo que podría afectar la capacidad operativa del partido mientras se decide su futuro jurídico. Los actores políticos y la opinión pública seguirán observando de cerca el desarrollo del proceso, ya que cualquier decisión tendrá repercusiones significativas en el panorama democrático alemán.",
-      "cuestiones_pendientes": "- Determinación precisa de los criterios que el comité empleará para evaluar la inconstitucionalidad del AfD, particularmente en relación con la libertad de expresión y asociación frente a posibles incitaciones al odio.  \n- Identificación de los mecanismos de financiación pública que podrían ser suspendidos y el impacto de dicha medida en la operatividad del partido.  \n- Posibles reacciones de los estados que votaron en contra (Baviera y Sajonia‑Anhalt) y de otros actores federales que podrían intentar bloquear o modificar el proceso.  \n- Evaluación de la probabilidad de que el Tribunal Constitucional acepte la solicitud de prohibición y, de ser así, el plazo estimado para una resolución.  \n- Análisis de las consecuencias políticas y sociales de una eventual ilegalización del AfD, incluyendo la posible fragmentación de la ultraderecha y la respuesta de sus votantes."
-    },
-    "medios": {
-      "El Diario": {
-        "articulos": 1,
-        "urls": [
-          "https://www.eldiario.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-ultraderechista-afd_1_13746330.html"
-        ]
-      },
-      "El Español": {
-        "articulos": 1,
-        "urls": [
-          "https://www.elespanol.com/mundo/europa/20261218/camara-alta-parlamento-aleman-aprueba-crear-grupo-trabajo-estudie-ilegalizar-ultras-afd/1003744500047_0.html"
-        ]
-      },
-      "El País": {
-        "articulos": 1,
-        "urls": [
-          "https://elpais.com/internacional/2026-12-19/alemania-frente-al-dilema-de-frenar-a-la-extrema-derecha-de-afd-ya-en-el-poder.html"
-        ]
-      },
-      "Público": {
-        "articulos": 1,
-        "urls": [
-          "https://www.publico.es/internacional/camara-alta-alemana-abre-puerta-examinar-posible-prohibicion-partido-ultra-afd.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 4,
-      "total_medios": 4
-    },
-    "tags_noticias": [
-      "Afd",
-      "AFD Alternativa para Alemania",
-      "Alemania",
-      "Berlín",
-      "CDU",
-      "Europa",
-      "Extrema derecha",
-      "Internacional",
-      "Partidos políticos",
-      "Ultraderecha"
-    ],
-    "ids_noticias": [
-      "ArzmZY",
-      "4EpwvA",
-      "dg5dAE",
-      "U2nU0p"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "internacional",
-      "news_id": "ArzmZY",
-      "news_title": "Alemania abre la puerta a estudiar la ilegalización de la ultraderechista AfD",
-      "news_url": "https://www.eldiario.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-ultraderechista-afd_1_13746330.html",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/alemania-abre-la-puerta-a-estudiar-la-ilegalizacion-de-la-ultraderechista-afd/"
-    },
-    "id": "9ab55961f79f3b2d308ad1787a5bb968",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AxaALXqYqH8hI1Be6KRkvjy'}}",
-      "imagen_url": "https://static.eldiario.es/clip/9f7c44ab-6e0b-4513-a8b0-0ce5aae581ac_16-9-discover-aspect-ratio_default_0_x1555y825.jpg",
-      "fecha_intento": "2026-12-21T07:45:18.920461+00:00"
-    }
-  },
-  {
-    "tema": "Trump eleva la presión sobre Cuba y el Gobierno de Díaz-Canel rechaza una intervención",
-    "fecha_analisis": "2026-12-21T08:25:12.836740",
-    "secciones": {
-      "contexto": "Las relaciones entre Estados Unidos y Cuba se encuentran en un momento de elevada tensión. El expresidente Donald Trump ha reiterado su intención de ejercer presión sobre La Habana, anunciando la posibilidad de una intervención militar y pronosticando que “algo muy dramático y positivo” ocurrirá en la isla en los próximos dos años. En paralelo, la administración estadounidense ha intensificado medidas económicas, como el bloqueo petrolero y sanciones que afectan a empresas chinas y rusas vinculadas al sector energético cubano. Ante estas acciones, el presidente cubano Miguel Díaz‑Canel ha rechazado cualquier fundamento militar o de seguridad que justifique una invasión, calificándola de “crimen de lesa humanidad”.",
-      "desarrollo": "Donald Trump, durante la rueda de prensa de clausura de la cumbre del G20 en Miami, describió a Cuba como un “Estado fallido” y afirmó que en los próximos dos años ocurrirá un hecho “muy positivo” para el pueblo cubano. En declaraciones posteriores en su residencia de Mar‑a‑Lago, reiteró que algo “muy dramático” sucederá antes de ese plazo y que funcionarios cubanos “no tendrán más opción que caer”. Estas declaraciones se acompañan de reportes de la cadena CNN que citan a funcionarios actuales y a un exfuncionario de la administración estadounidense, indicando que el Pentágono está organizando a su ejército al más alto nivel para evaluar una posible operación militar contra la isla, incluyendo la posible utilización de fuerzas especiales.  \n\nEl presidente cubano, en el discurso de clausura de la Asamblea Nacional del Poder Popular, sostuvo que EE. UU. no posee “ningún fundamento de tipo militar, de seguridad o de cualquier índole” que justifique una intervención, y advirtió que cualquier acción de ese tipo sería ilegal y constituiría un crimen de lesa humanidad. Díaz‑Canel también subrayó que Cuba no representa una amenaza para ningún país.  \n\nEn el plano económico, Washington ha incrementado la presión mediante un bloqueo petrolero y la interrupción de suministros provenientes de Venezuela, lo que ha agravado la crisis de abastecimiento en la isla. Además, se han impuesto sanciones a empresas chinas (Albus y Sumai) y a la Empresa Petrolera de Occidente, acusadas de facilitar la importación de paneles solares y la participación rusa en el sector energético cubano. El diario oficial Granma denunció estas medidas como una “coerción” que afecta la capacidad de Cuba para sortear el bloqueo.  \n\nA nivel diplomático, se menciona que Estados Unidos ha mantenido conversaciones discretas con miembros del Ejecutivo cubano, entre ellos el nieto de Raúl Castro, Ral Guillermo Rodríguez Castro, aunque los contenidos de dichos diálogos no se detallan en los informes disponibles.",
-      "cronologia": "- Octubre del año anterior: Trump había planteado por primera vez la posibilidad de una intervención militar contra Cuba (mención en los artículos, sin detalle).  \n- Martes (fecha no especificada) durante la cumbre del G20 en Miami: Trump declara que algo “muy positivo” ocurrirá en Cuba en los próximos dos años.  \n- Viernes (19 de diciembre de 2026) en Mar‑a‑Lago: Trump afirma que un hecho “muy dramático” sucederá antes de los dos años y que funcionarios cubanos “no tendrán más opción que caer”.  \n- Sábado (19 de diciembre de 2026) en la Asamblea Nacional cubana: Díaz‑Canel rechaza cualquier fundamento militar para una intervención y califica cualquier acción como crimen de lesa humanidad.  \n- La misma fecha: CNN publica que el Pentágono revisa planes de una eventual operación, con participación de altos mandos del Departamento de Defensa y del Comando Sur.  \n- Sábado (19 de diciembre de 2026): Granma informa sobre las sanciones estadounidenses a empresas chinas y rusas vinculadas al sector energético cubano.",
-      "situacion_actual": "En la actualidad, la administración de Trump mantiene una postura de presión intensificada, combinando retórica beligerante con la organización de posibles operaciones militares a nivel de alto mando del Pentágono. Simultáneamente, EE. UU. ha impuesto sanciones que impactan a empresas extranjeras que suministran energía a Cuba, exacerbando la escasez de recursos en la isla. El gobierno cubano, por su parte, niega la existencia de cualquier amenaza que justifique una intervención y denuncia las sanciones como actos de coerción. No se ha reportado ninguna movilización militar concreta ni una respuesta oficial de organismos internacionales.",
-      "perspectivas_informativas": "Los informes indican que la planificación militar estadounidense está en una fase de evaluación, pero no se ha confirmado la existencia de una orden de ejecución. La falta de declaraciones oficiales por parte del Departamento de Defensa deja abierta la posibilidad de que los planes sean preliminares o de disuasión. Por otro lado, la presión económica mediante sanciones a terceros países sugiere una estrategia de aislamiento que podría intensificarse si la retórica de Trump se traduce en acciones concretas. La respuesta cubana se mantiene en la esfera diplomática y legal, con la denuncia de posibles crímenes de lesa humanidad y la búsqueda de alternativas energéticas, como la importación de paneles solares.",
-      "cuestiones_pendientes": "- Verificación de la existencia y alcance de los supuestos planes militares del Pentágono: ¿se trata de una preparación operativa o de una simulación de contingencia?  \n- Reacción de la comunidad internacional, en particular de organismos como la ONU o la OEA, ante la amenaza de una intervención y las sanciones económicas.  \n- Impacto real de las sanciones a empresas chinas y rusas en la capacidad energética de Cuba y en la vida cotidiana de la población.  \n- Evolución de los contactos discretos entre funcionarios estadounidenses y cubanos, y si pueden conducir a una desescalada o a una mayor confrontación.  \n- Posibles respuestas de aliados de EE. UU., como Rusia o China, frente a la presión sobre Cuba y a la eventualidad de una intervención militar."
-    },
-    "medios": {
-      "El Español": {
-        "articulos": 1,
-        "urls": [
-          "https://www.elespanol.com/mundo/america/eeuu/20261219/trump-vuelve-senalar-gobierno-cubano-apunta-trascendental-sucedera-anos/1003744500803_0.html"
-        ]
-      },
-      "El Mundo": {
-        "articulos": 1,
-        "urls": [
-          "https://www.elmundo.es/internacional/2026/12/19/6b26beb6e85ecebe6b8b45ad.html"
-        ]
-      },
-      "La Razón": {
-        "articulos": 1,
-        "urls": [
-          "https://www.larazon.es/internacional/donald-trump-presiona-cuba-planes-intervencion_202612196b26cf0e187d0d4959bb9d35.html"
-        ]
-      },
-      "La Vanguardia": {
-        "articulos": 1,
-        "urls": [
-          "https://www.lavanguardia.com/internacional/20261219/11712940/cuba-responde-trump-dice-fundamento-militar-seguridad-invasion.html"
-        ]
-      },
-      "Público": {
-        "articulos": 1,
-        "urls": [
-          "https://www.publico.es/internacional/eeuu/trump-asegura-dramatico-ocurrira-cuba-proximos-dos-anos.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 5,
-      "total_medios": 5
-    },
-    "tags_noticias": [
-      "América",
-      "Cuba",
-      "Donald Trump",
-      "Estados Unidos",
-      "Estados Unidos (EEUU)",
-      "Latino América",
-      "Seguridad"
-    ],
-    "ids_noticias": [
-      "ZpI37n",
-      "2iFwvz",
-      "9eGTuL",
-      "y5E6PD",
-      "dGdt83"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "internacional",
-      "news_id": "ZpI37n",
-      "news_title": "Trump eleva la presión sobre Cuba y el Gobierno de Díaz-Canel rechaza una intervención",
-      "news_url": "https://www.lavanguardia.com/internacional/20261219/11712940/cuba-responde-trump-dice-fundamento-militar-seguridad-invasion.html",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/trump-eleva-la-presion-sobre-cuba-y-el-gobierno-de-diaz-canel-rechaza-una-intervencion/"
-    },
-    "id": "0d635edd7c01c512724039e06c27d710",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'AgouYiqDTileK19Q0pWlsh8'}}",
-      "imagen_url": "https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/19/6b26e29132355.r_d.1606-1184-3842.jpeg",
-      "fecha_intento": "2026-12-21T07:45:10.728736+00:00"
-    }
-  },
-  {
-    "tema": "La inteligencia de EE UU atribuye a Rusia las explosiones en una fábrica de municiones en Serbia",
-    "fecha_analisis": "2026-12-21T08:24:10.161432",
-    "secciones": {
-      "contexto": "Los servicios de inteligencia de Estados Unidos han concluido que la agencia de espionaje militar rusa, el GRU, estuvo detrás de las explosiones que el 12 de diciembre destruyeron la fábrica de municiones Prva Iskra, ubicada en la localidad de Baric, Serbia. La fábrica era uno de los mayores productores de TNT de Europa. Serbia, a pesar de sus vínculos históricos con Moscú, había suministrado material militar a Ucrania de forma indirecta a través de intermediarios europeos, lo que según los informes es percibido por Rusia como una “puñalada por la espalda”. El país atraviesa un momento de transición política tras la derrota histórica del partido de Aleksandar Vučić frente a un movimiento estudiantil, lo que agrava la inestabilidad interna.",
-      "desarrollo": "El 12 de diciembre se produjeron potentes detonaciones en la instalación de Prva Iskra que arrasaron la fábrica y causaron un elevado número de víctimas y daños colaterales. Según distintas fuentes citadas, el saldo mortal oscila entre 14 y 16 personas fallecidas y alrededor de 1 700 heridos. Los efectos de la explosión se extendieron a la zona residencial: la emisora británica BBC, citada por medios serbios, calculó que más de 2 000 edificios quedaron dañados en un radio de dos kilómetros, mientras que más de 100 estructuras resultaron totalmente destruidas a menos de 375 metros del epicentro.  \n\nTras el suceso, las autoridades serbias no descartaron la posibilidad de un sabotaje, aunque no presentaron pruebas concluyentes que identificaran a los responsables. En paralelo, funcionarios estadounidenses, citados por The New York Times y por la agencia EFE, informaron que la inteligencia de EE. UU. había atribuido la autoría a la GRU, basándose en análisis que no fueron detallados públicamente. La información se difundió a través de declaraciones anónimas de funcionarios y de un responsable de inteligencia aliado cercano a la investigación.  \n\nEl hallazgo de la supuesta implicación rusa sitúa este episodio entre los actos de sabotaje más graves atribuidos a Moscú en territorio europeo desde el inicio de la invasión a Ucrania. La atribución, de confirmarse, implicaría una escalada de acciones encubiertas en la región y podría afectar las relaciones bilaterales entre Serbia y Rusia, así como la percepción internacional sobre la seguridad en los países balcánicos.",
-      "cronologia": "- 12 de diciembre: Explosiones en la fábrica Prva Iskra, Baric, Serbia.  \n- Inmediatamente después: Declaraciones de autoridades serbias que no descartan sabotaje; inicio de la evaluación de daños y de la atención a los heridos.  \n- Días posteriores: Medios internacionales informan sobre el número de muertos, heridos y la magnitud de los daños estructurales.  \n- Posteriormente (fecha no especificada en los artículos): Funcionarios de inteligencia de EE. UU. concluyen que el GRU fue responsable, información publicada por The New York Times y citada por EFE.",
-      "situacion_actual": "Las investigaciones en Serbia continúan sin una conclusión oficial sobre la autoría del ataque. Las autoridades locales siguen evaluando los daños y atendiendo a las víctimas, mientras que la comunidad internacional observa la acusación de EE. UU. contra Rusia. Hasta el momento, el gobierno ruso no ha emitido una respuesta oficial a la acusación estadounidense. La tensión política interna en Serbia persiste, enmarcada en la reciente derrota electoral del partido de Vučić y el ascenso de movimientos estudiantiles.",
-      "perspectivas_informativas": "Los próximos pasos incluyen la posible publicación de evidencia que respalde la conclusión de la inteligencia estadounidense, así como la respuesta oficial de Moscú. La confirmación de la participación rusa podría desencadenar medidas diplomáticas o de seguridad por parte de la OTAN y la Unión Europea, dado el carácter estratégico de la región balcánica. Asimismo, el caso podría influir en la política interna serbia, afectando la percepción pública sobre la alineación del país entre Oriente y Occidente.",
-      "cuestiones_pendientes": "- Verificación independiente de la evidencia que vincula al GRU con las explosiones.  \n- Declaración oficial del gobierno ruso respecto a la acusación.  \n- Determinación de la motivación exacta detrás del presunto sabotaje.  \n- Impacto del episodio en la política interna serbia y en sus relaciones exteriores, particularmente con la UE, la OTAN y Rusia.  \n- Evaluación de posibles medidas de seguridad y prevención de futuros ataques en instalaciones estratégicas de la región."
-    },
-    "medios": {
-      "El Español": {
-        "articulos": 1,
-        "urls": [
-          "https://www.elespanol.com/mundo/america/eeuu/20261219/servicios-inteligencia-eeuu-consideran-rusia-detras-explosion-fabrica-armas-serbia/1003744501136_0.html"
-        ]
-      },
-      "La Razón": {
-        "articulos": 1,
-        "urls": [
-          "https://www.larazon.es/internacional/concluye-que-inteligencia-rusa-estuvo-explosiones-serbia-segun-nyt_202612196b26eeaea7447d0a78c6465f.html"
-        ]
-      },
-      "La Vanguardia": {
-        "articulos": 1,
-        "urls": [
-          "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 3,
-      "total_medios": 3
-    },
-    "tags_noticias": [
-      "Estados Unidos",
-      "Rusia",
-      "Serbia"
-    ],
-    "ids_noticias": [
-      "y92KZe",
-      "WFomON",
-      "YkhhM5"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "internacional",
-      "news_id": "y92KZe",
-      "news_title": "La inteligencia de EE UU atribuye a Rusia las explosiones en una fábrica de municiones en Serbia",
-      "news_url": "https://www.elespanol.com/mundo/america/eeuu/20261219/servicios-inteligencia-eeuu-consideran-rusia-detras-explosion-fabrica-armas-serbia/1003744501136_0.html",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/la-inteligencia-de-ee-uu-atribuye-a-rusia-las-explosiones-en-una-fabrica-de-municiones-en-serbia/"
-    },
-    "id": "f14f05793648c64d89115dd81c1a13ff",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'A8erRHTswfbsnA6EcM1yuMq'}}",
-      "imagen_url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11428702.jpg?p=w:1706/h:960&h=-k6iYzGg",
-      "fecha_intento": "2026-12-21T07:45:01.307557+00:00"
-    }
-  },
-  {
-    "tema": "El fenómeno de El Niño deja al menos 85 muertos y más de 300.000 afectados en Ecuador",
-    "fecha_analisis": "2026-12-21T08:23:07.699953",
-    "secciones": {
-      "contexto": "El fenómeno climático de El Niño, caracterizado por un calentamiento anómalo de las aguas del Pacífico, ha generado intensas lluvias en la costa y la sierra de Ecuador desde finales de agosto de 2024. Ante la magnitud de las precipitaciones, el gobierno nacional activó una alerta roja el 29 de agosto, movilizando a la Secretaría Nacional de Gestión de Riesgos (SNGR) y a los gobiernos locales para la prevención y respuesta ante inundaciones y deslizamientos.",
-      "desarrollo": "Desde la declaración de la alerta roja, las lluvias asociadas al fenómeno de El Niño han provocado un amplio abanico de daños materiales y humanos. Según el balance más reciente de la SNGR, el número de fallecidos asciende a al menos 85 personas, mientras que cuatro individuos continúan desaparecidos (tres en la provincia de Manabí y uno en Guayas). El total de personas afectadas supera los 307 mil, de las cuales 150 009 se encuentran damnificadas, es decir, han perdido sus medios de subsistencia o sus viviendas. En cuanto a la infraestructura habitacional, 79 315 viviendas han sufrido daños de diversa magnitud y 311 han sido destruidas por los aluviones y deslizamientos. Los efectos se extienden también a la red de transporte y servicios públicos: carreteras y puentes han quedado inutilizados, y varios centros educativos y sanitarios presentan daños que limitan su funcionamiento. Además, se reporta la afectación de miles de hectáreas de cultivos y áreas agrícolas, lo que agrava la situación de vulnerabilidad de comunidades rurales.",
-      "cronologia": "- 29 de agosto 2024: Declaración de alerta roja a nivel nacional por parte de la SNGR ante la intensificación de las lluvias.\n- Desde el 29 de agosto hasta la fecha del informe: Registro de al menos 85 fallecimientos, 4 desaparecidos, 307 746 personas afectadas y 150 009 damnificadas.\n- Durante el mismo periodo: Daños a 79 315 viviendas, destrucción de 311 viviendas, y afectación de infraestructura vial, educativa, sanitaria y agrícola.",
-      "situacion_actual": "El recuento oficial indica que la emergencia persiste, con cientos de familias desplazadas y sin acceso a servicios básicos. Los equipos de respuesta continúan trabajando en la evacuación de zonas de alto riesgo, la reparación de vías de acceso y la provisión de albergues temporales. La SNGR mantiene la alerta en estado de alta prioridad, mientras se evalúan los recursos necesarios para la reconstrucción de viviendas y la rehabilitación de la infraestructura dañada.",
-      "perspectivas_informativas": "Los próximos informes de la SNGR y de los gobiernos provinciales se centrarán en la cuantificación detallada de los daños agrícolas y en la estimación de los costos de reconstrucción. Se espera la publicación de planes de asistencia humanitaria y de financiamiento, tanto a nivel nacional como mediante organismos internacionales, para atender a la población damnificada y restablecer los servicios esenciales. Asimismo, se anticipa la revisión de los protocolos de gestión de riesgos ante fenómenos climáticos extremos, con miras a mejorar la capacidad de respuesta ante futuras manifestaciones de El Niño.",
-      "cuestiones_pendientes": "- Verificación definitiva del número de desaparecidos y la localización de los mismos.\n- Detalle preciso de la extensión de los daños a cultivos y áreas agrícolas, y su impacto en la seguridad alimentaria.\n- Cronograma y fuentes de financiamiento para la reconstrucción de viviendas y la reparación de infraestructura crítica.\n- Evaluación de la efectividad de las medidas de prevención y alerta temprana implementadas antes y durante el evento."
-    },
-    "medios": {
-      "20 Minutos": {
-        "articulos": 1,
-        "urls": [
-          "https://www.20minutos.es/internacional/fenomeno-nino-deja-menos-46-muertos-mas-178-000-afectados-ecuador-desde-agosto_7070639_0.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 1,
-      "total_medios": 1
-    },
-    "tags_noticias": [
-      "Ecuador",
-      "El niño"
-    ],
-    "ids_noticias": [
-      "mt1Wt5"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "internacional",
-      "news_id": "mt1Wt5",
-      "news_title": "El fenómeno de El Niño deja al menos 85 muertos y más de 300.000 afectados en Ecuador",
-      "news_url": "https://www.20minutos.es/internacional/fenomeno-nino-deja-menos-46-muertos-mas-178-000-afectados-ecuador-desde-agosto_7070639_0.html",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/el-fenomeno-de-el-nino-deja-al-menos-85-muertos-y-mas-de-300-000-afectados-en-ecuador/"
-    },
-    "id": "f947752415aa8f9eb76081664da8d253",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'APLy6selwF0MZQtmyS4Qmmo'}}",
-      "imagen_url": "https://imagenes.20minutos.es/files/image_640_360/uploads/imagenes/2026/12/07/6b1700633b0e44-90807213.jpeg",
-      "fecha_intento": "2026-12-21T07:44:51.510187+00:00"
-    }
-  },
-  {
-    "tema": "Delcy Rodríguez excluye a Machado y González de un indulto masivo mientras EE UU le reconoce inmunidad",
-    "fecha_analisis": "2026-12-21T08:22:05.846903",
-    "secciones": {
-      "contexto": "Delcy Rodríguez, presidenta encargada de Venezuela, ha sido protagonista de una serie de decisiones y reacciones internacionales en diciembre de 2026. En el marco de un indulto masivo anunciado por el gobierno venezolano, la lista oficial de 1.007 beneficiarios publicada en la Gaceta Oficial excluyó a dos figuras opositoras de gran relevancia: María Corina Machado, líder democrática, y Edmundo González Urrutia, candidato ganador de las presidenciales de 2024. Paralelamente, un juez federal de Miami desestimó las demandas presentadas contra Rodríguez por presuntos delitos de tortura y secuestro, al reconocer su inmunidad judicial mientras permanezca en el cargo, decisión vinculada al reconocimiento de inmunidad por parte del gobierno de Estados Unidos bajo la administración de Donald Trump. En Europa, el Partido Popular (PP) español solicitó al presidente interino Pedro Sánchez que se oponga al levantamiento de sanciones de la Unión Europea contra Rodríguez, condicionando su postura a la liberación de los presos políticos venezolanos. El líder del PP, Alberto Núñez Feijóo, reiteró su compromiso de presionar por elecciones libres en Venezuela, tras la petición de Rodríguez al futuro gobierno español de proteger los intereses del país y sus inversiones.",
-      "desarrollo": "El proceso de indulto, anunciado como una medida excepcional, incluyó a más de mil personas, pero la exclusión deliberada de Machado y González evidenció una continuidad de la persecución política contra dirigentes opositores. Machado había sido impedida de registrarse como candidata en las elecciones presidenciales, mientras que González había sido forzado al exilio en España bajo amenazas y campañas de “se busca”. La omisión de sus nombres, junto a la de otros líderes como Leopoldo López, Julio Borges y Juan Requesens, fue señalada por fuentes opositoras como un intento de aliviar temporalmente la presión interna sin abordar los casos pendientes.\n\nEn el ámbito judicial estadounidense, la inmunidad reconocida a Rodríguez se tradujo en la desestimación de una demanda que la acusaba, junto al expresidente Nicolás Maduro, de torturas, secuestros y otros delitos. El juez federal de Miami basó su decisión en la premisa de que la inmunidad judicial se mantiene mientras Rodríguez ocupe el cargo, lo que impide que los tribunales estadounidenses continúen con el proceso contra ella. Esta medida fue comunicada en documentos judiciales y refleja la política exterior de la administración Trump respecto a la protección de funcionarios extranjeros en ejercicio.\n\nEn Europa, el PP español, a través de un comunicado, instó a Pedro Sánchez a oponerse expresamente al levantamiento de sanciones contra Rodríguez en la próxima votación del Consejo de Asuntos Exteriores de la UE. El partido vinculó su posición a la exigencia de la liberación inmediata e incondicional de más de 300 presos políticos en Venezuela, argumentando que la ausencia de tal condición vulneraría la credibilidad de la política europea frente al régimen venezolano. El gobierno en funciones, sin embargo, sostuvo que la legislación nacional no le permite intervenir directamente en la decisión del Consejo Europeo.\n\nAlberto Núñez Feijóo, líder del PP y ganador de las elecciones de noviembre, reiteró en un discurso durante la cena de Navidad del partido que la meta del PP es lograr elecciones libres y democráticas en Venezuela, y que no cesará en su empeño hasta alcanzarlas. Sus declaraciones surgieron después de que Rodríguez enviara una carta al futuro gobierno español solicitando que se “representen y defiendan los intereses del pueblo que la eligió” y que no se pongan en riesgo las inversiones venezolanas. Feijóo vinculó la postura española a la defensa de la democracia y la libertad, sin especificar acciones concretas.",
-      "cronologia": "- 19 de diciembre de 2026: Publicación en la Gaceta Oficial de la lista de 1 007 indultados, con exclusión de María Corina Machado y Edmundo González Urrutia.  \n- 19 de diciembre de 2026 (19:01‑19:43): Juez federal de Miami desestima demandas contra Delcy Rodríguez, reconociendo su inmunidad judicial mientras permanezca en el cargo.  \n- 20 de diciembre de 2026: El PP español contacta a Pedro Sánchez, solicitando que se oponga al levantamiento de sanciones europeas contra Rodríguez, condicionando la posición a la liberación de presos políticos.  \n- 21 de diciembre de 2026: Alberto Núñez Feijóo declara que el PP no cesará en su esfuerzo por lograr elecciones libres en Venezuela, tras la carta de Rodríguez al futuro gobierno español.",
-      "situacion_actual": "Delcy Rodríguez mantiene su inmunidad judicial en EE UU, lo que impide la continuación de procesos legales contra ella en ese país. La lista de indultados sigue vigente, sin incluir a los principales líderes opositores señalados. En la UE, la votación del Consejo de Asuntos Exteriores sobre el levantamiento de sanciones está pendiente, con la posición del gobierno español bajo presión tanto del PP como de sectores que exigen la liberación de presos políticos. En España, el PP ha reiterado su postura crítica y ha anunciado su intención de seguir presionando por la democratización de Venezuela, mientras el gobierno en funciones mantiene su postura de no interferir directamente en la decisión del Consejo.",
-      "perspectivas_informativas": "La evolución de la situación dependerá de varios factores interrelacionados. En EE UU, cualquier cambio en la administración o en la interpretación de la inmunidad podría reabrir los casos contra Rodríguez y otros funcionarios venezolanos. En la UE, la decisión del Consejo de Asuntos Exteriores sobre las sanciones será influida por la presión de los partidos europeos, especialmente del PP, y por la respuesta del gobierno venezolano respecto a los presos políticos. En España, la postura de Pedro Sánchez frente al PP y la opinión pública podría determinar la alineación del país en la votación europea y en futuras iniciativas diplomáticas con Venezuela. La continuidad del proceso de indultos y la posible inclusión de los opositores excluidos también podrían generar nuevas tensiones internas y externas.",
-      "cuestiones_pendientes": "- ¿Se mantendrá la inmunidad de Delcy Rodríguez en EE UU en caso de un cambio de gobierno o de una nueva interpretación jurídica?  \n- ¿Cuál será la posición definitiva del gobierno español en la votación del Consejo de Asuntos Exteriores respecto al levantamiento de sanciones contra Rodríguez?  \n- ¿Se producirán nuevas acciones legales o diplomáticas para incluir a María Corina Machado y Edmundo González Urrutia en el indulto o para abordar sus casos pendientes?  \n- ¿Qué medidas concretas adoptará la UE o sus Estados miembros para garantizar la liberación de los presos políticos venezolanos antes de modificar el régimen sancionatorio?  \n- ¿Cómo influirá la presión del PP y de otros actores políticos españoles en la política exterior de España hacia Venezuela en el corto y mediano plazo?"
-    },
-    "medios": {
-      "El Mundo": {
-        "articulos": 1,
-        "urls": [
-          "https://www.elmundo.es/internacional/2026/12/19/6b26a00ce85ece334b8b459e.html?intcmp=masnoticiasportada"
-        ]
-      },
-      "La Razón": {
-        "articulos": 2,
-        "urls": [
-          "https://www.larazon.es/espana/exige-sanchez-que-oponga-levantar-sanciones-europeas-delcy-rodriguez_202612116b1bffcea2718e0ca31fb20c.html",
-          "https://www.larazon.es/espana/feijoo-afirma-que-parara-conseguir-que-haya-elecciones-libres-venezuela_202612156b21b180240ec7200c5ab56c.html"
-        ]
-      },
-      "Público": {
-        "articulos": 1,
-        "urls": [
-          "https://www.publico.es/internacional/america-latina/eeuu-reconoce-inmunidad-judicial-delcy-rodriguez-permanezca-cargo.html"
-        ]
-      }
-    },
-    "estadisticas": {
-      "total_articulos": 4,
-      "total_medios": 3
-    },
-    "tags_noticias": [
-      "Alberto Núñez Feijóo",
-      "Delcy Rodríguez",
-      "Torturas",
-      "Venezuela"
-    ],
-    "ids_noticias": [
-      "lGnkyT",
-      "ZByGTQ",
-      "Lfkdd7",
-      "2E9fD7"
-    ],
-    "newsletter": {
-      "archivo_html": "Newsletters/data/2026-12-21-08-06.html",
-      "fecha_newsletter": "2026-12-21-08-06",
-      "titulo_newsletter": "NOTICIAS DIARIAS — El Panoramax",
-      "section": "internacional",
-      "news_id": "lGnkyT",
-      "news_title": "Delcy Rodríguez excluye a Machado y González de un indulto masivo mientras EE UU le reconoce inmunidad",
-      "news_url": "https://www.elmundo.es/internacional/2026/12/19/6b26a00ce85ece334b8b459e.html?intcmp=masnoticiasportada",
-      "elpanoramax_url": "https://elpanoramax.com/analisis/delcy-rodriguez-excluye-a-machado-y-gonzalez-de-un-indulto-masivo-mientras-ee-uu-le-reconoce-inmunidad/"
-    },
-    "id": "ca017f825a15fa68db3558ac6a0f26a7",
-    "instagram": {
-      "estado": "error",
-      "error": "Error Instagram API HTTP 403: {'error': {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.', 'error_user_title': 'se ha bloqueado la acción', 'fbtrace_id': 'Af3SVL0lfw2YuhJ5KAcffhz'}}",
-      "imagen_url": "https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976939954030.jpg",
-      "fecha_intento": "2026-12-21T07:44:42.078326+00:00"
-    }
   }
 ]
