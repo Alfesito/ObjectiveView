@@ -234,8 +234,22 @@ else:
         if st.session_state[clave_checkbox]:
             noticias_seleccionadas.append(noticia)
 
+    medios_seleccionados = sorted(
+        {
+            noticia.get("newspaper", "").strip()
+            for noticia in noticias_seleccionadas
+            if isinstance(noticia, dict)
+            and isinstance(noticia.get("newspaper"), str)
+            and noticia.get("newspaper", "").strip()
+        }
+    )
     if len(noticias_seleccionadas) > 30:
         st.warning("Puedes seleccionar como máximo 30 noticias para el análisis.")
+    if noticias_seleccionadas and len(medios_seleccionados) < 2:
+        st.warning(
+            "Se necesitan noticias de al menos 2 periódicos distintos para generar un análisis comparativo. "
+            f"Se ha detectado {len(medios_seleccionados)} periódico."
+        )
     if noticias_por_tags and noticias_por_titulo:
         coincidencias_adicionales = sum(
             indices_por_identidad[id(noticia)] not in indices_por_tags
@@ -268,6 +282,7 @@ with col_btn2:
         disabled=(
             not (noticias_seleccionadas and titulo_tema)
             or len(noticias_seleccionadas) > 30
+            or len(medios_seleccionados) < 2
             or not configuracion_modelo["puede_generar_analisis"]
         ),
         use_container_width=True
@@ -276,7 +291,7 @@ with col_btn2:
 
 if analizar_btn:
     noticias_filtradas = noticias_seleccionadas
-    medios_unicos = len(set([n['newspaper'] for n in noticias_filtradas]))
+    medios_unicos = len(medios_seleccionados)
     st.info(
         f"📊 Analizando **{len(noticias_filtradas)}** noticias de "
         f"**{medios_unicos}** medios diferentes..."

@@ -59,6 +59,65 @@ class ProcesarNewsletterTests(unittest.TestCase):
         self.assertEqual(cambios2, 0)
         self.assertEqual(actualizado2, actualizado)
 
+    def test_ejecutar_descarta_item_con_un_solo_periodico(self):
+        html = """
+<html><head><title>Newsletter Test</title></head><body>
+<section>
+  <article class="card" data-section="espana" data-news-id="n1" data-news-title="Solo un medio" data-news-url="https://example.com/n1" data-source-ids="n1,a1">
+    <h2>Solo un medio</h2>
+  </article>
+  <article class="card" data-section="internacional" data-news-id="n2" data-news-title="Dos medios" data-news-url="https://example.com/n2" data-source-ids="n2,b1">
+    <h2>Dos medios</h2>
+  </article>
+</section>
+</body></html>
+"""
+        noticias = [
+            {"id": "n1", "title": "N1", "url": "u1", "newspaper": "A", "date": "2026-01-01", "tags": ["España"]},
+            {"id": "a1", "title": "A1", "url": "u2", "newspaper": "A", "date": "2026-01-01", "tags": ["España"]},
+            {"id": "n2", "title": "N2", "url": "u3", "newspaper": "B", "date": "2026-01-01", "tags": ["UE"]},
+            {"id": "b1", "title": "B1", "url": "u4", "newspaper": "C", "date": "2026-01-01", "tags": ["UE"]},
+        ]
+
+        guardados = []
+
+        def fake_generar(*args, **kwargs):
+            return {
+                "tema": "x",
+                "fecha_analisis": "2026-01-01T00:00:00",
+                "secciones": {},
+                "medios": {},
+                "estadisticas": {},
+            }
+
+        with patch.object(pn, "_leer_html", return_value=html), \
+             patch.object(pn, "_escribir_texto_atomico"), \
+             patch.object(pn, "cargar_noticias_toon", return_value=noticias), \
+             patch.object(pn, "cargar_tags", return_value=["España", "UE"]), \
+             patch.object(pn, "buscar_analisis_por_titulo", return_value=None), \
+             patch.object(pn, "generar_analisis_por_ids", side_effect=fake_generar) as gen, \
+             patch.object(pn, "guardar_analisis", side_effect=lambda a: (guardados.append(a) or ("añadido", len(guardados)))) as guardar, \
+             patch.object(pn, "eliminar_analisis_antiguos", return_value=0), \
+             patch.object(pn, "_git"), \
+             patch.object(pn.subprocess, "run") as run, \
+             patch.object(pn.time, "sleep"):
+            run.return_value.stdout = ""
+            run.return_value.returncode = 0
+            codigo = pn.ejecutar(
+                html_path="Newsletters/data/2026-12-14-13-28.html",
+                modelo="Openai GPT oss 120b",
+                hacer_push=False,
+                delay_seconds=0,
+                force=False,
+            )
+
+        self.assertEqual(codigo, 0)
+        # n2 (dos medios) se procesa; n1 (un solo periódico) se descarta.
+        self.assertEqual(gen.call_count, 1)
+        self.assertEqual(guardar.call_count, 1)
+        self.assertEqual(gen.call_args.kwargs["ids"], ["n2", "b1"])
+        self.assertEqual(guardados[0]["newsletter"]["news_id"], "n2")
+
     def test_ejecutar_genera_por_noticia_y_omite_existentes(self):
         noticias = [
             {"id": "n1", "title": "N1", "url": "u1", "newspaper": "A", "date": "2026-01-01", "tags": ["Política", "España", "Rumor"]},

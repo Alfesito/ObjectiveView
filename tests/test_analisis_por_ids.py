@@ -48,9 +48,11 @@ class AnalisisPorIdsTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "No se encontraron noticias para los IDs"):
             utils.seleccionar_noticias_por_ids(self.noticias, ["https://example.com/1"])
 
-    def test_seleccionar_noticias_por_ids_informa_ids_faltantes(self):
-        with self.assertRaisesRegex(ValueError, "n-99"):
-            utils.seleccionar_noticias_por_ids(self.noticias, ["n-1", "n-99"])
+    def test_seleccionar_noticias_por_ids_omite_ids_faltantes_con_aviso(self):
+        with patch("sys.stderr"):
+            seleccion = utils.seleccionar_noticias_por_ids(self.noticias, ["n-1", "n-99"])
+
+        self.assertEqual([n["id"] for n in seleccion], ["n-1"])
 
     def test_seleccionar_noticias_por_ids_respeta_limite(self):
         with self.assertRaisesRegex(ValueError, "máximo 2"):
@@ -96,7 +98,7 @@ class AnalisisPorIdsTests(unittest.TestCase):
             "src.analisis_por_ids.analizar", return_value=esperado
         ), patch("src.analisis_por_ids.guardar_analisis") as guardar:
             resultado = generar_analisis_por_ids(
-                ids=["n-1"],
+                ids=["n-1", "2"],
                 tema="Tema",
                 modelo="Gemini 3.8 Flash",
                 tags_permitidos=["Política"],

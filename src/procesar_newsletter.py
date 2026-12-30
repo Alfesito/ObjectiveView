@@ -389,6 +389,7 @@ def ejecutar(
     total = len(items_a_procesar)
     generados = 0
     omitidos = 0
+    descartados = 0
     llamadas_realizadas = 0
 
     for idx, item in enumerate(items_a_procesar, start=1):
@@ -411,6 +412,18 @@ def ejecutar(
         ids_validos, noticias_seleccionadas, tags_noticias = _seleccionar_y_etiquetar(
             ids, noticias, tags_permitidos=tags_permitidos
         )
+        medios_distintos = {
+            str(noticia.get("newspaper", "")).strip()
+            for noticia in noticias_seleccionadas
+            if isinstance(noticia, dict) and str(noticia.get("newspaper", "")).strip()
+        }
+        if len(medios_distintos) < 2:
+            descartados += 1
+            print(
+                f"4.{idx}/{total}) Descartada (menos de 2 periódicos distintos): {tema}"
+            )
+            continue
+
         print(f"4.{idx}/{total}) Generando análisis por noticia ({len(ids_validos)} refs): {tema}")
         analisis = generar_analisis_por_ids(
             ids=ids_validos,
@@ -440,7 +453,7 @@ def ejecutar(
 
     print(
         f"5) Resumen: detectadas={total}, generadas={generados}, omitidas={omitidos}, "
-        f"llamadas_modelo={llamadas_realizadas}"
+        f"descartadas={descartados}, llamadas_modelo={llamadas_realizadas}"
     )
 
     print("6) Eliminando análisis con más de 7 días...")

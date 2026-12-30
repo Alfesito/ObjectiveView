@@ -159,6 +159,30 @@ class ToonAnalysisTests(unittest.TestCase):
         )
         self.assertNotIn("metadata", guardado[0])
 
+    def test_analysis_rechaza_un_solo_periodico(self):
+        articles = [
+            {
+                "newspaper": "ABC",
+                "title": "Primera noticia",
+                "date": "2026-01-31T10:00:00",
+                "url": "https://example.com/abc",
+                "body": "Hechos confirmados.",
+            },
+            {
+                "newspaper": "ABC",
+                "title": "Segunda noticia",
+                "date": "2026-01-31T11:00:00",
+                "url": "https://example.com/abc2",
+                "body": "Más información confirmada.",
+            },
+        ]
+
+        with patch.object(gemini, "llamar_gemini_con_retry") as llamar:
+            with self.assertRaisesRegex(ValueError, "al menos 2 periódicos distintos"):
+                analizar("Gemini 3.8 Flash", articles, "Tema", ["accidente"])
+
+        llamar.assert_not_called()
+
     def test_saving_analyses_assigns_unique_ids(self):
         with tempfile.TemporaryDirectory() as directorio:
             archivo = Path(directorio) / "data" / "analisis_noticias.json"
@@ -226,13 +250,22 @@ class ToonAnalysisTests(unittest.TestCase):
         self.assertEqual(historico[0]["resumen"], "v2")
 
     def test_analysis_rejects_empty_response_without_a_second_model_call(self):
-        article = {
-            "newspaper": "ABC",
-            "title": "Noticia",
-            "date": "2026-01-31T10:00:00",
-            "url": "https://example.com/abc",
-            "body": "Hechos confirmados.",
-        }
+        articles = [
+            {
+                "newspaper": "ABC",
+                "title": "Noticia",
+                "date": "2026-01-31T10:00:00",
+                "url": "https://example.com/abc",
+                "body": "Hechos confirmados.",
+            },
+            {
+                "newspaper": "El Mundo",
+                "title": "Noticia 2",
+                "date": "2026-01-31T11:00:00",
+                "url": "https://example.com/mundo",
+                "body": "Más hechos.",
+            },
+        ]
 
         with patch.object(
             gemini,
@@ -240,18 +273,27 @@ class ToonAnalysisTests(unittest.TestCase):
             return_value=" \n ",
         ) as llamar:
             with self.assertRaisesRegex(ValueError, "respuesta del modelo está vacía"):
-                gemini.analizar([article], "Tema", [], "gemini-3.8-flash")
+                gemini.analizar(articles, "Tema", [], "gemini-3.8-flash")
 
         self.assertEqual(llamar.call_count, 1)
 
     def test_additional_context_is_included_in_model_context(self):
-        article = {
-            "newspaper": "ABC",
-            "title": "Noticia",
-            "date": "2026-01-31T10:00:00",
-            "url": "https://example.com/abc",
-            "body": "Hechos confirmados.",
-        }
+        articles = [
+            {
+                "newspaper": "ABC",
+                "title": "Noticia",
+                "date": "2026-01-31T10:00:00",
+                "url": "https://example.com/abc",
+                "body": "Hechos confirmados.",
+            },
+            {
+                "newspaper": "El Mundo",
+                "title": "Noticia 2",
+                "date": "2026-01-31T11:00:00",
+                "url": "https://example.com/mundo",
+                "body": "Más hechos.",
+            },
+        ]
         model_output = (
             "Contexto\nAntecedente.\nDesarrollo\nHechos.\n"
             "Cronología\nFecha.\nSituación actual\nAbierta.\n"
@@ -264,7 +306,7 @@ class ToonAnalysisTests(unittest.TestCase):
         ) as llamar:
             analizar(
                 "Gemini 3.8 Flash",
-                [article],
+                articles,
                 "Tema",
                 [],
                 contexto_adicional="Prioriza la evolución durante 2026.",

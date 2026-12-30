@@ -158,6 +158,11 @@ def analizar_con_modelo(
     contexto_adicional="",
 ):
     medios = sorted({noticia["newspaper"] for noticia in noticias})
+    if len(medios) < 2:
+        raise ValueError(
+            "El análisis requiere noticias de al menos 2 periódicos distintos; "
+            f"se detectó {len(medios)}."
+        )
     noticias_por_medio = {
         medio: [noticia for noticia in noticias if noticia["newspaper"] == medio]
         for medio in medios
